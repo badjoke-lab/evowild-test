@@ -1,0 +1,30 @@
+[
+  {
+    "variant": "C",
+    "added": 724,
+    "removed": 1224,
+    "recolored": 6415,
+    "sourceOccupied": 83026,
+    "candidateOccupied": 82526,
+    "untouchedFarAppendages": true,
+    "voxelShape": [
+      128,
+      60,
+      283
+    ]
+  },
+  {
+    "variant": "D",
+    "added": 999,
+    "removed": 1839,
+    "recolored": 8211,
+    "sourceOccupied": 83026,
+    "candidateOccupied": 82186,
+    "untouchedFarAppendages": true,
+    "voxelShape": [
+      128,
+      60,
+      283
+    ]
+  }
+]
