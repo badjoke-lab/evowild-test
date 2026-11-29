@@ -50,7 +50,7 @@ def clean(src):
     # Eliminate only unambiguously isolated single-cell protrusions; fill only
     # nearly enclosed one-cell holes. Limit all edits to the two anatomy bands.
     count = ndi.convolve(solid.astype(np.uint8), NEIGHBORS, mode="constant", cval=0)
-    remove = solid & EDIT & (count <= 5)
+    remove = solid & EDIT & (count <= 8)
     add = ~solid & EDIT & (count >= 24)
     dst = src.copy()
     dst[remove] = 0
