@@ -1,0 +1,785 @@
+{
+  "browser": "Chromium SwiftShader; mobile layout emulated",
+  "rows": [
+    {
+      "profile": "desktop",
+      "method": "surface",
+      "raster": [
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ]
+      ],
+      "mix": [
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "desktop",
+      "method": "race",
+      "raster": [
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ]
+      ],
+      "mix": [
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "desktop",
+      "method": "mid",
+      "raster": [
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ]
+      ],
+      "mix": [
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "desktop",
+      "method": "stack",
+      "raster": [
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ]
+      ],
+      "mix": [
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        },
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        },
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "desktop",
+      "method": "stack64",
+      "raster": [
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ]
+      ],
+      "mix": [
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        },
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        },
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "desktop",
+      "method": "lod",
+      "raster": [
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ],
+        [
+          432,
+          270
+        ]
+      ],
+      "mix": [
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "lodStep": 0,
+      "magnification": 0.85,
+      "mix": [
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        }
+      ],
+      "span": [
+        390.64358518449893,
+        390.64358518449893,
+        390.64358518449893
+      ]
+    },
+    {
+      "lodStep": 1,
+      "magnification": 0.5,
+      "mix": [
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        }
+      ],
+      "span": [
+        229.79034422617585,
+        229.79034422617585,
+        229.79034422617585
+      ]
+    },
+    {
+      "lodStep": 2,
+      "magnification": 0.36,
+      "mix": [
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        }
+      ],
+      "span": [
+        165.4490478428466,
+        165.4490478428466,
+        165.4490478428466
+      ]
+    },
+    {
+      "lodStep": 3,
+      "magnification": 0.26,
+      "mix": [
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        }
+      ],
+      "span": [
+        119.49097899761145,
+        119.49097899761145,
+        119.49097899761145
+      ]
+    },
+    {
+      "lodStep": 4,
+      "magnification": 0.226,
+      "mix": [
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 1,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 1,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 1,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        }
+      ],
+      "span": [
+        103.86523559023148,
+        103.86523559023148,
+        103.86523559023148
+      ]
+    },
+    {
+      "lodStep": 5,
+      "magnification": 0.18,
+      "mix": [
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        }
+      ],
+      "span": [
+        82.7245239214233,
+        82.7245239214233,
+        82.7245239214233
+      ]
+    },
+    {
+      "profile": "mobile-emulated",
+      "method": "surface",
+      "raster": [
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ]
+      ],
+      "mix": [
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 1,
+          "race": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "mobile-emulated",
+      "method": "race",
+      "raster": [
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ]
+      ],
+      "mix": [
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        },
+        {
+          "near": 1,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 1
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "mobile-emulated",
+      "method": "mid",
+      "raster": [
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ]
+      ],
+      "mix": [
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 1,
+          "transition": 0,
+          "sprite": 0,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "mobile-emulated",
+      "method": "stack",
+      "raster": [
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ]
+      ],
+      "mix": [
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        },
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        },
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "mobile-emulated",
+      "method": "stack64",
+      "raster": [
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ]
+      ],
+      "mix": [
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        },
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        },
+        {
+          "near": 1,
+          "transition": 0,
+          "sprite": 0,
+          "spriteBlend": 0,
+          "offscreen": 0
+        }
+      ],
+      "differentPixels": true
+    },
+    {
+      "profile": "mobile-emulated",
+      "method": "lod",
+      "raster": [
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ],
+        [
+          366,
+          229
+        ]
+      ],
+      "mix": [
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        },
+        {
+          "near": 0,
+          "mid": 0,
+          "transition": 0,
+          "sprite": 1,
+          "offscreen": 0,
+          "fine": 0,
+          "race": 0
+        }
+      ],
+      "differentPixels": true
+    }
+  ]
+}

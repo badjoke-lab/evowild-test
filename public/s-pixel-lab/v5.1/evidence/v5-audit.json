@@ -1,0 +1,52 @@
+{
+  "repainted": 21916,
+  "repaintedExposed6": 2052,
+  "repaintedInterior": 19864,
+  "newPaleFromDark": 6629,
+  "operations": [
+    {
+      "region": "thorax-and-rib-relief",
+      "added": 1081,
+      "removed": 0,
+      "repainted": 4678
+    },
+    {
+      "region": "scapula-to-thorax",
+      "added": 2314,
+      "removed": 0,
+      "repainted": 6292
+    },
+    {
+      "region": "throat-sternum",
+      "added": 91,
+      "removed": 0,
+      "repainted": 0
+    },
+    {
+      "region": "pelvis-and-thigh",
+      "added": 2161,
+      "removed": 0,
+      "repainted": 7535
+    },
+    {
+      "region": "paired-crest-curve",
+      "added": 988,
+      "removed": 988,
+      "repainted": 878
+    },
+    {
+      "region": "tail-curve-and-fan",
+      "added": 1972,
+      "removed": 1296,
+      "repainted": 2082
+    },
+    {
+      "region": "hind-track-separation",
+      "added": 486,
+      "removed": 486,
+      "repainted": 465
+    }
+  ],
+  "cause": "Unconditional out[mask]=ink[mask] overwrites original interior and exposed facet boundaries in shoulder, rib, and hip masks.",
+  "captureMismatch": "v5/ridge.mjs switches to the other version before saving ridge-count-originalName-controls.png."
+}

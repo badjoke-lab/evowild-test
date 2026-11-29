@@ -14,9 +14,12 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
   panel.hidden = false;
   const count = byId('trial-count'), field = byId('trial-field'), mode = byId('trial-mode');
   const pixelStudy=query.get('pixelStudy')==='1';
+  const pixelRevision51=pixelStudy&&(query.get('pixelRevision')==='5.1'||query.get('look')==='pixel-v5.1');
+  const pixelVersion=value=>value==='pixel-v5.1'?'v5.1':value==='pixel-v5'?'v5':'v4.1';
   const formStudy=!pixelStudy&&query.get('sForm')==='1';
   if(pixelStudy){
     mode.replaceChildren(new Option('旧ピクセル v4.1','pixel'),new Option('候補ピクセル v5','pixel-v5'));
+    if(pixelRevision51){mode.options[1].textContent='現行ピクセル v5';mode.add(new Option('改修ピクセル v5.1','pixel-v5.1'));}
     panel.querySelector('h2').textContent='S型ピクセル造形比較';
   }
   if(formStudy){
@@ -26,7 +29,7 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
   count.value = String(fieldSize); field.value = sprintField ? 's' : 'mixed';
   mode.value = query.get('look') === 'classic' ? 'classic' : 'pixel';
   if(formStudy&&query.get('look')==='form')mode.value='form';
-  if(pixelStudy)mode.value=query.get('look')==='pixel'?'pixel':'pixel-v5';
+  if(pixelStudy){const requested=query.get('look');mode.value=[...mode.options].some(o=>o.value===requested)?requested:pixelRevision51?'pixel-v5.1':'pixel-v5';}
   byId('trial-apply').onclick = () => {
     const next = new URL(location.href);
     for (const [k,v] of [['count',count.value],['field',field.value],['look',mode.value]]) next.searchParams.set(k,v);
@@ -61,11 +64,11 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
     const wanted=mode.value;
     const token = generation;
     loading = true; loadError=null; controls();
-    byId('trial-note').textContent=(wanted==='form'?'造形修正版':wanted==='pixel-v5'?'候補ピクセル v5':'旧ピクセル v4.1')+' を読込中。';
+    byId('trial-note').textContent=(wanted==='form'?'造形修正版':'ピクセル '+pixelVersion(wanted))+' を読込中。';
     try {
       const {loadActors} = wanted==='form'?await import('./s-form/race.js'):
         await import(/* @vite-ignore */ new URL('race-integration/actors.js',root).href);
-      const draw = await loadActors(THREE,renderer,racers,{variant:wanted==='pixel-v5'?'v5':'v4.1'});
+      const draw = await loadActors(THREE,renderer,racers,{variant:pixelVersion(wanted)});
       if(token===generation) {
         actorCache.set(wanted,draw);actors=draw;actorMode=wanted;
         byId('trial-note').textContent='走行中も表示を切り替えられます。';
@@ -98,9 +101,9 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
     const c=renderer.domElement;
     saved=null;
     run={schema:'evowild-ridge-race/1',protocol:'ridge-oval-30hz-24warm-96raf-v1',
-      integrated_build:pixelStudy?'ridge-pixel-sculpt-v5':formStudy?'ridge-s-form-20261128':'ridge-surface-ground-1',started_at:new Date().toISOString(),device_label:byId('trial-device').value,renderer:gpu(),
+      integrated_build:pixelStudy?(pixelRevision51?'ridge-pixel-sculpt-v5.1':'ridge-pixel-sculpt-v5'):formStudy?'ridge-s-form-20261128':'ridge-surface-ground-1',started_at:new Date().toISOString(),device_label:byId('trial-device').value,renderer:gpu(),
       user_agent:navigator.userAgent,dpr:devicePixelRatio,raster:[c.width,c.height],mobile,
-      version:mode.value==='classic'?'classic':mode.value==='form'?'s-form-20261128':mode.value==='pixel-v5'?'v5':'v4.1',camera:view,count:racers.length,s_count:sCount,
+      version:mode.value==='classic'?'classic':mode.value==='form'?'s-form-20261128':pixelVersion(mode.value),camera:view,count:racers.length,s_count:sCount,
       field:sprintField?'s':'mixed',antialias:renderer.getContext().getContextAttributes().antialias,
       warmup,step_ms:1000/30,samples:[],frame:0,previous:null};
     controls();byId('trial-note').textContent='予熱中…';

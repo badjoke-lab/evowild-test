@@ -1,0 +1,96 @@
+{
+  "capture": "Actual UI, sampled at 10 Hz; not a performance measurement",
+  "rows": [
+    {
+      "firstFrame": 0,
+      "frames": 20,
+      "view": "0",
+      "method": "surface",
+      "zoom": "1",
+      "playing": false,
+      "versions": [
+        "v4.1",
+        "v5",
+        "v5.1"
+      ]
+    },
+    {
+      "firstFrame": 20,
+      "frames": 20,
+      "view": "-90",
+      "method": "surface",
+      "zoom": "1",
+      "playing": false,
+      "versions": [
+        "v4.1",
+        "v5",
+        "v5.1"
+      ]
+    },
+    {
+      "firstFrame": 40,
+      "frames": 20,
+      "view": "90",
+      "method": "surface",
+      "zoom": "1",
+      "playing": false,
+      "versions": [
+        "v4.1",
+        "v5",
+        "v5.1"
+      ]
+    },
+    {
+      "firstFrame": 60,
+      "frames": 20,
+      "view": "-45",
+      "method": "stack",
+      "zoom": "1",
+      "playing": false,
+      "versions": [
+        "v4.1",
+        "v5",
+        "v5.1"
+      ]
+    },
+    {
+      "firstFrame": 80,
+      "frames": 20,
+      "view": "-45",
+      "method": "stack64",
+      "zoom": "1",
+      "playing": false,
+      "versions": [
+        "v4.1",
+        "v5",
+        "v5.1"
+      ]
+    },
+    {
+      "firstFrame": 100,
+      "frames": 20,
+      "view": "-45",
+      "method": "lod",
+      "zoom": "0.12",
+      "playing": false,
+      "versions": [
+        "v4.1",
+        "v5",
+        "v5.1"
+      ]
+    },
+    {
+      "firstFrame": 120,
+      "frames": 20,
+      "view": "-45",
+      "method": "surface",
+      "zoom": "1",
+      "playing": true,
+      "versions": [
+        "v4.1",
+        "v5",
+        "v5.1"
+      ]
+    }
+  ]
+}

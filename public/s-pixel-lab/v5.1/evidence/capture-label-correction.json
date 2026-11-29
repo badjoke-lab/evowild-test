@@ -1,0 +1,42 @@
+{
+  "cause": "v5 capture switched to the other version while paused, then wrote the original version filename. Videos were captured before switching and were correctly labelled.",
+  "fix": "The six existing control PNGs are reassigned without byte changes. Capture now asserts selection and snapshot version before writing the PNG, prior to switch testing.",
+  "files": [
+    {
+      "correctedFile": "public/s-pixel-lab/v5/evidence/ridge-1-v4.1-controls.png",
+      "previousFile": "ridge-1-v5-controls.png",
+      "sha256": "1e8e8dff41c66fac4a636598c900d1121c7ed22c0ed6af7d486f1797eca08d67",
+      "selectedVersion": "v4.1"
+    },
+    {
+      "correctedFile": "public/s-pixel-lab/v5/evidence/ridge-1-v5-controls.png",
+      "previousFile": "ridge-1-v4.1-controls.png",
+      "sha256": "b163005216f850f0b1cf43b63bd2573526badbbd5f3dee06d7acd627d07d5eea",
+      "selectedVersion": "v5"
+    },
+    {
+      "correctedFile": "public/s-pixel-lab/v5/evidence/ridge-18-v4.1-controls.png",
+      "previousFile": "ridge-18-v5-controls.png",
+      "sha256": "341b06a6531316592dcc38cffb5ea392356a3278c4dad9b705ee0d3a5dd0b763",
+      "selectedVersion": "v4.1"
+    },
+    {
+      "correctedFile": "public/s-pixel-lab/v5/evidence/ridge-18-v5-controls.png",
+      "previousFile": "ridge-18-v4.1-controls.png",
+      "sha256": "4e4397c2ccfda2686849a4237ea7847567a93a9db64c1c748ab4c7f1bc696f8a",
+      "selectedVersion": "v5"
+    },
+    {
+      "correctedFile": "public/s-pixel-lab/v5/evidence/ridge-50-v4.1-controls.png",
+      "previousFile": "ridge-50-v5-controls.png",
+      "sha256": "504112ad6afa625152a1576d6c9ca1e63b0c4755fa5de8a3a33b74cdcddff2a7",
+      "selectedVersion": "v4.1"
+    },
+    {
+      "correctedFile": "public/s-pixel-lab/v5/evidence/ridge-50-v5-controls.png",
+      "previousFile": "ridge-50-v4.1-controls.png",
+      "sha256": "051b7d82cb74d682715cd4c731941fcf26c0da67b2c8b85d50eca5af6e469b71",
+      "selectedVersion": "v5"
+    }
+  ]
+}

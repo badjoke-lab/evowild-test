@@ -1,0 +1,36 @@
+{
+  "sourceVerification": "verification.json",
+  "staticVisualGate": "static-gate.json",
+  "shapeReview": "visual-review.md",
+  "raceConditions": [
+    1,
+    18,
+    50
+  ],
+  "raceVersions": [
+    "v4.1",
+    "v5",
+    "v5.1"
+  ],
+  "engineAndCameraIdentical": true,
+  "uiProfiles": [
+    "desktop",
+    "mobile-emulated"
+  ],
+  "surfaceAndStackModes": [
+    "fine",
+    "race",
+    "mid",
+    "stack128",
+    "stack64",
+    "far"
+  ],
+  "mediaCheck": "media-check.json",
+  "build": {
+    "command": "node node_modules/vite/bin/vite.js build --outDir /tmp/evowild-v51-build",
+    "exitCode": 0,
+    "note": "Vite invoked directly; no model-generating npm prebuild hook."
+  },
+  "productionPromotion": false,
+  "criterion": "Reference shape quality; not FPS"
+}

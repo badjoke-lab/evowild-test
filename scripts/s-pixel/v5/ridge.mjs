@@ -49,13 +49,15 @@ try{
    // Exercise the live switch while paused: engine state must stay fixed.
    await page.locator('#pause').dispatchEvent('click');await page.evaluate(()=>tickRace());
    const at=await page.evaluate(()=>raceSnapshot().elapsed_ms);
+   assert.equal(await page.locator('#trial-mode').inputValue(),mode);
+   assert.equal(await page.evaluate(()=>raceSnapshot().pixels.mode),mode);
+   await page.screenshot({path:path.join(out,`ridge-${count}-${name}-controls.png`),fullPage:true});
    const other=mode==='pixel'?'pixel-v5':'pixel';await page.selectOption('#trial-mode',other);
    await page.waitForFunction(m=>raceSnapshot().pixels.ready&&raceSnapshot().pixels.mode===m,other,{polling:100,timeout:60000});
    await page.evaluate(()=>tickRace());assert.equal(await page.evaluate(()=>raceSnapshot().elapsed_ms),at);
    assert.equal(await page.evaluate(()=>raceSnapshot().pixels.error),null);
    assert.ok(!requested.some(u=>u.includes('/s-form/')||u.endsWith('.glb')), 'No GLB or s-form asset requests');
    assert.deepEqual(errors,[]);
-   await page.screenshot({path:path.join(out,`ridge-${count}-${name}-controls.png`),fullPage:true});
    rows.push({version:name,samples,switchWhilePaused:true,noGLBRequests:true});
    await page.close();console.log(count,name,'captured');
   }

@@ -1,0 +1,56 @@
+{
+  "videos": [
+    {
+      "file": "gait-comparison.mp4",
+      "duration": 11.52,
+      "raster": [
+        1920,
+        448
+      ],
+      "playedTime": 0.3082,
+      "error": null
+    },
+    {
+      "file": "ridge-1-comparison.mp4",
+      "duration": 6,
+      "raster": [
+        2208,
+        540
+      ],
+      "playedTime": 0.0264,
+      "error": null
+    },
+    {
+      "file": "ridge-18-comparison.mp4",
+      "duration": 6,
+      "raster": [
+        2208,
+        540
+      ],
+      "playedTime": 0.0867,
+      "error": null
+    },
+    {
+      "file": "ridge-50-comparison.mp4",
+      "duration": 6,
+      "raster": [
+        2208,
+        540
+      ],
+      "playedTime": 0.2588,
+      "error": null
+    },
+    {
+      "file": "operation-demo.mp4",
+      "duration": 14,
+      "raster": [
+        1440,
+        900
+      ],
+      "playedTime": 0.1006,
+      "error": null
+    }
+  ],
+  "brokenImages": 0,
+  "httpErrors": []
+}
