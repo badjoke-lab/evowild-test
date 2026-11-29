@@ -1,0 +1,30 @@
+{
+  "stage": "idle-reviewed-before-run-propagation",
+  "decision": "candidate suitable for 24-pose validation; not production adoption",
+  "referenceSHA256": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+  "views": [
+    "side",
+    "front",
+    "rear",
+    "quarter"
+  ],
+  "observations": [
+    "White scapular surface wraps visibly around the thorax in front and quarter views.",
+    "Pelvic and proximal thigh volume is more continuous in side and rear views.",
+    "Second sculpt reduces the excessively round first scapular draft.",
+    "Long narrow S silhouette, paired crest, small head and separated lower legs retained.",
+    "Top view used only as a structural check, not a whole-body target."
+  ],
+  "files": {
+    "v4.1-surface-side.png": "588c40b6ebf229e3ce91cb1fafa08c289a725f9ebddd0b22c5e69930d12793bc",
+    "v5-surface-front.png": "8a4e6011f598a890af5d43337509c0a260218e7718654851532a5ed20cac3d2c",
+    "v4.1-surface-top.png": "5ebdf04439e01872d2eacf8230878310d1332f49be15438863d1ff508747e729",
+    "v4.1-surface-rear.png": "a310a949d052f8e0da0534251486b3119db63f3557bfdb131f4a4231fc755965",
+    "v5-surface-rear.png": "ac5541a08348af3650d673587795fac94ca30597b123ccb5506cf8d55c0a90e5",
+    "v5-surface-quarter.png": "7c5fcaa5b72da058b26468a134211f92b18671c5dc89dfa2f20d8c518e39d6df",
+    "v5-surface-top.png": "0eab706474643016df0cb6ac8d0d4cc9ba5be68b2ab59bb88b426e3ff75ec93b",
+    "v5-surface-side.png": "ad0a52d5d9880e13cbd5d72e1c297e8a0193e0594d8a9872a3563cfdad3e55f4",
+    "v4.1-surface-front.png": "d8a0b3781f84bced222b07ebfac37f5a805fe1e69c1fad3cf1b8b25664164832",
+    "v4.1-surface-quarter.png": "25cbe2247fb483c69cea544eceb0b0dee3b56534b57ac124de50073f28fc193b"
+  }
+}

@@ -55,10 +55,20 @@ async function json(relative) {
   return response.json();
 }
 
-export async function loadActors(THREE, renderer, racers) {
-  const [meta, atlas] = await Promise.all([json('v3/assets/manifest.json'), json('v2/assets/angles/index.json')]);
+export async function loadActors(THREE, renderer, racers, {variant='v4.1'}={}) {
+  let SurfaceType=Surface, meta, atlas;
+  if(variant==='v5'){
+    SurfaceType=(await import('../s-pixel-lab/v5/surface.js')).Surface;
+    const base=new URL('../s-pixel-lab/v5/assets/',import.meta.url);
+    const descriptor=await json('v5/assets/directions.json');
+    const indexURL=new URL(descriptor.index,base);
+    [meta,atlas]=await Promise.all([json('v5/assets/manifest.json'),fetch(indexURL).then(r=>{if(!r.ok)throw Error('Candidate directions HTTP '+r.status);return r.json();})]);
+    for(const bank of atlas.angles)for(const file of bank.files)for(const key of [0,3])file[key]=new URL(file[key],indexURL).href;
+  }else{
+    [meta,atlas]=await Promise.all([json('v3/assets/manifest.json'),json('v2/assets/angles/index.json')]);
+  }
   const gl = renderer.getContext();
-  const surface = new Surface(gl, meta);
+  const surface = new SurfaceType(gl, meta);
   const sprites = new Impostors(gl, atlas);
   try {
     await surface.load();

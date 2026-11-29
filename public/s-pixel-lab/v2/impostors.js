@@ -72,7 +72,7 @@ export class Impostors{
   bank.promise=(async()=>{
    for(const [file,w,h,depthFile] of this.index.angles[i].files){
     const decode=async(name,alpha)=>{
-     const response=await fetch(new URL('./assets/angles/'+name,import.meta.url));
+     const response=await fetch(new URL(name,new URL('./assets/angles/',import.meta.url)));
      if(!response.ok)throw Error(name+' '+response.status);
      return createImageBitmap(await response.blob(),{colorSpaceConversion:'none',premultiplyAlpha:alpha});
     };

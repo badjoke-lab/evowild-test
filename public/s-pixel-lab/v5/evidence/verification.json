@@ -1,0 +1,515 @@
+{
+  "sourceHEAD": "422f2c8d60be7aba7ad84716092661f097769a63",
+  "referenceSHA256": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+  "protectedPathsUnchanged": [
+    "public/s-pixel-lab/v3/assets",
+    "public/s-pixel-lab/v4.1/assets",
+    "public/s-form",
+    "src/main.js",
+    "src/ridge-ground.js"
+  ],
+  "runtimeSourceIndexSHA256": "1b7f33cb00640ebb6bc717d25039f7d691e1d2eec13675bb31bef3c2bdd1cffa",
+  "farSamples": 12000,
+  "poses": [
+    {
+      "pose": "idle",
+      "occupied": 80470,
+      "added": 9093,
+      "removed": 2770,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74137
+      ],
+      "newComponents32": [
+        80460
+      ]
+    },
+    {
+      "pose": "run-00",
+      "occupied": 80181,
+      "added": 9063,
+      "removed": 2839,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        73935
+      ],
+      "newComponents32": [
+        80155
+      ]
+    },
+    {
+      "pose": "run-01",
+      "occupied": 80545,
+      "added": 9059,
+      "removed": 2818,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74294
+      ],
+      "newComponents32": [
+        80535
+      ]
+    },
+    {
+      "pose": "run-02",
+      "occupied": 81051,
+      "added": 9147,
+      "removed": 2843,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74737
+      ],
+      "newComponents32": [
+        81039
+      ]
+    },
+    {
+      "pose": "run-03",
+      "occupied": 81094,
+      "added": 9114,
+      "removed": 2810,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74780
+      ],
+      "newComponents32": [
+        81084
+      ]
+    },
+    {
+      "pose": "run-04",
+      "occupied": 81481,
+      "added": 9252,
+      "removed": 2809,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        75028
+      ],
+      "newComponents32": [
+        81471
+      ]
+    },
+    {
+      "pose": "run-05",
+      "occupied": 82152,
+      "added": 9245,
+      "removed": 2772,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        75669
+      ],
+      "newComponents32": [
+        82140
+      ]
+    },
+    {
+      "pose": "run-06",
+      "occupied": 82638,
+      "added": 9287,
+      "removed": 2787,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        76122
+      ],
+      "newComponents32": [
+        82622
+      ]
+    },
+    {
+      "pose": "run-07",
+      "occupied": 82731,
+      "added": 9396,
+      "removed": 2781,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        76104
+      ],
+      "newComponents32": [
+        82719
+      ]
+    },
+    {
+      "pose": "run-08",
+      "occupied": 82815,
+      "added": 9409,
+      "removed": 2819,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        76213
+      ],
+      "newComponents32": [
+        82803
+      ]
+    },
+    {
+      "pose": "run-09",
+      "occupied": 83078,
+      "added": 9455,
+      "removed": 2831,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        76442
+      ],
+      "newComponents32": [
+        83066
+      ]
+    },
+    {
+      "pose": "run-10",
+      "occupied": 83030,
+      "added": 9497,
+      "removed": 2833,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        76356
+      ],
+      "newComponents32": [
+        83030
+      ]
+    },
+    {
+      "pose": "run-11",
+      "occupied": 82729,
+      "added": 9473,
+      "removed": 2842,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        76084
+      ],
+      "newComponents32": [
+        82723
+      ]
+    },
+    {
+      "pose": "run-12",
+      "occupied": 82300,
+      "added": 9284,
+      "removed": 2724,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        75730
+      ],
+      "newComponents32": [
+        82300
+      ]
+    },
+    {
+      "pose": "run-13",
+      "occupied": 81809,
+      "added": 9130,
+      "removed": 2659,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        75328
+      ],
+      "newComponents32": [
+        81807
+      ]
+    },
+    {
+      "pose": "run-14",
+      "occupied": 81212,
+      "added": 9082,
+      "removed": 2620,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74740
+      ],
+      "newComponents32": [
+        81202
+      ]
+    },
+    {
+      "pose": "run-15",
+      "occupied": 81120,
+      "added": 9029,
+      "removed": 2611,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74692
+      ],
+      "newComponents32": [
+        81120
+      ]
+    },
+    {
+      "pose": "run-16",
+      "occupied": 80938,
+      "added": 9025,
+      "removed": 2628,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74527
+      ],
+      "newComponents32": [
+        80928
+      ]
+    },
+    {
+      "pose": "run-17",
+      "occupied": 80720,
+      "added": 9009,
+      "removed": 2699,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74400
+      ],
+      "newComponents32": [
+        80710
+      ]
+    },
+    {
+      "pose": "run-18",
+      "occupied": 80747,
+      "added": 8999,
+      "removed": 2721,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74459
+      ],
+      "newComponents32": [
+        80735
+      ]
+    },
+    {
+      "pose": "run-19",
+      "occupied": 80676,
+      "added": 9040,
+      "removed": 2799,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74417
+      ],
+      "newComponents32": [
+        80658
+      ]
+    },
+    {
+      "pose": "run-20",
+      "occupied": 80717,
+      "added": 9127,
+      "removed": 2889,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74469
+      ],
+      "newComponents32": [
+        80707
+      ]
+    },
+    {
+      "pose": "run-21",
+      "occupied": 80437,
+      "added": 9057,
+      "removed": 2861,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74231
+      ],
+      "newComponents32": [
+        80427
+      ]
+    },
+    {
+      "pose": "run-22",
+      "occupied": 80553,
+      "added": 9172,
+      "removed": 2903,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        74270
+      ],
+      "newComponents32": [
+        80539
+      ]
+    },
+    {
+      "pose": "run-23",
+      "occupied": 80174,
+      "added": 9156,
+      "removed": 2905,
+      "stack128Difference": 0,
+      "coarseCoverageDifference": 0,
+      "footRegionYZX": [
+        37,
+        60,
+        248
+      ],
+      "footXYSupportDifference": 0,
+      "oldComponents32": [
+        73911
+      ],
+      "newComponents32": [
+        80162
+      ]
+    }
+  ]
+}

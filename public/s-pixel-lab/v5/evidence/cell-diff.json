@@ -1,0 +1,1302 @@
+[
+  {
+    "pose": "idle",
+    "oldOccupied": 74147,
+    "newOccupied": 80470,
+    "added": 9093,
+    "removed": 2770,
+    "repainted": 21916,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1081,
+        "removed": 0,
+        "repainted": 4678
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2314,
+        "removed": 0,
+        "repainted": 6292
+      },
+      {
+        "region": "throat-sternum",
+        "added": 91,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2161,
+        "removed": 0,
+        "repainted": 7535
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 988,
+        "removed": 988,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1972,
+        "removed": 1296,
+        "repainted": 2082
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 486,
+        "removed": 486,
+        "repainted": 465
+      }
+    ]
+  },
+  {
+    "pose": "run-00",
+    "oldOccupied": 73957,
+    "newOccupied": 80181,
+    "added": 9063,
+    "removed": 2839,
+    "repainted": 22075,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1078,
+        "removed": 0,
+        "repainted": 4678
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2307,
+        "removed": 0,
+        "repainted": 6470
+      },
+      {
+        "region": "throat-sternum",
+        "added": 88,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2099,
+        "removed": 0,
+        "repainted": 7483
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 966,
+        "removed": 974,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1994,
+        "removed": 1334,
+        "repainted": 2044
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 531,
+        "removed": 531,
+        "repainted": 539
+      }
+    ]
+  },
+  {
+    "pose": "run-01",
+    "oldOccupied": 74304,
+    "newOccupied": 80545,
+    "added": 9059,
+    "removed": 2818,
+    "repainted": 21968,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1114,
+        "removed": 0,
+        "repainted": 4744
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2252,
+        "removed": 0,
+        "repainted": 6227
+      },
+      {
+        "region": "throat-sternum",
+        "added": 79,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2098,
+        "removed": 0,
+        "repainted": 7572
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1007,
+        "removed": 987,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1998,
+        "removed": 1320,
+        "repainted": 2052
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 511,
+        "removed": 511,
+        "repainted": 510
+      }
+    ]
+  },
+  {
+    "pose": "run-02",
+    "oldOccupied": 74747,
+    "newOccupied": 81051,
+    "added": 9147,
+    "removed": 2843,
+    "repainted": 22017,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1105,
+        "removed": 0,
+        "repainted": 4696
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2262,
+        "removed": 0,
+        "repainted": 6362
+      },
+      {
+        "region": "throat-sternum",
+        "added": 108,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2157,
+        "removed": 0,
+        "repainted": 7481
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 990,
+        "removed": 990,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1974,
+        "removed": 1302,
+        "repainted": 2058
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 551,
+        "removed": 551,
+        "repainted": 551
+      }
+    ]
+  },
+  {
+    "pose": "run-03",
+    "oldOccupied": 74790,
+    "newOccupied": 81094,
+    "added": 9114,
+    "removed": 2810,
+    "repainted": 22078,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1133,
+        "removed": 0,
+        "repainted": 4692
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2268,
+        "removed": 0,
+        "repainted": 6437
+      },
+      {
+        "region": "throat-sternum",
+        "added": 73,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2151,
+        "removed": 0,
+        "repainted": 7482
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 989,
+        "removed": 989,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1961,
+        "removed": 1282,
+        "repainted": 2060
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 539,
+        "removed": 539,
+        "repainted": 531
+      }
+    ]
+  },
+  {
+    "pose": "run-04",
+    "oldOccupied": 75038,
+    "newOccupied": 81481,
+    "added": 9252,
+    "removed": 2809,
+    "repainted": 21846,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1127,
+        "removed": 0,
+        "repainted": 4720
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2284,
+        "removed": 0,
+        "repainted": 6285
+      },
+      {
+        "region": "throat-sternum",
+        "added": 86,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2264,
+        "removed": 0,
+        "repainted": 7440
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 986,
+        "removed": 986,
+        "repainted": 874
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1970,
+        "removed": 1288,
+        "repainted": 2034
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 535,
+        "removed": 535,
+        "repainted": 502
+      }
+    ]
+  },
+  {
+    "pose": "run-05",
+    "oldOccupied": 75679,
+    "newOccupied": 82152,
+    "added": 9245,
+    "removed": 2772,
+    "repainted": 21961,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1129,
+        "removed": 0,
+        "repainted": 4878
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2279,
+        "removed": 0,
+        "repainted": 6253
+      },
+      {
+        "region": "throat-sternum",
+        "added": 91,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2317,
+        "removed": 0,
+        "repainted": 7402
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 984,
+        "removed": 982,
+        "repainted": 880
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1915,
+        "removed": 1260,
+        "repainted": 2042
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 530,
+        "removed": 530,
+        "repainted": 520
+      }
+    ]
+  },
+  {
+    "pose": "run-06",
+    "oldOccupied": 76138,
+    "newOccupied": 82638,
+    "added": 9287,
+    "removed": 2787,
+    "repainted": 21953,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1116,
+        "removed": 0,
+        "repainted": 4773
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2304,
+        "removed": 0,
+        "repainted": 6289
+      },
+      {
+        "region": "throat-sternum",
+        "added": 90,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2325,
+        "removed": 0,
+        "repainted": 7433
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1004,
+        "removed": 988,
+        "repainted": 876
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1897,
+        "removed": 1248,
+        "repainted": 2054
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 551,
+        "removed": 551,
+        "repainted": 546
+      }
+    ]
+  },
+  {
+    "pose": "run-07",
+    "oldOccupied": 76116,
+    "newOccupied": 82731,
+    "added": 9396,
+    "removed": 2781,
+    "repainted": 21953,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1128,
+        "removed": 0,
+        "repainted": 4901
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2328,
+        "removed": 0,
+        "repainted": 6213
+      },
+      {
+        "region": "throat-sternum",
+        "added": 88,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2387,
+        "removed": 0,
+        "repainted": 7382
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1011,
+        "removed": 987,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1884,
+        "removed": 1224,
+        "repainted": 2028
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 570,
+        "removed": 570,
+        "repainted": 570
+      }
+    ]
+  },
+  {
+    "pose": "run-08",
+    "oldOccupied": 76225,
+    "newOccupied": 82815,
+    "added": 9409,
+    "removed": 2819,
+    "repainted": 21961,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1092,
+        "removed": 0,
+        "repainted": 4838
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2342,
+        "removed": 0,
+        "repainted": 6226
+      },
+      {
+        "region": "throat-sternum",
+        "added": 100,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2402,
+        "removed": 0,
+        "repainted": 7414
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 988,
+        "removed": 988,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1880,
+        "removed": 1226,
+        "repainted": 2037
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 605,
+        "removed": 605,
+        "repainted": 597
+      }
+    ]
+  },
+  {
+    "pose": "run-09",
+    "oldOccupied": 76454,
+    "newOccupied": 83078,
+    "added": 9455,
+    "removed": 2831,
+    "repainted": 21672,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1099,
+        "removed": 0,
+        "repainted": 4723
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2390,
+        "removed": 0,
+        "repainted": 6226
+      },
+      {
+        "region": "throat-sternum",
+        "added": 70,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2399,
+        "removed": 0,
+        "repainted": 7254
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 984,
+        "removed": 984,
+        "repainted": 879
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1894,
+        "removed": 1228,
+        "repainted": 2024
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 619,
+        "removed": 619,
+        "repainted": 615
+      }
+    ]
+  },
+  {
+    "pose": "run-10",
+    "oldOccupied": 76366,
+    "newOccupied": 83030,
+    "added": 9497,
+    "removed": 2833,
+    "repainted": 21727,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1064,
+        "removed": 0,
+        "repainted": 4791
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2435,
+        "removed": 0,
+        "repainted": 6227
+      },
+      {
+        "region": "throat-sternum",
+        "added": 78,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2409,
+        "removed": 0,
+        "repainted": 7245
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 974,
+        "removed": 974,
+        "repainted": 890
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1924,
+        "removed": 1246,
+        "repainted": 2044
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 613,
+        "removed": 613,
+        "repainted": 611
+      }
+    ]
+  },
+  {
+    "pose": "run-11",
+    "oldOccupied": 76098,
+    "newOccupied": 82729,
+    "added": 9473,
+    "removed": 2842,
+    "repainted": 21731,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1028,
+        "removed": 0,
+        "repainted": 4850
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2473,
+        "removed": 0,
+        "repainted": 6186
+      },
+      {
+        "region": "throat-sternum",
+        "added": 87,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2377,
+        "removed": 0,
+        "repainted": 7308
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1012,
+        "removed": 988,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1928,
+        "removed": 1286,
+        "repainted": 2058
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 568,
+        "removed": 568,
+        "repainted": 567
+      }
+    ]
+  },
+  {
+    "pose": "run-12",
+    "oldOccupied": 75740,
+    "newOccupied": 82300,
+    "added": 9284,
+    "removed": 2724,
+    "repainted": 21445,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 968,
+        "removed": 0,
+        "repainted": 4764
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2482,
+        "removed": 0,
+        "repainted": 6095
+      },
+      {
+        "region": "throat-sternum",
+        "added": 89,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2341,
+        "removed": 0,
+        "repainted": 7363
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1007,
+        "removed": 983,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1926,
+        "removed": 1270,
+        "repainted": 2048
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 471,
+        "removed": 471,
+        "repainted": 440
+      }
+    ]
+  },
+  {
+    "pose": "run-13",
+    "oldOccupied": 75338,
+    "newOccupied": 81809,
+    "added": 9130,
+    "removed": 2659,
+    "repainted": 21472,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 908,
+        "removed": 0,
+        "repainted": 4885
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2495,
+        "removed": 0,
+        "repainted": 6135
+      },
+      {
+        "region": "throat-sternum",
+        "added": 80,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2328,
+        "removed": 0,
+        "repainted": 7402
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 963,
+        "removed": 963,
+        "repainted": 840
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1950,
+        "removed": 1290,
+        "repainted": 2044
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 406,
+        "removed": 406,
+        "repainted": 361
+      }
+    ]
+  },
+  {
+    "pose": "run-14",
+    "oldOccupied": 74750,
+    "newOccupied": 81212,
+    "added": 9082,
+    "removed": 2620,
+    "repainted": 21437,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 895,
+        "removed": 0,
+        "repainted": 4911
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2497,
+        "removed": 0,
+        "repainted": 6140
+      },
+      {
+        "region": "throat-sternum",
+        "added": 92,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2278,
+        "removed": 0,
+        "repainted": 7392
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1011,
+        "removed": 987,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1958,
+        "removed": 1282,
+        "repainted": 2036
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 351,
+        "removed": 351,
+        "repainted": 300
+      }
+    ]
+  },
+  {
+    "pose": "run-15",
+    "oldOccupied": 74702,
+    "newOccupied": 81120,
+    "added": 9029,
+    "removed": 2611,
+    "repainted": 21240,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 953,
+        "removed": 0,
+        "repainted": 4962
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2498,
+        "removed": 0,
+        "repainted": 6114
+      },
+      {
+        "region": "throat-sternum",
+        "added": 106,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2217,
+        "removed": 0,
+        "repainted": 7320
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 986,
+        "removed": 986,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1982,
+        "removed": 1338,
+        "repainted": 2032
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 287,
+        "removed": 287,
+        "repainted": 200
+      }
+    ]
+  },
+  {
+    "pose": "run-16",
+    "oldOccupied": 74541,
+    "newOccupied": 80938,
+    "added": 9025,
+    "removed": 2628,
+    "repainted": 21207,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 957,
+        "removed": 0,
+        "repainted": 4814
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2470,
+        "removed": 0,
+        "repainted": 6197
+      },
+      {
+        "region": "throat-sternum",
+        "added": 101,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2177,
+        "removed": 0,
+        "repainted": 7347
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1009,
+        "removed": 985,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 1996,
+        "removed": 1328,
+        "repainted": 2046
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 315,
+        "removed": 315,
+        "repainted": 218
+      }
+    ]
+  },
+  {
+    "pose": "run-17",
+    "oldOccupied": 74410,
+    "newOccupied": 80720,
+    "added": 9009,
+    "removed": 2699,
+    "repainted": 21174,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 935,
+        "removed": 0,
+        "repainted": 4788
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2461,
+        "removed": 0,
+        "repainted": 6137
+      },
+      {
+        "region": "throat-sternum",
+        "added": 121,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2121,
+        "removed": 0,
+        "repainted": 7330
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 985,
+        "removed": 985,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 2026,
+        "removed": 1354,
+        "repainted": 2030
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 360,
+        "removed": 360,
+        "repainted": 250
+      }
+    ]
+  },
+  {
+    "pose": "run-18",
+    "oldOccupied": 74469,
+    "newOccupied": 80747,
+    "added": 8999,
+    "removed": 2721,
+    "repainted": 21368,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 972,
+        "removed": 0,
+        "repainted": 4808
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2445,
+        "removed": 0,
+        "repainted": 6166
+      },
+      {
+        "region": "throat-sternum",
+        "added": 99,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2084,
+        "removed": 0,
+        "repainted": 7396
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 984,
+        "removed": 984,
+        "repainted": 879
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 2042,
+        "removed": 1364,
+        "repainted": 2036
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 373,
+        "removed": 373,
+        "repainted": 276
+      }
+    ]
+  },
+  {
+    "pose": "run-19",
+    "oldOccupied": 74435,
+    "newOccupied": 80676,
+    "added": 9040,
+    "removed": 2799,
+    "repainted": 21565,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 978,
+        "removed": 0,
+        "repainted": 4722
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2401,
+        "removed": 0,
+        "repainted": 6275
+      },
+      {
+        "region": "throat-sternum",
+        "added": 114,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2070,
+        "removed": 0,
+        "repainted": 7459
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 990,
+        "removed": 990,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 2046,
+        "removed": 1368,
+        "repainted": 2020
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 441,
+        "removed": 441,
+        "repainted": 361
+      }
+    ]
+  },
+  {
+    "pose": "run-20",
+    "oldOccupied": 74479,
+    "newOccupied": 80717,
+    "added": 9127,
+    "removed": 2889,
+    "repainted": 21713,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1010,
+        "removed": 0,
+        "repainted": 4720
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2374,
+        "removed": 0,
+        "repainted": 6259
+      },
+      {
+        "region": "throat-sternum",
+        "added": 118,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2052,
+        "removed": 0,
+        "repainted": 7519
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1014,
+        "removed": 990,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 2052,
+        "removed": 1392,
+        "repainted": 2004
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 507,
+        "removed": 507,
+        "repainted": 429
+      }
+    ]
+  },
+  {
+    "pose": "run-21",
+    "oldOccupied": 74241,
+    "newOccupied": 80437,
+    "added": 9057,
+    "removed": 2861,
+    "repainted": 21815,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1059,
+        "removed": 0,
+        "repainted": 4711
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2331,
+        "removed": 0,
+        "repainted": 6304
+      },
+      {
+        "region": "throat-sternum",
+        "added": 107,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2031,
+        "removed": 0,
+        "repainted": 7559
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 964,
+        "removed": 964,
+        "repainted": 840
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 2050,
+        "removed": 1382,
+        "repainted": 2002
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 515,
+        "removed": 515,
+        "repainted": 464
+      }
+    ]
+  },
+  {
+    "pose": "run-22",
+    "oldOccupied": 74284,
+    "newOccupied": 80553,
+    "added": 9172,
+    "removed": 2903,
+    "repainted": 21967,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1044,
+        "removed": 0,
+        "repainted": 4846
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2334,
+        "removed": 0,
+        "repainted": 6273
+      },
+      {
+        "region": "throat-sternum",
+        "added": 116,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2103,
+        "removed": 0,
+        "repainted": 7495
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 987,
+        "removed": 987,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 2050,
+        "removed": 1378,
+        "repainted": 2000
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 538,
+        "removed": 538,
+        "repainted": 506
+      }
+    ]
+  },
+  {
+    "pose": "run-23",
+    "oldOccupied": 73923,
+    "newOccupied": 80174,
+    "added": 9156,
+    "removed": 2905,
+    "repainted": 22005,
+    "operations": [
+      {
+        "region": "thorax-and-rib-relief",
+        "added": 1094,
+        "removed": 0,
+        "repainted": 4791
+      },
+      {
+        "region": "scapula-to-thorax",
+        "added": 2299,
+        "removed": 0,
+        "repainted": 6296
+      },
+      {
+        "region": "throat-sternum",
+        "added": 78,
+        "removed": 0,
+        "repainted": 0
+      },
+      {
+        "region": "pelvis-and-thigh",
+        "added": 2090,
+        "removed": 0,
+        "repainted": 7497
+      },
+      {
+        "region": "paired-crest-curve",
+        "added": 1012,
+        "removed": 988,
+        "repainted": 878
+      },
+      {
+        "region": "tail-curve-and-fan",
+        "added": 2026,
+        "removed": 1360,
+        "repainted": 2010
+      },
+      {
+        "region": "hind-track-separation",
+        "added": 557,
+        "removed": 557,
+        "repainted": 554
+      }
+    ]
+  }
+]

@@ -46,7 +46,7 @@ export class PaintedSurface{
  constructor(gl,meta){this.gl=gl;this.meta=meta;this.pass=program(gl,this.constructor.vertex || vertex,this.constructor.fragment || fragment);this.bytes=0;}
  async load(){
   const url=f=>new URL('./assets/runtime/'+f,import.meta.url);
-  const [info,geo,paint]=await Promise.all([fetch(this.constructor.index || url('index.json')).then(r=>r.json()),bytes(this.constructor.geometry || url('geometry.gz')),bytes(url('paint.gz'))]);
+  const [info,geo,paint]=await Promise.all([fetch(this.constructor.index || url('index.json')).then(r=>r.json()),bytes(this.constructor.geometry || url('geometry.gz')),bytes(this.constructor.paint || url('paint.gz'))]);
   this.info=info;const gl=this.gl;
   this.vao=gl.createVertexArray();gl.bindVertexArray(this.vao);
   this.vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,this.vb);gl.bufferData(gl.ARRAY_BUFFER,new Uint8Array(geo,0,info.vertexBytes),gl.STATIC_DRAW);

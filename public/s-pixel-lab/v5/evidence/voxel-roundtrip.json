@@ -1,0 +1,186 @@
+{
+  "shapeYZX": [
+    128,
+    60,
+    283
+  ],
+  "paletteMatchesV2": true,
+  "metadataEqual": false,
+  "poses": [
+    {
+      "name": "idle",
+      "voxelSHA256": "49bf05f01f716912944b3de4dea276cc44a5ddce17dd303dfeb27e3e227b06d0",
+      "v2IndexDiff64": 17781,
+      "v2IndexDiff128": 33779,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-00",
+      "voxelSHA256": "622c5c056e6d565096a19d83f0e0e4cb32ce009d2ce67b65494d12069fc39b11",
+      "v2IndexDiff64": 17828,
+      "v2IndexDiff128": 33977,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-01",
+      "voxelSHA256": "567683c863d2b9411ee6f529515d0ed8355ac8889afd38077e432e5d608603d8",
+      "v2IndexDiff64": 17759,
+      "v2IndexDiff128": 33845,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-02",
+      "voxelSHA256": "2bb296dc84db1503afbb6391198c7a1a49aff8d8c106ca7d87d6282de6a79afd",
+      "v2IndexDiff64": 17949,
+      "v2IndexDiff128": 34007,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-03",
+      "voxelSHA256": "e13dc5d40189c4117c9fbc09e6912d12d403bddd89b664864b79ccd46b7f16cf",
+      "v2IndexDiff64": 18078,
+      "v2IndexDiff128": 34002,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-04",
+      "voxelSHA256": "0ba1f763329d2ffc70857c009a35477ed08077d104258f2ddf9a1c6829a20d4b",
+      "v2IndexDiff64": 18008,
+      "v2IndexDiff128": 33907,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-05",
+      "voxelSHA256": "09b3f50e4751b3e6580b71673377d420b8f033495954d8430f468c4abde47e03",
+      "v2IndexDiff64": 17996,
+      "v2IndexDiff128": 33978,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-06",
+      "voxelSHA256": "2edfae8285179f4e038cf17ba8404765692cb4374b4475491af28da6e4c6f064",
+      "v2IndexDiff64": 17932,
+      "v2IndexDiff128": 34027,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-07",
+      "voxelSHA256": "1410248c4ec4a81df7a9ea40f834245ef0afcc0074cc0ef7d3d9400408ea76a7",
+      "v2IndexDiff64": 17936,
+      "v2IndexDiff128": 34130,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-08",
+      "voxelSHA256": "086ba25b2472d21f9dfd4f6153459ed7627b55778995de316d621e09d3856624",
+      "v2IndexDiff64": 18081,
+      "v2IndexDiff128": 34189,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-09",
+      "voxelSHA256": "64e174ccc5087ea74905467d3ee9dc12c034e50bbe8ea40b7903974bd7d6b572",
+      "v2IndexDiff64": 18044,
+      "v2IndexDiff128": 33958,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-10",
+      "voxelSHA256": "80bc45b896a63c830c7d18b5d0b073b7faea246e201fcc9ea7d168186974287f",
+      "v2IndexDiff64": 18003,
+      "v2IndexDiff128": 34057,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-11",
+      "voxelSHA256": "14549829d39a747962376ae6ec0ce21dbbb5fe3043481e22d9e9b0f6842eec71",
+      "v2IndexDiff64": 18156,
+      "v2IndexDiff128": 34046,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-12",
+      "voxelSHA256": "70837cc1128ce2547c4fbc30bde184201c44025dd27400bc7d8b324effc66f05",
+      "v2IndexDiff64": 17608,
+      "v2IndexDiff128": 33453,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-13",
+      "voxelSHA256": "b5b585d46242d964bef1be85ce36f3fdb2b6887281e3099a575b3de798bf8ba7",
+      "v2IndexDiff64": 17564,
+      "v2IndexDiff128": 33261,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-14",
+      "voxelSHA256": "0d0bda9af9b8492d842de2b32adceaca93909df6d2a5093add6d35cabd2c85a2",
+      "v2IndexDiff64": 17474,
+      "v2IndexDiff128": 33139,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-15",
+      "voxelSHA256": "adc3632abc2f11bb2d929ac45b29083adc66e41939d9ed786c5534c893c8eb69",
+      "v2IndexDiff64": 17246,
+      "v2IndexDiff128": 32880,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-16",
+      "voxelSHA256": "914ddf213fdbd2325c1d2f75d0cf5ebd23f09484bf56d4497e507c568fedcc9b",
+      "v2IndexDiff64": 17328,
+      "v2IndexDiff128": 32860,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-17",
+      "voxelSHA256": "f2af1674439f9d02099e66c6d9ad94884a22f16c905a3d91192e62531eea6d68",
+      "v2IndexDiff64": 17350,
+      "v2IndexDiff128": 32882,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-18",
+      "voxelSHA256": "230ba944f840de67325e834aef63b2b14102e31b137b20ba619f867f14b7c205",
+      "v2IndexDiff64": 17446,
+      "v2IndexDiff128": 33088,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-19",
+      "voxelSHA256": "7b5ade948ae20f0706cc589fd251e83f2b69fd29a174a50d969dce2cf2fc3d9f",
+      "v2IndexDiff64": 17614,
+      "v2IndexDiff128": 33404,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-20",
+      "voxelSHA256": "920611dd176e868db4c7e5ef0856b5588d049251f98d65cd718d304d1380e613",
+      "v2IndexDiff64": 17845,
+      "v2IndexDiff128": 33729,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-21",
+      "voxelSHA256": "903f5c418084251c8e3f112a0e8532a253a2c86d1db1f2de480c484ecf6bdea4",
+      "v2IndexDiff64": 17858,
+      "v2IndexDiff128": 33733,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-22",
+      "voxelSHA256": "5d970c14ceff82a884eb817bf94eb0856389a076532d142dfbf915393cad533c",
+      "v2IndexDiff64": 17953,
+      "v2IndexDiff128": 34042,
+      "roundTripDiff": 0
+    },
+    {
+      "name": "run-23",
+      "voxelSHA256": "e06603f6acb08775c14adab65486eb4d9fbf07abbf635771eabaea6937a501a2",
+      "v2IndexDiff64": 18113,
+      "v2IndexDiff128": 34066,
+      "roundTripDiff": 0
+    }
+  ]
+}
