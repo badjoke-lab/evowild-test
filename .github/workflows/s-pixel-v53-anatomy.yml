@@ -29,6 +29,8 @@ jobs:
         run: python scripts/s-pixel/v5.3/sculpt_form.py
       - name: Render structural candidates against unwarped original S drawing
         run: python scripts/s-pixel/v5.3/compare_form.py
+      - name: Diagnose canonical body silhouette against current source grid
+        run: python scripts/s-pixel/v5.3/reference_gate.py
       - name: Archive result
         uses: actions/upload-artifact@v4
         with:
