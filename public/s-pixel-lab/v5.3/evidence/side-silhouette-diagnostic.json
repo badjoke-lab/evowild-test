@@ -1,0 +1,149 @@
+{
+  "roi": [
+    240,
+    202,
+    570,
+    342
+  ],
+  "threshold": "RGB distance from x12:32 per-y background >27; close5; fill holes; largest component",
+  "referencePixels": 35119,
+  "sourcePixels": 36145,
+  "common": 33873,
+  "artOnly": 1246,
+  "voxelOnly": 2272,
+  "intersectionOverUnion": 0.905913187665481,
+  "columns": [
+    {
+      "x": 260,
+      "referenceRange": [
+        211,
+        332
+      ],
+      "voxelRange": [
+        213,
+        320
+      ]
+    },
+    {
+      "x": 280,
+      "referenceRange": [
+        212,
+        339
+      ],
+      "voxelRange": [
+        216,
+        341
+      ]
+    },
+    {
+      "x": 300,
+      "referenceRange": [
+        204,
+        339
+      ],
+      "voxelRange": [
+        202,
+        341
+      ]
+    },
+    {
+      "x": 320,
+      "referenceRange": [
+        204,
+        337
+      ],
+      "voxelRange": [
+        202,
+        341
+      ]
+    },
+    {
+      "x": 350,
+      "referenceRange": [
+        204,
+        339
+      ],
+      "voxelRange": [
+        202,
+        341
+      ]
+    },
+    {
+      "x": 380,
+      "referenceRange": [
+        216,
+        311
+      ],
+      "voxelRange": [
+        220,
+        317
+      ]
+    },
+    {
+      "x": 410,
+      "referenceRange": [
+        222,
+        294
+      ],
+      "voxelRange": [
+        220,
+        306
+      ]
+    },
+    {
+      "x": 440,
+      "referenceRange": [
+        223,
+        280
+      ],
+      "voxelRange": [
+        220,
+        284
+      ]
+    },
+    {
+      "x": 470,
+      "referenceRange": [
+        217,
+        290
+      ],
+      "voxelRange": [
+        213,
+        331
+      ]
+    },
+    {
+      "x": 500,
+      "referenceRange": [
+        212,
+        339
+      ],
+      "voxelRange": [
+        213,
+        341
+      ]
+    },
+    {
+      "x": 530,
+      "referenceRange": [
+        213,
+        318
+      ],
+      "voxelRange": [
+        209,
+        324
+      ]
+    },
+    {
+      "x": 555,
+      "referenceRange": [
+        214,
+        339
+      ],
+      "voxelRange": [
+        213,
+        335
+      ]
+    }
+  ]
+}
