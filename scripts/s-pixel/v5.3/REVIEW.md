@@ -7,10 +7,10 @@
 ## 実行結果
 
 - [GitHub Actions・実行成功](https://github.com/badjoke-lab/evowild-test/actions/runs/46277582056)
-- [最上位原画と原本から作った候補A/B](../../public/s-pixel-lab/v5.3/evidence/reference-and-two-candidates.png)
-- [候補C/D](../../public/s-pixel-lab/v5.3/evidence/reference-and-form-candidates.png)
-- [原画と現行v5.1の輪郭差](../../public/s-pixel-lab/v5.3/evidence/side-silhouette-diagnostic.png)
-- [原画の腹側輪郭へ補正したE/F](../../public/s-pixel-lab/v5.3/evidence/reference-and-outline-candidates.png)
+- [最上位原画と原本から作った候補A/B](../../../public/s-pixel-lab/v5.3/evidence/reference-and-two-candidates.png)
+- [候補C/D](../../../public/s-pixel-lab/v5.3/evidence/reference-and-form-candidates.png)
+- [原画と現行v5.1の輪郭差](../../../public/s-pixel-lab/v5.3/evidence/side-silhouette-diagnostic.png)
+- [原画の腹側輪郭へ補正したE/F](../../../public/s-pixel-lab/v5.3/evidence/reference-and-outline-candidates.png)
 
 | 候補 | 内容 | 静止1姿勢の編集 | 側面シルエットへの影響 |
 |---|---|---|---|
