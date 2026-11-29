@@ -1,0 +1,54 @@
+{
+  "baseline": "v5.1",
+  "reference": "canonical PNG shown unwarped in side panel",
+  "source": "same 128-layer uint8 grid, no mesh, static 1 pose",
+  "screenMeasurement": false,
+  "versions": {
+    "E": {
+      "changedVoxelCells": 192,
+      "added": 0,
+      "removed": 192,
+      "views": {
+        "side_plus": {
+          "colorPixelsChanged": 21,
+          "silhouetteIoUVersusOld": 0.9969883837659544
+        },
+        "side_minus": {
+          "colorPixelsChanged": 21,
+          "silhouetteIoUVersusOld": 0.9969883837659544
+        },
+        "front": {
+          "colorPixelsChanged": 0,
+          "silhouetteIoUVersusOld": 1.0
+        },
+        "rear": {
+          "colorPixelsChanged": 0,
+          "silhouetteIoUVersusOld": 1.0
+        }
+      }
+    },
+    "F": {
+      "changedVoxelCells": 296,
+      "added": 0,
+      "removed": 296,
+      "views": {
+        "side_plus": {
+          "colorPixelsChanged": 30,
+          "silhouetteIoUVersusOld": 0.9956976910942206
+        },
+        "side_minus": {
+          "colorPixelsChanged": 30,
+          "silhouetteIoUVersusOld": 0.9956976910942206
+        },
+        "front": {
+          "colorPixelsChanged": 0,
+          "silhouetteIoUVersusOld": 1.0
+        },
+        "rear": {
+          "colorPixelsChanged": 0,
+          "silhouetteIoUVersusOld": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "format": "indexed-voxel-v1",
+  "dtype": "uint8",
+  "compression": "gzip",
+  "order": [
+    "y",
+    "z",
+    "x"
+  ],
+  "shape": [
+    128,
+    60,
+    283
+  ],
+  "originXYZ": [
+    -420,
+    0,
+    -118.80000000000001
+  ],
+  "stepXYZ": [
+    3,
+    3.625,
+    3.96
+  ],
+  "sideDrawingPivotX": 385,
+  "transparentIndex": 0,
+  "palette": [
+    "#000000",
+    "#171e30",
+    "#242b40",
+    "#354057",
+    "#505d74",
+    "#798499",
+    "#969fb2",
+    "#a9b4cb",
+    "#c7d2e6",
+    "#e4e5e9",
+    "#fff9ef",
+    "#e4f5ff",
+    "#28518c",
+    "#548de2",
+    "#8dcaff",
+    "#38d7ee",
+    "#c99745",
+    "#ffe5a0"
+  ],
+  "period": 0.72,
+  "frames": 24,
+  "stride": 558.0,
+  "referenceSHA256": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+  "reference": "art/s-creature/references/00_s_type_modeling_image_v1.png",
+  "poses": [
+    {
+      "name": "idle",
+      "file": "idle.u8.gz",
+      "sha256": "114a4bc5cec39b05ffb014349030f4f88023fe6a59c54f2b85541d1317037478",
+      "occupied": 82834,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            353.0,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            655.0,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            221.0,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            481.0,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "49bf05f01f716912944b3de4dea276cc44a5ddce17dd303dfeb27e3e227b06d0"
+    }
+  ],
+  "parentSource": "v5/assets/voxels",
+  "parentIndexSHA256": "1b7f33cb00640ebb6bc717d25039f7d691e1d2eec13675bb31bef3c2bdd1cffa",
+  "revision": "v5.3-original-outline-E",
+  "shapeInput": "canonical PNG side mask and saved v5.1 128-layer voxels"
+}

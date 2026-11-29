@@ -1,0 +1,24 @@
+[
+  {
+    "version": "E",
+    "removedVoxelCells": 192,
+    "sourceOccupied": 83026,
+    "candidateOccupied": 82834,
+    "trim": "ventral torso x367:446; canonical registered reference",
+    "unchangedCrestTailDistalLegs": true,
+    "referenceIoU": 0.9114220368626396,
+    "referenceOnlyPixels": 1246,
+    "voxelOnlyPixels": 2046
+  },
+  {
+    "version": "F",
+    "removedVoxelCells": 296,
+    "sourceOccupied": 83026,
+    "candidateOccupied": 82730,
+    "trim": "ventral torso x367:446; canonical registered reference",
+    "unchangedCrestTailDistalLegs": true,
+    "referenceIoU": 0.9137707748758903,
+    "referenceOnlyPixels": 1251,
+    "voxelOnlyPixels": 1945
+  }
+]
