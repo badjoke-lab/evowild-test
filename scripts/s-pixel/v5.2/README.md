@@ -11,9 +11,9 @@
 - 側面-Z: 表示15画素変更・シルエットIoU **1.00000**
 - 正面: 3画素変更・シルエットIoU **0.99912**
 - 背面: 2画素変更・シルエットIoU **0.99912**
-- [セル編集記録](../../../../public/s-pixel-lab/v5.2/evidence/cleanup-report.json)
-- [比較画像](../../../../public/s-pixel-lab/v5.2/evidence/voxel-ray-comparison.png)
-- [画像の元データ](../../../../public/s-pixel-lab/v5.2/evidence/projection-summary.json)
+- [セル編集記録](../../../public/s-pixel-lab/v5.2/evidence/cleanup-report.json)
+- [比較画像](../../../public/s-pixel-lab/v5.2/evidence/voxel-ray-comparison.png)
+- [画像の元データ](../../../public/s-pixel-lab/v5.2/evidence/projection-summary.json)
 
 比較画像は128層セル配列の色付き投影であり、実レースのWebGL描画を代替しない。
 **形状の大局的な差（肩甲部、胸郭、骨盤、大腿、脚、尾）を解決できていない。**
