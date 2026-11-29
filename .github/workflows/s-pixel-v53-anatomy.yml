@@ -31,6 +31,10 @@ jobs:
         run: python scripts/s-pixel/v5.3/compare_form.py
       - name: Diagnose canonical body silhouette against current source grid
         run: python scripts/s-pixel/v5.3/reference_gate.py
+      - name: Fit actual ventral torso voxels to canonical drawing E and F
+        run: python scripts/s-pixel/v5.3/sculpt_reference.py
+      - name: Compare direct shape correction with original S
+        run: python scripts/s-pixel/v5.3/compare_reference.py
       - name: Archive result
         uses: actions/upload-artifact@v4
         with:
@@ -41,6 +45,8 @@ jobs:
             public/s-pixel-lab/v5.3/B/assets/voxels/
             public/s-pixel-lab/v5.3/C/assets/voxels/
             public/s-pixel-lab/v5.3/D/assets/voxels/
+            public/s-pixel-lab/v5.3/E/assets/voxels/
+            public/s-pixel-lab/v5.3/F/assets/voxels/
           retention-days: 14
       - name: Commit experimental evidence (no production changes)
         run: |
