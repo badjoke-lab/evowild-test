@@ -1,0 +1,30 @@
+[
+  {
+    "variant": "A",
+    "added": 183,
+    "removed": 248,
+    "recolored": 0,
+    "changedCells": 431,
+    "occupied": 82961,
+    "shape": [
+      128,
+      60,
+      283
+    ],
+    "pixelRendererUnchanged": true
+  },
+  {
+    "variant": "B",
+    "added": 324,
+    "removed": 348,
+    "recolored": 35,
+    "changedCells": 705,
+    "occupied": 83002,
+    "shape": [
+      128,
+      60,
+      283
+    ],
+    "pixelRendererUnchanged": true
+  }
+]
