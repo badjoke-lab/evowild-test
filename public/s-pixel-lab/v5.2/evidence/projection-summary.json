@@ -1,0 +1,44 @@
+{
+  "source": "saved v5.1 static indexed voxel volume",
+  "candidate": "v5.2 limited cleanup on same voxel grid",
+  "rendering": "native 128-layer first-occupied indexed-color projections, NOT game WebGL",
+  "referenceQualified": false,
+  "conditions": [
+    {
+      "view": "SIDE +Z",
+      "projectedChangedPixels": 9,
+      "silhouetteIoU": 1.0,
+      "raster": [
+        128,
+        283
+      ]
+    },
+    {
+      "view": "SIDE -Z",
+      "projectedChangedPixels": 15,
+      "silhouetteIoU": 1.0,
+      "raster": [
+        128,
+        283
+      ]
+    },
+    {
+      "view": "FRONT -X",
+      "projectedChangedPixels": 3,
+      "silhouetteIoU": 0.9991228070175439,
+      "raster": [
+        128,
+        60
+      ]
+    },
+    {
+      "view": "REAR +X",
+      "projectedChangedPixels": 2,
+      "silhouetteIoU": 0.9991228070175439,
+      "raster": [
+        128,
+        60
+      ]
+    }
+  ]
+}
