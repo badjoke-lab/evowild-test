@@ -84,8 +84,9 @@ def clean(src):
     assert np.array_equal(dst[~np.broadcast_to(EDIT, dst.shape)],
                           src[~np.broadcast_to(EDIT, src.shape)])
     # Preserve floor and lower-leg cell occupancy exactly.
-    assert np.array_equal((dst != 0)[ys[:,None,None] < 195],
-                          (src != 0)[ys[:,None,None] < 195])
+    floor_mask = ys < 195
+    assert np.array_equal((dst != 0)[floor_mask, :, :],
+                          (src != 0)[floor_mask, :, :])
     n_before = int(solid.sum())
     geom = int(remove.sum() + add.sum())
     if geom > max(250, n_before * .015):
