@@ -61,7 +61,7 @@ def sculpt(src,variant):
     shoulder=(X>260)&(X<357)&(Y>230)&(Y<315)&(np.abs(Z)>12)
     chest=(X>332)&(X<446)&(Y>249)&(Y<322)&(np.abs(Z)>14)
     haunch=(X>490)&(X<572)&(Y>254)&(Y<335)&(np.abs(Z)>13)
-    editable=np.broadcast_to(shoulder|chest|haunch,S)
+    editable=np.broadcast_to(shoulder|chest|haunch,S).copy()
     # Do not deform any cell lower than drawing Y=350 (distal limbs/feet).
     editable &= np.broadcast_to((Y<350)&(Y>215),S)
 
