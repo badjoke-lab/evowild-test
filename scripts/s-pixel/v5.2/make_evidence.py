@@ -50,7 +50,7 @@ cases = [
     ("FRONT -X", 2, False, 4),
     ("REAR +X", 2, True, 4),
 ]
-W,H = 1200,1540
+W,H = 1920,1690
 im = Image.new("RGB",(W,H),(14,23,33))
 draw = ImageDraw.Draw(im)
 font_path="/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -75,9 +75,9 @@ for i,(name,axis,reverse,scale) in enumerate(cases):
     y=100+i*352
     draw.text((22,y),f"{name}: changed projected pixels={changed}, silhouette IoU={overlap:.5f}",font=font,fill="white")
     im.paste(oldImage,(28,y+35))
-    im.paste(newImage,(620,y+35))
+    im.paste(newImage,(980,y+35))
     draw.text((28,y+30),"v5.1",font=small,fill=(216,229,239))
-    draw.text((620,y+30),"v5.2",font=small,fill=(216,229,239))
+    draw.text((980,y+30),"v5.2",font=small,fill=(216,229,239))
     summary["conditions"].append({"view":name,"projectedChangedPixels":changed,
                                   "silhouetteIoU":overlap,"raster":list(old.shape)})
     print(name,changed,overlap,flush=True)
