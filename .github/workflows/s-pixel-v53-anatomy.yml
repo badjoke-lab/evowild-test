@@ -1,0 +1,42 @@
+name: S pixel v5.3 anatomical volume gate
+on:
+  push:
+    branches: [exp/s-pixel-v53-form-rework-20261130]
+    paths:
+      - '.github/workflows/s-pixel-v53-anatomy.yml'
+      - 'scripts/s-pixel/v5.3/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  static-candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numeric packages
+        run: python -m pip install numpy scipy pillow
+      - name: Sculpt two actual 128-layer candidates from v5.1
+        run: python scripts/s-pixel/v5.3/sculpt.py
+      - name: Render reference and 128-layer voxel comparison
+        run: python scripts/s-pixel/v5.3/compare.py
+      - name: Archive result
+        uses: actions/upload-artifact@v4
+        with:
+          name: evowild-s-v53-voxel-form-gate
+          path: |
+            public/s-pixel-lab/v5.3/evidence/
+            public/s-pixel-lab/v5.3/A/assets/voxels/
+            public/s-pixel-lab/v5.3/B/assets/voxels/
+          retention-days: 14
+      - name: Commit experimental evidence (no production changes)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/s-pixel-lab/v5.3
+          git diff --cached --quiet || { git commit -m "[S pixel] Save v5.3 anatomical volume comparison"; git push; }
