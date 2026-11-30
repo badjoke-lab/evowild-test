@@ -1,0 +1,984 @@
+{
+  "format": "indexed-voxel-v1",
+  "dtype": "uint8",
+  "compression": "gzip",
+  "order": [
+    "y",
+    "z",
+    "x"
+  ],
+  "shape": [
+    128,
+    60,
+    283
+  ],
+  "originXYZ": [
+    -420,
+    0,
+    -118.80000000000001
+  ],
+  "stepXYZ": [
+    3,
+    3.625,
+    3.96
+  ],
+  "sideDrawingPivotX": 385,
+  "transparentIndex": 0,
+  "palette": [
+    "#000000",
+    "#171e30",
+    "#242b40",
+    "#354057",
+    "#505d74",
+    "#798499",
+    "#969fb2",
+    "#a9b4cb",
+    "#c7d2e6",
+    "#e4e5e9",
+    "#fff9ef",
+    "#e4f5ff",
+    "#28518c",
+    "#548de2",
+    "#8dcaff",
+    "#38d7ee",
+    "#c99745",
+    "#ffe5a0"
+  ],
+  "period": 0.72,
+  "frames": 24,
+  "stride": 558.0,
+  "referenceSHA256": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+  "reference": "art/s-creature/references/00_s_type_modeling_image_v1.png",
+  "poses": [
+    {
+      "name": "idle",
+      "file": "idle.u8.gz",
+      "sha256": "8f8d21783009c975d0936a7aeb5f8b785f1a13759947bb4bfbc25c30bdcdcc82",
+      "occupied": 55028,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            353.0,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            655.0,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            221.0,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            481.0,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "68c43efa878b57336dbaa7521656957220cb523b8f04b11dcf4d3973a5bf3e7b"
+    },
+    {
+      "name": "run-00",
+      "file": "run-00.u8.gz",
+      "sha256": "c9df3e29aa1598473134b2ade1615538c729746f9edc50a9a61c1e0c75ba9a2d",
+      "occupied": 55620,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            342.818,
+            439.595
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            444.416,
+            491.469
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            257.956,
+            427.063
+          ]
+        },
+        "farH": {
+          "contact": true,
+          "toe": [
+            510.94,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "6823b4535739bd277970a625b5222c708da7b9e01ba4512681b963b2bc7d569b"
+    },
+    {
+      "name": "run-01",
+      "file": "run-01.u8.gz",
+      "sha256": "5ed4ff28aa1659785df42e264923943925d641d0674dc4a46bb577b87db1b631",
+      "occupied": 55603,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            319.539,
+            431.425
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            457.198,
+            500.295
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            232.495,
+            431.955
+          ]
+        },
+        "farH": {
+          "contact": true,
+          "toe": [
+            534.19,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "f3184e28416ba29a37959b39bca7e76b5df7483fda90f53e4c42e45aada84a67"
+    },
+    {
+      "name": "run-02",
+      "file": "run-02.u8.gz",
+      "sha256": "9542eea638758b091c805b27f6d5653ccc4f654750b3a278b0cf7ced054d52ce",
+      "occupied": 55873,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            293.944,
+            426.841
+          ]
+        },
+        "nearH": {
+          "contact": true,
+          "toe": [
+            479.32,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            209.462,
+            440.383
+          ]
+        },
+        "farH": {
+          "contact": true,
+          "toe": [
+            557.44,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "09362e55d698b76f128e397ef0919aa20326bd270b7bc0a654ad93b9fd865469"
+    },
+    {
+      "name": "run-03",
+      "file": "run-03.u8.gz",
+      "sha256": "24efb60cf834238f4c3e7d98abf44e6dd5810a5decfcf86436afaafd3c650f3e",
+      "occupied": 55696,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            267.445,
+            426.267
+          ]
+        },
+        "nearH": {
+          "contact": true,
+          "toe": [
+            502.57,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            190.27,
+            451.556
+          ]
+        },
+        "farH": {
+          "contact": true,
+          "toe": [
+            580.69,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "f37854562760d3e464b6fb72e242e0254b633744701d2deebf407cc8bd7bb8d2"
+    },
+    {
+      "name": "run-04",
+      "file": "run-04.u8.gz",
+      "sha256": "005c2f955f1d83c066d491bad712796cc0a492eb384d71ec1fcd901cc7a36384",
+      "occupied": 55876,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            241.455,
+            429.755
+          ]
+        },
+        "nearH": {
+          "contact": true,
+          "toe": [
+            525.82,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            176.332,
+            464.396
+          ]
+        },
+        "farH": {
+          "contact": true,
+          "toe": [
+            603.94,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "039e6b2aca4c1c0474fdec29bbddd3f6ec147869770570d2190e5a2a803851e5"
+    },
+    {
+      "name": "run-05",
+      "file": "run-05.u8.gz",
+      "sha256": "1ce0a844443bc03f05cc036e0bba7e2d472c5c228e6f1ff3f84cdd631fad9d72",
+      "occupied": 56163,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            217.385,
+            436.985
+          ]
+        },
+        "nearH": {
+          "contact": true,
+          "toe": [
+            549.07,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            169.059,
+            477.602
+          ]
+        },
+        "farH": {
+          "contact": true,
+          "toe": [
+            627.19,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "28bec81ed8f9e3fb79f1bfa83373caf9c12fc8988d0712d6571555fd94144047"
+    },
+    {
+      "name": "run-06",
+      "file": "run-06.u8.gz",
+      "sha256": "9fbe43470f6cacc9311e4a3dcb48742c9f947b87c76de16b86ca2ada5d08c02d",
+      "occupied": 56202,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            196.648,
+            447.28
+          ]
+        },
+        "nearH": {
+          "contact": true,
+          "toe": [
+            572.32,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            169.864,
+            489.689
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            647.453,
+            498.352
+          ]
+        }
+      },
+      "parentSHA256": "88eed32f5281526182c4e2dd3c8590aa99d2fdefa3ebd83432b108f8b11af92a"
+    },
+    {
+      "name": "run-07",
+      "file": "run-07.u8.gz",
+      "sha256": "5378038b117a2e73becb9c827657002ddae13fbf17469129cd7d4005e412ca9d",
+      "occupied": 56193,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            180.656,
+            459.659
+          ]
+        },
+        "nearH": {
+          "contact": true,
+          "toe": [
+            595.57,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            180.159,
+            498.904
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            657.341,
+            488.241
+          ]
+        }
+      },
+      "parentSHA256": "13a5b1eb08a318284fa2f1c9b3092a0b003ce2e2ba2be47b513acc745b13baf2"
+    },
+    {
+      "name": "run-08",
+      "file": "run-08.u8.gz",
+      "sha256": "58031feab45ea5288b8ab856f07005cae82b2805f9f9192fdcc7ba9c55d1cf05",
+      "occupied": 56187,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            170.821,
+            472.895
+          ]
+        },
+        "nearH": {
+          "contact": true,
+          "toe": [
+            618.82,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": true,
+          "toe": [
+            200.74,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            657.796,
+            475.118
+          ]
+        }
+      },
+      "parentSHA256": "f3a8caf378154d2f9bc2b0982f119ad2ebd04bbe6629fa927555b873e8075ed6"
+    },
+    {
+      "name": "run-09",
+      "file": "run-09.u8.gz",
+      "sha256": "617cb60850506041ad95fb51dffd8b27ca025ca6284b30d3e5cb7e85aa622344",
+      "occupied": 56243,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            168.555,
+            485.568
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            641.312,
+            500.75
+          ]
+        },
+        "farF": {
+          "contact": true,
+          "toe": [
+            223.99,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            650.229,
+            460.855
+          ]
+        }
+      },
+      "parentSHA256": "5e95644f9cee24cdd37693e4d0507d0f70399ac6127464ecd120f12ea6562f31"
+    },
+    {
+      "name": "run-10",
+      "file": "run-10.u8.gz",
+      "sha256": "4ac8bba16713cb6bf68571e4c27a415686ab18344c72c74bf5ec504b3ded2f9e",
+      "occupied": 56056,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            175.27,
+            496.053
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            654.942,
+            492.342
+          ]
+        },
+        "farF": {
+          "contact": true,
+          "toe": [
+            247.24,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            636.053,
+            447.048
+          ]
+        }
+      },
+      "parentSHA256": "7c6ab24f484ffb78528b68fb9fd7d70df5754feacbadf5d55607774750aa020c"
+    },
+    {
+      "name": "run-11",
+      "file": "run-11.u8.gz",
+      "sha256": "e0a17e5a926f4f09ffe00b6c1511e6a76a7027770093b7dae9b8e92e969e7e2d",
+      "occupied": 55763,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            192.379,
+            501.962
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            658.63,
+            480.063
+          ]
+        },
+        "farF": {
+          "contact": true,
+          "toe": [
+            270.49,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            616.681,
+            435.091
+          ]
+        }
+      },
+      "parentSHA256": "cebae7b5a6d9d4d2243378a452dcfe88175989c4215dbe55540833ce190aafc6"
+    },
+    {
+      "name": "run-12",
+      "file": "run-12.u8.gz",
+      "sha256": "5c0f31d8db78ace52fe08ff04434e622817920c8ea8df0efc6c80fa401f8c900",
+      "occupied": 55434,
+      "feet": {
+        "nearF": {
+          "contact": true,
+          "toe": [
+            215.62,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            653.788,
+            466.017
+          ]
+        },
+        "farF": {
+          "contact": true,
+          "toe": [
+            293.74,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            593.524,
+            426.136
+          ]
+        }
+      },
+      "parentSHA256": "7dfee265a640aa003efcc43eac4cde9f58304765d20b7b03744654be60524d42"
+    },
+    {
+      "name": "run-13",
+      "file": "run-13.u8.gz",
+      "sha256": "7c2002c7b95081d4df3480f38988f6344f46ed34d02d92b29f5b567fa8d5aa1e",
+      "occupied": 55146,
+      "feet": {
+        "nearF": {
+          "contact": true,
+          "toe": [
+            238.87,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            641.829,
+            451.874
+          ]
+        },
+        "farF": {
+          "contact": true,
+          "toe": [
+            316.99,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            567.995,
+            421.024
+          ]
+        }
+      },
+      "parentSHA256": "74f62861c7b1499bf0a1192cb4cd74b4353eb48694e9498547244d6f6788c51d"
+    },
+    {
+      "name": "run-14",
+      "file": "run-14.u8.gz",
+      "sha256": "d43999bc00e79027b73feb50b778b59e1a0f1984a9731b8a20c55b5721092feb",
+      "occupied": 54954,
+      "feet": {
+        "nearF": {
+          "contact": true,
+          "toe": [
+            262.12,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            624.165,
+            439.104
+          ]
+        },
+        "farF": {
+          "contact": true,
+          "toe": [
+            340.24,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            541.505,
+            420.227
+          ]
+        }
+      },
+      "parentSHA256": "e0681c4199e41e3b77f0b20e1a6012c26c413c4b2b4788d0dd8abf24bab649fb"
+    },
+    {
+      "name": "run-15",
+      "file": "run-15.u8.gz",
+      "sha256": "72f810df639f6cc063e1695d57d1609c61a9596cc6dac2771c98c6d9d1bfd352",
+      "occupied": 54941,
+      "feet": {
+        "nearF": {
+          "contact": true,
+          "toe": [
+            285.37,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            602.208,
+            428.954
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            363.405,
+            501.789
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            515.467,
+            423.82
+          ]
+        }
+      },
+      "parentSHA256": "8982c34b2849d3a039baa722af24e5f2d2b16687123f134d31ebbdc1b8df63a4"
+    },
+    {
+      "name": "run-16",
+      "file": "run-16.u8.gz",
+      "sha256": "cf36e4bfa63704b5b6cbd9ba6547561d4f6d66a6f47d9207ee1b40afca38abca",
+      "occupied": 55117,
+      "feet": {
+        "nearF": {
+          "contact": true,
+          "toe": [
+            308.62,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            577.37,
+            422.384
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            379.631,
+            495.339
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            491.293,
+            431.47
+          ]
+        }
+      },
+      "parentSHA256": "c00dd176b08b6ca2a185744f0628be165f506be5cb41c5d6a7214a7cb2dcf68e"
+    },
+    {
+      "name": "run-17",
+      "file": "run-17.u8.gz",
+      "sha256": "8ceb64c542b798365b4df8acad9e172fdb57c97bb2f47e757981fd2ea992d0b8",
+      "occupied": 54961,
+      "feet": {
+        "nearF": {
+          "contact": true,
+          "toe": [
+            331.87,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            551.063,
+            420.004
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            385.576,
+            484.612
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            470.396,
+            442.464
+          ]
+        }
+      },
+      "parentSHA256": "2c871915eff4ec7cc3b0e768deea13eaa7f46a9e81119be9962bba26e23d1a4e"
+    },
+    {
+      "name": "run-18",
+      "file": "run-18.u8.gz",
+      "sha256": "a2eccfda81e906ed9c7db5a6ef0cc6605ed014b6c6a69fa4192c108cc441b3c3",
+      "occupied": 55194,
+      "feet": {
+        "nearF": {
+          "contact": true,
+          "toe": [
+            355.12,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            524.7,
+            422.034
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            382.652,
+            471.837
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            454.187,
+            455.755
+          ]
+        }
+      },
+      "parentSHA256": "0cd88046fe4e08e552c9acd8291839ba7b58143407bc525f115019b78524f7f9"
+    },
+    {
+      "name": "run-19",
+      "file": "run-19.u8.gz",
+      "sha256": "32687ad4ea9bc8390d87bdf3724409fc16018ee52638ea42abcbdd7086d6a33b",
+      "occupied": 55450,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            375.048,
+            498.326
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            499.692,
+            428.286
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            372.273,
+            458.62
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            444.078,
+            470.027
+          ]
+        }
+      },
+      "parentSHA256": "af57dc34c4b178439e4b124f7db863440e454d325fe54085ac103285fe422800"
+    },
+    {
+      "name": "run-20",
+      "file": "run-20.u8.gz",
+      "sha256": "70ee21a4f62a483877f647e3591728b0fd86222bf1d5b76112a673a913fd7c6f",
+      "occupied": 55685,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            384.531,
+            488.802
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            477.453,
+            438.181
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            355.849,
+            446.365
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            441.482,
+            483.757
+          ]
+        }
+      },
+      "parentSHA256": "4ae5888c4d9a97509e4f117d4b0229d5e536b6ac4bf9f2705977e069a08ecad0"
+    },
+    {
+      "name": "run-21",
+      "file": "run-21.u8.gz",
+      "sha256": "86fa9f01a74d6a22e56e8bda519c3061f5ac1b7d514c62b1a6dc2c7a6600ba0c",
+      "occupied": 55703,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            384.637,
+            476.566
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            459.393,
+            450.784
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            334.793,
+            436.283
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            447.812,
+            495.202
+          ]
+        }
+      },
+      "parentSHA256": "6128e9a0e5984781760231cacf24cace9017e9b06044cdfa26215f46e6af3c71"
+    },
+    {
+      "name": "run-22",
+      "file": "run-22.u8.gz",
+      "sha256": "a90d9a66b8c79d0643de5ab417aee04e30c1c261f340ced7f44557af3d5e8326",
+      "occupied": 55607,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            376.779,
+            463.337
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            446.926,
+            464.868
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            310.518,
+            429.332
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            464.478,
+            501.878
+          ]
+        }
+      },
+      "parentSHA256": "0a54738472fe35039fac5947f4b8c5ad3d288ae1e9fe8b609ab7607940b3266d"
+    },
+    {
+      "name": "run-23",
+      "file": "run-23.u8.gz",
+      "sha256": "21570c7509aff58546a6fd63717460676fb329264f4d1666571ef3a90f25d883",
+      "occupied": 55346,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            362.369,
+            450.585
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            441.462,
+            478.98
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            284.435,
+            426.161
+          ]
+        },
+        "farH": {
+          "contact": true,
+          "toe": [
+            487.69,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "84449949e94c2e7d636e981e544299ac0aadc3f58b12a77dc44465ef2e1c5745"
+    }
+  ],
+  "parentSource": "v5.1/assets/voxels",
+  "parentIndexSHA256": "717ed8e49729a6d4fddd49317b57ae91de61e2e5cfd6d3081a2b49bfe5034e59",
+  "revision": "reference-v1-anatomical-sections",
+  "shapeInput": "saved v5.1 volume; manually authored anatomical section replacements; PNG-only design",
+  "anatomySHA256": "243413bee9d56ad8d0df2b0f1ced8a0a15d8f4f0533195c6d6c66e215dc39a93"
+}

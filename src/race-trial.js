@@ -14,12 +14,14 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
   panel.hidden = false;
   const count = byId('trial-count'), field = byId('trial-field'), mode = byId('trial-mode');
   const pixelStudy=query.get('pixelStudy')==='1';
-  const pixelRevision51=pixelStudy&&(query.get('pixelRevision')==='5.1'||query.get('look')==='pixel-v5.1');
-  const pixelVersion=value=>value==='pixel-v5.1'?'v5.1':value==='pixel-v5'?'v5':'v4.1';
+  const referenceStudy=pixelStudy&&(query.get('pixelRevision')==='reference-v1'||query.get('look')==='pixel-reference-v1');
+  const pixelRevision51=referenceStudy||pixelStudy&&(query.get('pixelRevision')==='5.1'||query.get('look')==='pixel-v5.1');
+  const pixelVersion=value=>value==='pixel-reference-v1'?'reference-v1':value==='pixel-v5.1'?'v5.1':value==='pixel-v5'?'v5':'v4.1';
   const formStudy=!pixelStudy&&query.get('sForm')==='1';
   if(pixelStudy){
     mode.replaceChildren(new Option('旧ピクセル v4.1','pixel'),new Option('候補ピクセル v5','pixel-v5'));
     if(pixelRevision51){mode.options[1].textContent='現行ピクセル v5';mode.add(new Option('改修ピクセル v5.1','pixel-v5.1'));}
+    if(referenceStudy)mode.add(new Option('新候補 R1（原画断面設計）','pixel-reference-v1'));
     panel.querySelector('h2').textContent='S型ピクセル造形比較';
   }
   if(formStudy){
@@ -29,7 +31,7 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
   count.value = String(fieldSize); field.value = sprintField ? 's' : 'mixed';
   mode.value = query.get('look') === 'classic' ? 'classic' : 'pixel';
   if(formStudy&&query.get('look')==='form')mode.value='form';
-  if(pixelStudy){const requested=query.get('look');mode.value=[...mode.options].some(o=>o.value===requested)?requested:pixelRevision51?'pixel-v5.1':'pixel-v5';}
+  if(pixelStudy){const requested=query.get('look');mode.value=[...mode.options].some(o=>o.value===requested)?requested:referenceStudy?'pixel-reference-v1':pixelRevision51?'pixel-v5.1':'pixel-v5';}
   byId('trial-apply').onclick = () => {
     const next = new URL(location.href);
     for (const [k,v] of [['count',count.value],['field',field.value],['look',mode.value]]) next.searchParams.set(k,v);
@@ -101,7 +103,7 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
     const c=renderer.domElement;
     saved=null;
     run={schema:'evowild-ridge-race/1',protocol:'ridge-oval-30hz-24warm-96raf-v1',
-      integrated_build:pixelStudy?(pixelRevision51?'ridge-pixel-sculpt-v5.1':'ridge-pixel-sculpt-v5'):formStudy?'ridge-s-form-20261128':'ridge-surface-ground-1',started_at:new Date().toISOString(),device_label:byId('trial-device').value,renderer:gpu(),
+      integrated_build:pixelStudy?(referenceStudy?'ridge-reference-voxel-r1':pixelRevision51?'ridge-pixel-sculpt-v5.1':'ridge-pixel-sculpt-v5'):formStudy?'ridge-s-form-20261128':'ridge-surface-ground-1',started_at:new Date().toISOString(),device_label:byId('trial-device').value,renderer:gpu(),
       user_agent:navigator.userAgent,dpr:devicePixelRatio,raster:[c.width,c.height],mobile,
       version:mode.value==='classic'?'classic':mode.value==='form'?'s-form-20261128':pixelVersion(mode.value),camera:view,count:racers.length,s_count:sCount,
       field:sprintField?'s':'mixed',antialias:renderer.getContext().getContextAttributes().antialias,

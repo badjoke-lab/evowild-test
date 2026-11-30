@@ -1,0 +1,14 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S型 原画断面設計 R1</title><link rel="stylesheet" href="../review.css"><style>article{max-width:1600px;margin:auto}article img,video{width:100%;display:block;margin:16px 0 30px;background:#000}h2{margin-top:36px}.files{display:flex;flex-wrap:wrap;gap:18px}</style></head><body><header><a href="../index.html">← 4版の操作デモ</a><span>S–01 · REFERENCE VOXEL SCULPT R1</span></header><main><article>
+<h1>原画の輪郭から、128層の形状を設計し直す</h1><p>Codex版v5.1を出発点に、肩・胸郭・腰・骨盤・大腿・四脚・頭冠・尾の断面を直接改修しました。旧版は別保存のまま維持しています。</p>
+<h2>原画と4版の同条件比較</h2><p>上から原画、v4.1、v5、v5.1、新候補R1。全レンダーは同倍率・同視点・同じ描画方式。原画は各方向を一律2/3倍とし、個別に変形して合わせていません。</p><a href="comparison.png"><img src="comparison.png" alt="原画とv4.1、v5、v5.1、R1の側面・正面・背面・45度比較"></a>
+<h2>形状設計の対応位置</h2><p>赤：肩と頭冠・尾軸、緑：胸郭面と首、黄：骨盤面と尾枝、紫：胴の上下輪郭。基準PNG上の設計注釈です。</p><a href="reference-design-annotations.png"><img src="reference-design-annotations.png" alt="原画上の断面設計線"></a>
+<h2>24姿勢・4方向</h2><p>左からv4.1、v5、v5.1、R1。既存の0.72秒周期・接地タイミングを保持しています。</p><video controls loop preload="metadata" src="gait-comparison.mp4"></video><details><summary>全24姿勢</summary><a href="gait-24.png"><img src="gait-24.png" alt="4版の24姿勢一覧"></a></details>
+<h2>Ridge Oval · 1体</h2><p>左v5.1、右R1。同じゲーム時刻、前半Race・後半Follow。動画の30fpsは再生条件であり、造形の評価や実機性能の数値ではありません。</p><video controls loop preload="metadata" src="ridge-1-comparison.mp4"></video>
+<h2>18体混走</h2><p>S/P/E/Aの混走、既存のFollow対象#06 Aとカメラを維持。</p><video controls loop preload="metadata" src="ridge-18-comparison.mp4"></video>
+<h2>50体</h2><video controls loop preload="metadata" src="ridge-50-comparison.mp4"></video><details><summary>実走動画のRace／Follow比較画像</summary><a href="ridge-overview.png"><img src="ridge-overview.png" alt="1体・18体・50体の同時刻Race／Follow比較"></a></details>
+<h2>操作デモ</h2><p><a href="../index.html">比較画面を開く</a>：視点、128/64層、表面LOD、走行再生とコマ送り。Ridgeでも4版を切り替えられます。</p><video controls preload="metadata" src="operation-demo.mp4"></video>
+<h2>128層原本と断面</h2><a href="voxel-comparison.png"><img src="voxel-comparison.png" alt="4版の128層原本の直接描画"></a><a href="sections.png"><img src="sections.png" alt="水平断面と実際に変更した占有セル"></a>
+<h2>近景から遠景</h2><a href="lod-comparison.png"><img src="lod-comparison.png" alt="4版の同条件LOD比較"></a>
+<h2>造形の確認と残る差</h2><p>肩の面の重なり、胸から腰への絞り、上腕・大腿と細い脚軸の違い、頭冠と尾の曲率をv5.1から改修しました。原画の斜め図と固定45度の投影差、128層で表せない細線・微細面は残っています。FPSやテスト成功を造形品質の合格理由にはしていません。</p>
+<p class="files"><a href="static-gate.json">静止確認</a><a href="cell-diff.json">セル変更記録</a><a href="verification.json">原本・接地・旧版保持</a><a href="ridge-validation.json">実走・カメラ一致</a><a href="capture-settings.json">撮影条件</a><a href="ui-check.json">操作・LOD</a><a href="media-check.json">動画再生</a><a href="../README.md">入力と再現手順</a></p>
+</article></main></body></html>

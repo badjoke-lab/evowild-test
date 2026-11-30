@@ -57,7 +57,7 @@ async function json(relative) {
 
 export async function loadActors(THREE, renderer, racers, {variant='v4.1'}={}) {
   let SurfaceType=Surface, meta, atlas;
-  if(variant==='v5'||variant==='v5.1'){
+  if(['v5','v5.1','reference-v1'].includes(variant)){
     SurfaceType=(await import(new URL(`../s-pixel-lab/${variant}/surface.js`,import.meta.url).href)).Surface;
     const base=new URL(`../s-pixel-lab/${variant}/assets/`,import.meta.url);
     const descriptor=await json(`${variant}/assets/directions.json`);
