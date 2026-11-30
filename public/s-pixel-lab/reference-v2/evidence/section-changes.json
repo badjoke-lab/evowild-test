@@ -1,0 +1,182 @@
+{
+  "sourceShape": [
+    128,
+    60,
+    283
+  ],
+  "patchDefinition": "scripts/s-pixel/reference-v2/anatomy.json",
+  "sections": [
+    {
+      "plane": "x",
+      "requestedPNG": 270,
+      "actualPNG": 269.5,
+      "index": 101,
+      "yIndexRange": [
+        24,
+        88
+      ],
+      "before": 396,
+      "after": 507,
+      "added": 111,
+      "removed": 0
+    },
+    {
+      "plane": "x",
+      "requestedPNG": 294,
+      "actualPNG": 293.5,
+      "index": 109,
+      "yIndexRange": [
+        24,
+        88
+      ],
+      "before": 561,
+      "after": 667,
+      "added": 127,
+      "removed": 21
+    },
+    {
+      "plane": "x",
+      "requestedPNG": 318,
+      "actualPNG": 317.5,
+      "index": 117,
+      "yIndexRange": [
+        24,
+        88
+      ],
+      "before": 505,
+      "after": 577,
+      "added": 82,
+      "removed": 10
+    },
+    {
+      "plane": "x",
+      "requestedPNG": 350,
+      "actualPNG": 350.5,
+      "index": 128,
+      "yIndexRange": [
+        24,
+        88
+      ],
+      "before": 488,
+      "after": 558,
+      "added": 85,
+      "removed": 15
+    },
+    {
+      "plane": "x",
+      "requestedPNG": 390,
+      "actualPNG": 389.5,
+      "index": 141,
+      "yIndexRange": [
+        24,
+        88
+      ],
+      "before": 310,
+      "after": 402,
+      "added": 94,
+      "removed": 2
+    },
+    {
+      "plane": "x",
+      "requestedPNG": 510,
+      "actualPNG": 509.5,
+      "index": 181,
+      "yIndexRange": [
+        24,
+        88
+      ],
+      "before": 512,
+      "after": 641,
+      "added": 139,
+      "removed": 10
+    },
+    {
+      "plane": "x",
+      "requestedPNG": 540,
+      "actualPNG": 539.5,
+      "index": 191,
+      "yIndexRange": [
+        24,
+        88
+      ],
+      "before": 363,
+      "after": 462,
+      "added": 102,
+      "removed": 3
+    },
+    {
+      "plane": "x",
+      "requestedPNG": 565,
+      "actualPNG": 566.5,
+      "index": 200,
+      "yIndexRange": [
+        24,
+        88
+      ],
+      "before": 159,
+      "after": 217,
+      "added": 69,
+      "removed": 11
+    },
+    {
+      "plane": "y",
+      "requestedPNG": 244,
+      "actualPNG": 242.8125,
+      "index": 71,
+      "before": 2075,
+      "after": 2241,
+      "added": 198,
+      "removed": 32
+    },
+    {
+      "plane": "y",
+      "requestedPNG": 264,
+      "actualPNG": 264.5625,
+      "index": 65,
+      "before": 2163,
+      "after": 2536,
+      "added": 377,
+      "removed": 4
+    },
+    {
+      "plane": "y",
+      "requestedPNG": 286,
+      "actualPNG": 286.3125,
+      "index": 59,
+      "before": 1501,
+      "after": 1846,
+      "added": 345,
+      "removed": 0
+    },
+    {
+      "plane": "y",
+      "requestedPNG": 306,
+      "actualPNG": 304.4375,
+      "index": 54,
+      "before": 888,
+      "after": 1147,
+      "added": 277,
+      "removed": 18
+    },
+    {
+      "plane": "y",
+      "requestedPNG": 328,
+      "actualPNG": 326.1875,
+      "index": 48,
+      "before": 256,
+      "after": 313,
+      "added": 85,
+      "removed": 28
+    },
+    {
+      "plane": "y",
+      "requestedPNG": 360,
+      "actualPNG": 358.8125,
+      "index": 39,
+      "before": 134,
+      "after": 194,
+      "added": 60,
+      "removed": 0
+    }
+  ]
+}

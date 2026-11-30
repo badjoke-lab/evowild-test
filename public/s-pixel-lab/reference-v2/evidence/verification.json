@@ -1,0 +1,145 @@
+{
+  "sourceHEAD": "8cbab01a19a1b9d43649ef1935c905851bd23560",
+  "referenceSHA256": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+  "scope": "one idle source only; no run assets, far atlas or race integration",
+  "sourceReproductionSHA256": "e8cfe530d2d883f5bdf3fb079a5517f3dce6bd815151090ca68b18f8b9f6f997",
+  "protectedCellsAndCollarDifference": 0,
+  "preserved": {
+    "face-and-original-feet": {
+      "cells": 5267,
+      "difference": 0,
+      "SHA256": "91a2dbdcc5bb069f17f0d9ac602951fafaa4c23b1d8d11c9f36c347ba2670d32"
+    },
+    "neck": {
+      "cells": 5355,
+      "difference": 0,
+      "SHA256": "7c9953ce81e7894eca6c6fe6ce5d2ec41e501b14fbbfe1a9d7b7282b9ddee314"
+    },
+    "dorsal-ridges": {
+      "cells": 1548,
+      "difference": 0,
+      "SHA256": "d861e325b032669c7b7b2105461dcbb097014a9cb71d90df180ca956493a4428"
+    },
+    "crest": {
+      "cells": 2192,
+      "difference": 0,
+      "SHA256": "ac6b00e40e6cc70c3b24b9219cb61d40917a9c91e95f389fd2761c833375ee1a"
+    },
+    "tail-axis-and-branches": {
+      "cells": 3842,
+      "difference": 0,
+      "SHA256": "932bdad530497c09b78f3cbc4ed367b698507b2039afa95abdaa033fa8abea58"
+    }
+  },
+  "contactBottomLayers": 20,
+  "contactCellAndInkDifference": 0,
+  "componentsR1": [
+    55024,
+    2,
+    1,
+    1
+  ],
+  "componentsR2": [
+    62848,
+    2,
+    1,
+    1
+  ],
+  "inheritedDetachedTailCells": 4,
+  "jointAnchorsUnchangedRigPNG": {
+    "nearF": [
+      [
+        287.0,
+        283.0
+      ],
+      [
+        332.0,
+        320.0
+      ],
+      [
+        353.0,
+        360.0
+      ],
+      [
+        374.0,
+        451.0
+      ],
+      [
+        353.0,
+        502.0
+      ]
+    ],
+    "nearH": [
+      [
+        521.0,
+        247.0
+      ],
+      [
+        579.0,
+        326.0
+      ],
+      [
+        637.0,
+        370.0
+      ],
+      [
+        676.0,
+        453.0
+      ],
+      [
+        655.0,
+        502.0
+      ]
+    ],
+    "farF": [
+      [
+        279.0,
+        285.0
+      ],
+      [
+        298.0,
+        329.0
+      ],
+      [
+        265.804488,
+        360.693044
+      ],
+      [
+        242.0,
+        451.0
+      ],
+      [
+        221.0,
+        502.0
+      ]
+    ],
+    "farH": [
+      [
+        513.0,
+        249.0
+      ],
+      [
+        489.0,
+        325.0
+      ],
+      [
+        544.721081,
+        371.852546
+      ],
+      [
+        502.0,
+        453.0
+      ],
+      [
+        481.0,
+        502.0
+      ]
+    ]
+  },
+  "oldTrackedAssetsAndCodeUnchanged": true,
+  "stack128Difference": 0,
+  "stack64OccupancyDifference": 0,
+  "runtimeSourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+  "matchedStaticImages": 20,
+  "repeatedCaptureBitIdentical": true
+}

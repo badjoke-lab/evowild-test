@@ -1,0 +1,116 @@
+{
+  "pose": "idle",
+  "before": 55028,
+  "after": 62852,
+  "added": 8745,
+  "removed": 921,
+  "repainted": 18253,
+  "unchanged": 35854,
+  "components": [
+    62848,
+    2,
+    1,
+    1
+  ],
+  "protectedDifference": 0,
+  "operations": [
+    {
+      "region": "remove-only-targeted-R1-body-and-proximal-sections",
+      "added": 0,
+      "removed": 34524,
+      "repainted": 0,
+      "unchanged": 20504
+    },
+    {
+      "region": "deeper-thoracic-vault-and-pelvic-root-sections",
+      "added": 29063,
+      "removed": 0,
+      "repainted": 0,
+      "unchanged": 20504
+    },
+    {
+      "region": "fixed-joint-humerus-elbow-femur-knee-and-upper-shaft-sections",
+      "added": 9198,
+      "removed": 0,
+      "repainted": 2473,
+      "unchanged": 47094
+    },
+    {
+      "region": "posterior-costal-vault",
+      "added": 932,
+      "removed": 0,
+      "repainted": 490,
+      "unchanged": 58275
+    },
+    {
+      "region": "ventral-oblique-costal-return",
+      "added": 318,
+      "removed": 0,
+      "repainted": 1114,
+      "unchanged": 58583
+    },
+    {
+      "region": "caudal-scapular-overlap",
+      "added": 165,
+      "removed": 0,
+      "repainted": 455,
+      "unchanged": 59560
+    },
+    {
+      "region": "cranial-scapular-volume",
+      "added": 997,
+      "removed": 0,
+      "repainted": 449,
+      "unchanged": 59731
+    },
+    {
+      "region": "central-oblique-scapular-volume",
+      "added": 556,
+      "removed": 0,
+      "repainted": 1222,
+      "unchanged": 59955
+    },
+    {
+      "region": "iliac-crown-and-lateral-root",
+      "added": 647,
+      "removed": 0,
+      "repainted": 1814,
+      "unchanged": 59919
+    },
+    {
+      "region": "femoral-oblique-shell",
+      "added": 153,
+      "removed": 0,
+      "repainted": 1062,
+      "unchanged": 61318
+    },
+    {
+      "region": "humeral-root-and-front-face",
+      "added": 55,
+      "removed": 0,
+      "repainted": 692,
+      "unchanged": 61841
+    },
+    {
+      "region": "forearm-tapered-face",
+      "added": 24,
+      "removed": 0,
+      "repainted": 232,
+      "unchanged": 62356
+    },
+    {
+      "region": "carpal-spur-embedded-root",
+      "added": 187,
+      "removed": 0,
+      "repainted": 185,
+      "unchanged": 62427
+    },
+    {
+      "region": "hock-angular-root",
+      "added": 53,
+      "removed": 0,
+      "repainted": 153,
+      "unchanged": 62646
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "scope": "static idle only",
+  "renderer": "unchanged v4.1 pixel surface and shader",
+  "rows": [
+    {
+      "file": "reference-v1-surface-side.png",
+      "version": "reference-v1",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "07339eb3af258eee75b4b59829e3221839c0c30653554c86523d7ad8e4808de6"
+    },
+    {
+      "file": "reference-v2-surface-side.png",
+      "version": "reference-v2",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "6eb582e17ffe9e7c0e8de704b3c010018280d71e5281aa93227658c9804cd3dc"
+    },
+    {
+      "file": "reference-v1-stack-side.png",
+      "version": "reference-v1",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "7da9fd58ba15846ce9380e6a876620eaf65eb67a94972d3c4ad3442f029dd30f"
+    },
+    {
+      "file": "reference-v2-stack-side.png",
+      "version": "reference-v2",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "481a4b513cc2fc2c817340d1a1d6939ca9cb12098eda41a19599b3222ce2b158"
+    },
+    {
+      "file": "reference-v1-surface-front.png",
+      "version": "reference-v1",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "d46aac5a2e04f90a3b1a58b9eb433d4c511ef53c68af003cd4e6ba3cd07161cd"
+    },
+    {
+      "file": "reference-v2-surface-front.png",
+      "version": "reference-v2",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "9387f3f9d4b0e43f691bf32e8435335941d79f0c6d6e23fc485956f15969ec70"
+    },
+    {
+      "file": "reference-v1-stack-front.png",
+      "version": "reference-v1",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "86a8e48ecf9fa59045c12445badf00b3a950c39392d38ff4cd817ad569884b67"
+    },
+    {
+      "file": "reference-v2-stack-front.png",
+      "version": "reference-v2",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "21edca5daca64bdddcd509c58e895c117de032d2470277b2829469e75cd82c3c"
+    },
+    {
+      "file": "reference-v1-surface-rear.png",
+      "version": "reference-v1",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "d584b506326983aa5f6ccf8749d5f7d240d7ccf64c35e2865a88c9393e884092"
+    },
+    {
+      "file": "reference-v2-surface-rear.png",
+      "version": "reference-v2",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "40d0bbd24ed17915d82ddfff67ea0d87d189e3674e8141ecc2c526d36bbd9283"
+    },
+    {
+      "file": "reference-v1-stack-rear.png",
+      "version": "reference-v1",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "45885a3aba2db262ba7701b18b6b234c063f119822be63c4817c26b057285ab7"
+    },
+    {
+      "file": "reference-v2-stack-rear.png",
+      "version": "reference-v2",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "a205b673670147ff75e608340f667af030f79f887124f25ceea42c8f7c24f926"
+    },
+    {
+      "file": "reference-v1-surface-quarter.png",
+      "version": "reference-v1",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "2bedac213d6696d20f134bbce5b669471ffc7d9caebd3779fdbbaee63b4245f2"
+    },
+    {
+      "file": "reference-v2-surface-quarter.png",
+      "version": "reference-v2",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "ea998c7ab29c8ac02ccb31ea0f31af6bf289713d5d43be5655b422a858ffabcc"
+    },
+    {
+      "file": "reference-v1-stack-quarter.png",
+      "version": "reference-v1",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "c4f47faae681456dd4081054c572473c6a834e393e160fcc61146589454f09e0"
+    },
+    {
+      "file": "reference-v2-stack-quarter.png",
+      "version": "reference-v2",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "1d23a229588e7932b9b8860d548f9d6f073ec8679a36a652b71b820f61ae05f4"
+    },
+    {
+      "file": "reference-v1-surface-top.png",
+      "version": "reference-v1",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "dcd71d691dccbef962b1c51630874b833818a958d5b919c3c8187c0c1b5887b9"
+    },
+    {
+      "file": "reference-v2-surface-top.png",
+      "version": "reference-v2",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "f9d027bf6451a71e05eece654a52daf04f27695595f3746dbd09da05f2ade195"
+    },
+    {
+      "file": "reference-v1-stack-top.png",
+      "version": "reference-v1",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "fc550a0386fb2f37b98126281e117ec7232cd35a30d8b1cc6b3bef6d4b23abba"
+    },
+    {
+      "file": "reference-v2-stack-top.png",
+      "version": "reference-v2",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "8b5922e84f2feced96cd30b66b11d9c4458987d3ea4463c92544142d06451814"
+    }
+  ],
+  "noGLBOrRunningOrFarAssetRequests": true
+}

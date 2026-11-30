@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S型 R2 · 静止造形比較</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../reference-v1/review.css"></head>
+<body><header><a href="evidence/review.html">比較画像と断面記録</a><span>S–01 · R2 STATIC SCULPT</span></header><main>
+<h1>S型 R1 / R2 · 静止1体の造形比較</h1><p>肩甲部・胸郭・骨盤・上腕・大腿の奥行きと接続を比較します。頭冠・尾・足先はR1の実セルを保持。</p>
+<div class="controls" id="views"><button data-yaw="0" data-tilt="0">側面</button><button data-yaw="-90" data-tilt="0">正面</button><button data-yaw="90" data-tilt="0">背面</button><button data-yaw="-45" data-tilt="13">斜め45°</button><button data-yaw="0" data-tilt="90">上面（構造確認）</button></div>
+<div class="controls"><label>表示 <select id="method"><option value="surface">既存ピクセル表面</option><option value="stack">128層原本</option><option value="stack64">64層断面</option></select></label><label>倍率 <input id="zoom" type="range" min="0.5" max="2" step="0.01" value="1"></label></div>
+<div class="pair"><figure><figcaption>R1 <small>入力原本</small></figcaption><canvas id="r1"></canvas></figure><figure><figcaption>R2 <small>局所の断面・表面勾配を修正</small></figcaption><canvas id="r2"></canvas></figure></div>
+<p id="loading" role="status">素材を準備中…</p><p>ドラッグで両方の視点を変更。全身の上面は構造確認用です。原画の上面は尾の部分図として扱います。</p>
+<details><summary>唯一の最上位基準原画</summary><img class="reference" src="../v5/reference.png" alt="S型の最上位基準原画"><p>SHA256 93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6</p></details>
+</main><script type="module" src="review.js"></script></body></html>
