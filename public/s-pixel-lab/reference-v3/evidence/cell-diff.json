@@ -1,0 +1,138 @@
+{
+  "pose": "idle",
+  "before": 62852,
+  "after": 64836,
+  "added": 3008,
+  "removed": 1024,
+  "repainted": 2014,
+  "unchanged": 59814,
+  "components": [
+    64832,
+    2,
+    1,
+    1
+  ],
+  "protectedDifference": 0,
+  "operations": [
+    {
+      "name": "anterior-rounded-scapular-face",
+      "kind": "rounded-section-loft",
+      "added": 985,
+      "removed": 28,
+      "repainted": 147,
+      "unchanged": 62677
+    },
+    {
+      "name": "central-scapular-crown-and-rounded-lower-return",
+      "kind": "rounded-section-loft",
+      "added": 723,
+      "removed": 87,
+      "repainted": 280,
+      "unchanged": 63442
+    },
+    {
+      "name": "posterior-scapular-step",
+      "kind": "rounded-section-loft",
+      "added": 366,
+      "removed": 198,
+      "repainted": 289,
+      "unchanged": 63958
+    },
+    {
+      "name": "rounded-posterior-costal-vault",
+      "kind": "rounded-section-loft",
+      "added": 651,
+      "removed": 4,
+      "repainted": 267,
+      "unchanged": 64342
+    },
+    {
+      "name": "humeral-belly-and-elbow-taper",
+      "kind": "rounded-section-loft",
+      "added": 193,
+      "removed": 42,
+      "repainted": 179,
+      "unchanged": 65039
+    },
+    {
+      "name": "forearm-crown-below-elbow",
+      "kind": "rounded-section-loft",
+      "added": 99,
+      "removed": 2,
+      "repainted": 79,
+      "unchanged": 65330
+    },
+    {
+      "name": "iliac-flare-and-femoral-outer-ridge",
+      "kind": "rounded-section-loft",
+      "added": 675,
+      "removed": 450,
+      "repainted": 721,
+      "unchanged": 64337
+    },
+    {
+      "name": "femoral-knee-ridge",
+      "kind": "rounded-section-loft",
+      "added": 19,
+      "removed": 107,
+      "repainted": 126,
+      "unchanged": 65500
+    },
+    {
+      "name": "anterior-central-scapular-overlap",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 149,
+      "repainted": 89,
+      "unchanged": 65407
+    },
+    {
+      "name": "central-posterior-scapular-step",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 134,
+      "repainted": 71,
+      "unchanged": 65291
+    },
+    {
+      "name": "oblique-costal-rebate",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 174,
+      "repainted": 104,
+      "unchanged": 65084
+    },
+    {
+      "name": "lower-thoracic-fold",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 78,
+      "repainted": 40,
+      "unchanged": 65070
+    },
+    {
+      "name": "humeral-root-rebate",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 48,
+      "repainted": 31,
+      "unchanged": 65031
+    },
+    {
+      "name": "elbow-neck",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 22,
+      "repainted": 21,
+      "unchanged": 65019
+    },
+    {
+      "name": "iliac-femoral-plane-change",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 204,
+      "repainted": 144,
+      "unchanged": 64692
+    }
+  ]
+}

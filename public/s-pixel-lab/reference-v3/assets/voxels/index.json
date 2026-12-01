@@ -1,0 +1,98 @@
+{
+  "format": "indexed-voxel-v1",
+  "dtype": "uint8",
+  "compression": "gzip",
+  "order": [
+    "y",
+    "z",
+    "x"
+  ],
+  "shape": [
+    128,
+    60,
+    283
+  ],
+  "originXYZ": [
+    -420,
+    0,
+    -118.80000000000001
+  ],
+  "stepXYZ": [
+    3,
+    3.625,
+    3.96
+  ],
+  "sideDrawingPivotX": 385,
+  "transparentIndex": 0,
+  "palette": [
+    "#000000",
+    "#171e30",
+    "#242b40",
+    "#354057",
+    "#505d74",
+    "#798499",
+    "#969fb2",
+    "#a9b4cb",
+    "#c7d2e6",
+    "#e4e5e9",
+    "#fff9ef",
+    "#e4f5ff",
+    "#28518c",
+    "#548de2",
+    "#8dcaff",
+    "#38d7ee",
+    "#c99745",
+    "#ffe5a0"
+  ],
+  "period": 0.72,
+  "frames": 0,
+  "stride": 558.0,
+  "referenceSHA256": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+  "reference": "art/s-creature/references/00_s_type_modeling_image_v1.png",
+  "poses": [
+    {
+      "name": "idle",
+      "file": "idle.u8.gz",
+      "sha256": "972ba389b73275ab987ceff9130659459957f69d9d5268a0d51e57dcadffc159",
+      "occupied": 64836,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            353.0,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            655.0,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            221.0,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            481.0,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "e8cfe530d2d883f5bdf3fb079a5517f3dce6bd815151090ca68b18f8b9f6f997"
+    }
+  ],
+  "parentSource": "reference-v2/assets/voxels",
+  "parentIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+  "revision": "reference-v3-rounded-static-sections",
+  "shapeInput": "saved R2 idle cells; authored curved cross-sections and real shallow rebates",
+  "anatomySHA256": "bb4ac5efb82b1ac2cf19b73c6a67b19b0f06351ca19dc1e6ea903c15eb8b5851",
+  "scope": "static-only; no running poses or race integration",
+  "protectedMaskSHA256": "a8b91385bb5227ba558d352d6248435766362e1a1594a09162ea1dc8d06fdf5f"
+}

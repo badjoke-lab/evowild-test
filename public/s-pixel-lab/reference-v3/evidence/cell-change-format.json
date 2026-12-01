@@ -1,0 +1,25 @@
+{
+  "file": "cell-changes.u32.gz",
+  "dtype": "little-endian uint32",
+  "shape": [
+    6046,
+    4
+  ],
+  "columns": [
+    "C-order flat index in [128,60,283]",
+    "R2 palette index",
+    "R3 palette index",
+    "last authored region"
+  ],
+  "regions": {
+    "1": "scapular faces",
+    "2": "costal vault",
+    "3": "humerus and forearm",
+    "4": "pelvis thigh knee",
+    "5": "scapular overlaps",
+    "6": "thoracic grooves",
+    "7": "root and elbow rebates",
+    "8": "iliac femoral rebate"
+  },
+  "unchangedCellsOmitted": true
+}
