@@ -1,0 +1,647 @@
+{
+  "scope": "static idle only",
+  "renderer": "unchanged v4.1 pixel surface and shader",
+  "rows": [
+    {
+      "file": "reference-v1-surface-side.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "07339eb3af258eee75b4b59829e3221839c0c30653554c86523d7ad8e4808de6"
+    },
+    {
+      "file": "reference-v2-surface-side.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "6eb582e17ffe9e7c0e8de704b3c010018280d71e5281aa93227658c9804cd3dc"
+    },
+    {
+      "file": "reference-v3-surface-side.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "4d5f9efd8b16079e6bd32209de23120dd279cdb04bc6500e3aff3275092692f5"
+    },
+    {
+      "file": "reference-v4-surface-side.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "c42a78b58c7ab6ddc14f2318b21298368e78ec3e007efa5e2d72624928dc4167"
+    },
+    {
+      "file": "reference-v1-stack-side.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "7da9fd58ba15846ce9380e6a876620eaf65eb67a94972d3c4ad3442f029dd30f"
+    },
+    {
+      "file": "reference-v2-stack-side.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "481a4b513cc2fc2c817340d1a1d6939ca9cb12098eda41a19599b3222ce2b158"
+    },
+    {
+      "file": "reference-v3-stack-side.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "3d0e2778176b5c430f5be1be350da47afa67786f70e0e79d293281c7c0f86f9b"
+    },
+    {
+      "file": "reference-v4-stack-side.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": 0,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "c39b7b32a16c638c00a76ee269c98cf47be9a91dab3b3665bd9ca5c96389a3f6"
+    },
+    {
+      "file": "reference-v1-surface-front.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "d46aac5a2e04f90a3b1a58b9eb433d4c511ef53c68af003cd4e6ba3cd07161cd"
+    },
+    {
+      "file": "reference-v2-surface-front.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "9387f3f9d4b0e43f691bf32e8435335941d79f0c6d6e23fc485956f15969ec70"
+    },
+    {
+      "file": "reference-v3-surface-front.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "a0755f4859412810c279547f2cdbf9b37ca906fe91023d6b3892dfa36e6cc413"
+    },
+    {
+      "file": "reference-v4-surface-front.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "fb6adf294a04ef906b1f79ff3e3745d3617f6191296084d2b310b8e55ea29ae6"
+    },
+    {
+      "file": "reference-v1-stack-front.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "86a8e48ecf9fa59045c12445badf00b3a950c39392d38ff4cd817ad569884b67"
+    },
+    {
+      "file": "reference-v2-stack-front.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "21edca5daca64bdddcd509c58e895c117de032d2470277b2829469e75cd82c3c"
+    },
+    {
+      "file": "reference-v3-stack-front.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "36083861ea7fe913af82c38f8d28cc1e13368ed9b27029ef19f204eced902e70"
+    },
+    {
+      "file": "reference-v4-stack-front.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": -90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "fcf5594d0fecce34c03c2a63988a17938b1f96ef8f208986c0c76577ebed3a12"
+    },
+    {
+      "file": "reference-v1-surface-rear.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "d584b506326983aa5f6ccf8749d5f7d240d7ccf64c35e2865a88c9393e884092"
+    },
+    {
+      "file": "reference-v2-surface-rear.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "40d0bbd24ed17915d82ddfff67ea0d87d189e3674e8141ecc2c526d36bbd9283"
+    },
+    {
+      "file": "reference-v3-surface-rear.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "9d12765fa4ec6e5541ac6cbb66d4847399143cefc81e1a7efe9e673aa94c1be1"
+    },
+    {
+      "file": "reference-v4-surface-rear.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "64af8352071f4f6780247aac4e43a079c64c3849556e79866cc3fa9d175b67b5"
+    },
+    {
+      "file": "reference-v1-stack-rear.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "45885a3aba2db262ba7701b18b6b234c063f119822be63c4817c26b057285ab7"
+    },
+    {
+      "file": "reference-v2-stack-rear.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "a205b673670147ff75e608340f667af030f79f887124f25ceea42c8f7c24f926"
+    },
+    {
+      "file": "reference-v3-stack-rear.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "71a340d039ea47b2a6a33d35e5b16cc7b5588faaae968af34702c172301b9c52"
+    },
+    {
+      "file": "reference-v4-stack-rear.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": 90,
+      "tilt": 0,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "8eccfa8c5e95855c5ce460fe4958b3fd3f8f6042511664ec03787290d6c17970"
+    },
+    {
+      "file": "reference-v1-surface-quarter.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "2bedac213d6696d20f134bbce5b669471ffc7d9caebd3779fdbbaee63b4245f2"
+    },
+    {
+      "file": "reference-v2-surface-quarter.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "ea998c7ab29c8ac02ccb31ea0f31af6bf289713d5d43be5655b422a858ffabcc"
+    },
+    {
+      "file": "reference-v3-surface-quarter.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "6fee826129131b6d2875155d00f71f3fe0cd13306f9f1b5a1401a636874d8fa6"
+    },
+    {
+      "file": "reference-v4-surface-quarter.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "06f8300618d3abe4f8b2fe05bea20557ca65689f5942a371a2757afad31a62a4"
+    },
+    {
+      "file": "reference-v1-stack-quarter.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "c4f47faae681456dd4081054c572473c6a834e393e160fcc61146589454f09e0"
+    },
+    {
+      "file": "reference-v2-stack-quarter.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "1d23a229588e7932b9b8860d548f9d6f073ec8679a36a652b71b820f61ae05f4"
+    },
+    {
+      "file": "reference-v3-stack-quarter.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "bf3040fdc83d98125ffba006418862e04254ec67273e0050fadf124151e5b7c7"
+    },
+    {
+      "file": "reference-v4-stack-quarter.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": -45,
+      "tilt": 13,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "ba061f87e099e877f5c7bc19a8f5b9318de145045fe4822d8bb9627d2e3fc0e7"
+    },
+    {
+      "file": "reference-v1-surface-top.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "dcd71d691dccbef962b1c51630874b833818a958d5b919c3c8187c0c1b5887b9"
+    },
+    {
+      "file": "reference-v2-surface-top.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "f9d027bf6451a71e05eece654a52daf04f27695595f3746dbd09da05f2ade195"
+    },
+    {
+      "file": "reference-v3-surface-top.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "199a19a1c9f25ca71d2cb6a84e3604bb2f0a79c75f083e4eb4fccb6b4bf464fd"
+    },
+    {
+      "file": "reference-v4-surface-top.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "surface",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "1a168096d60fb816dbd13afe85c565aa71f2d383910eae6efbba83c277711f39"
+    },
+    {
+      "file": "reference-v1-stack-top.png",
+      "version": "reference-v1",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v1/assets/runtime/index.json",
+      "sourceIndexSHA256": "39967a74da1c4934943309e1e83f4e72da5db78be123b17e4e0a988ff9c975e1",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "fc550a0386fb2f37b98126281e117ec7232cd35a30d8b1cc6b3bef6d4b23abba"
+    },
+    {
+      "file": "reference-v2-stack-top.png",
+      "version": "reference-v2",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v2/assets/runtime/index.json",
+      "sourceIndexSHA256": "99f8b34f9ec6a197ec514fc65c8934a6c0c606816c4bd01234cb72b84dc48495",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "8b5922e84f2feced96cd30b66b11d9c4458987d3ea4463c92544142d06451814"
+    },
+    {
+      "file": "reference-v3-stack-top.png",
+      "version": "reference-v3",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v3/assets/runtime/index.json",
+      "sourceIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "5916681ed479d14fa348350dd52a7757f10d3bc61f717e43063c6fcea08af935"
+    },
+    {
+      "file": "reference-v4-stack-top.png",
+      "version": "reference-v4",
+      "assetPath": "/evowild-test/s-pixel-lab/reference-v4/assets/runtime/index.json",
+      "sourceIndexSHA256": "e0378256a765a9c0908921850be67cafc49ff62674bc3ba585af93f606e4fc5f",
+      "yaw": 0,
+      "tilt": 90,
+      "method": "stack",
+      "raster": [
+        640,
+        400
+      ],
+      "magnification": 1,
+      "heroAA": 0,
+      "sha256": "7f96296d7884dd638aa1d0a849bbd8cf26e007128590d2a19b26db817a303271"
+    }
+  ],
+  "noGLBOrRunningOrFarAssetRequests": true
+}

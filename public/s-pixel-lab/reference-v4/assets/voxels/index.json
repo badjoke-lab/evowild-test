@@ -1,0 +1,100 @@
+{
+  "format": "indexed-voxel-v1",
+  "dtype": "uint8",
+  "compression": "gzip",
+  "order": [
+    "y",
+    "z",
+    "x"
+  ],
+  "shape": [
+    128,
+    60,
+    283
+  ],
+  "originXYZ": [
+    -420,
+    0,
+    -118.80000000000001
+  ],
+  "stepXYZ": [
+    3,
+    3.625,
+    3.96
+  ],
+  "sideDrawingPivotX": 385,
+  "transparentIndex": 0,
+  "palette": [
+    "#000000",
+    "#171e30",
+    "#242b40",
+    "#354057",
+    "#505d74",
+    "#798499",
+    "#969fb2",
+    "#a9b4cb",
+    "#c7d2e6",
+    "#e4e5e9",
+    "#fff9ef",
+    "#e4f5ff",
+    "#28518c",
+    "#548de2",
+    "#8dcaff",
+    "#38d7ee",
+    "#c99745",
+    "#ffe5a0"
+  ],
+  "period": 0.72,
+  "frames": 0,
+  "stride": 558.0,
+  "referenceSHA256": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+  "reference": "art/s-creature/references/00_s_type_modeling_image_v1.png",
+  "poses": [
+    {
+      "name": "idle",
+      "file": "idle.u8.gz",
+      "sha256": "be1a4b463ce6d97168ed8bf07ffdf446f47691b0cf23c5329ba10629b957ced5",
+      "occupied": 65058,
+      "feet": {
+        "nearF": {
+          "contact": false,
+          "toe": [
+            353.0,
+            502.0
+          ]
+        },
+        "nearH": {
+          "contact": false,
+          "toe": [
+            655.0,
+            502.0
+          ]
+        },
+        "farF": {
+          "contact": false,
+          "toe": [
+            221.0,
+            502.0
+          ]
+        },
+        "farH": {
+          "contact": false,
+          "toe": [
+            481.0,
+            502.0
+          ]
+        }
+      },
+      "parentSHA256": "972ba389b73275ab987ceff9130659459957f69d9d5268a0d51e57dcadffc159"
+    }
+  ],
+  "parentSource": "reference-v3/assets/voxels",
+  "parentIndexSHA256": "f2e5a59f252984dc98dfb78d926f62f951079f1ae7eb8eeff4c932337bb5c1ce",
+  "revision": "reference-v4-static-shoulder-chest-pelvis",
+  "shapeInput": "saved R3 idle cells; shoulder ramps, recessed and tensioned thoracic planes, iliac/femoral root facets",
+  "anatomySHA256": "92ac10450c8b8e5cee9e617aece63e38a4c24934442c99efa09dfcc13dbc38db",
+  "scope": "static-only; no running poses or race integration",
+  "protectedMaskSHA256": "e0343bda115162965145e22eb9fe671d0c8e1c1bcbd959ee642d7dec81614901",
+  "parentProtectedMaskSHA256": "a8b91385bb5227ba558d352d6248435766362e1a1594a09162ea1dc8d06fdf5f",
+  "parentEditRegionsSHA256": "a390353634cd3ac57c11fd3e64b86de80adbfd235b562515d0f3628474ed4f36"
+}

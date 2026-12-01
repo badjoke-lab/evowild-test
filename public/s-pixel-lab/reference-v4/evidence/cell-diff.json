@@ -1,0 +1,106 @@
+{
+  "pose": "idle",
+  "before": 64836,
+  "after": 65058,
+  "added": 1422,
+  "removed": 1200,
+  "repainted": 1748,
+  "unchanged": 61888,
+  "components": [
+    65054,
+    2,
+    1,
+    1
+  ],
+  "protectedDifference": 0,
+  "operations": [
+    {
+      "name": "anterior-scapular-upper-roll",
+      "kind": "rounded-section-loft",
+      "added": 450,
+      "removed": 35,
+      "repainted": 282,
+      "unchanged": 64519
+    },
+    {
+      "name": "central-scapular-to-thorax-saddle",
+      "kind": "rounded-section-loft",
+      "added": 371,
+      "removed": 164,
+      "repainted": 528,
+      "unchanged": 64559
+    },
+    {
+      "name": "posterior-scapular-thoracic-return",
+      "kind": "rounded-section-loft",
+      "added": 113,
+      "removed": 211,
+      "repainted": 442,
+      "unchanged": 64805
+    },
+    {
+      "name": "medial-thoracic-recess",
+      "kind": "rounded-section-loft",
+      "added": 0,
+      "removed": 645,
+      "repainted": 274,
+      "unchanged": 64441
+    },
+    {
+      "name": "lateral-thoracic-tension-face",
+      "kind": "rounded-section-loft",
+      "added": 166,
+      "removed": 18,
+      "repainted": 232,
+      "unchanged": 64465
+    },
+    {
+      "name": "ventral-thoracic-fold-into-sternum",
+      "kind": "rounded-section-loft",
+      "added": 46,
+      "removed": 30,
+      "repainted": 148,
+      "unchanged": 64685
+    },
+    {
+      "name": "iliac-lateral-fan",
+      "kind": "rounded-section-loft",
+      "added": 178,
+      "removed": 102,
+      "repainted": 226,
+      "unchanged": 64551
+    },
+    {
+      "name": "femoral-root-offset-face",
+      "kind": "rounded-section-loft",
+      "added": 411,
+      "removed": 92,
+      "repainted": 203,
+      "unchanged": 64660
+    },
+    {
+      "name": "scapular-fold-continuation",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 51,
+      "repainted": 43,
+      "unchanged": 65180
+    },
+    {
+      "name": "iliac-to-femoral-root-lip",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 119,
+      "repainted": 74,
+      "unchanged": 65030
+    },
+    {
+      "name": "inner-thoracic-oblique-fold",
+      "kind": "shallow-cell-rebate",
+      "added": 0,
+      "removed": 46,
+      "repainted": 30,
+      "unchanged": 65028
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "cell-changes.u32.gz",
+  "dtype": "little-endian uint32",
+  "shape": [
+    4370,
+    4
+  ],
+  "columns": [
+    "C-order flat index in [128,60,283]",
+    "R3 palette index",
+    "R4 palette index",
+    "last authored region"
+  ],
+  "regions": {
+    "1": "upper scapular transitions",
+    "2": "recessed inner thorax",
+    "3": "lateral and ventral tension faces",
+    "4": "iliac outer fan",
+    "5": "femoral root offset face",
+    "6": "scapular fold",
+    "7": "iliac femoral lip",
+    "8": "inner thoracic fold"
+  },
+  "unchangedCellsOmitted": true
+}

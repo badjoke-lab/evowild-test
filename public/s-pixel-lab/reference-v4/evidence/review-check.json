@@ -1,0 +1,115 @@
+{
+  "rows": [
+    {
+      "width": 1440,
+      "method": "surface",
+      "idle": true,
+      "layers": 128,
+      "errors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "versions": [
+        "reference-v1",
+        "reference-v2",
+        "reference-v3",
+        "reference-v4"
+      ]
+    },
+    {
+      "width": 1440,
+      "method": "stack",
+      "idle": true,
+      "layers": 128,
+      "errors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "versions": [
+        "reference-v1",
+        "reference-v2",
+        "reference-v3",
+        "reference-v4"
+      ]
+    },
+    {
+      "width": 1440,
+      "method": "stack64",
+      "idle": true,
+      "layers": 64,
+      "errors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "versions": [
+        "reference-v1",
+        "reference-v2",
+        "reference-v3",
+        "reference-v4"
+      ]
+    },
+    {
+      "width": 390,
+      "method": "surface",
+      "idle": true,
+      "layers": 128,
+      "errors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "versions": [
+        "reference-v1",
+        "reference-v2",
+        "reference-v3",
+        "reference-v4"
+      ]
+    },
+    {
+      "width": 390,
+      "method": "stack",
+      "idle": true,
+      "layers": 128,
+      "errors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "versions": [
+        "reference-v1",
+        "reference-v2",
+        "reference-v3",
+        "reference-v4"
+      ]
+    },
+    {
+      "width": 390,
+      "method": "stack64",
+      "idle": true,
+      "layers": 64,
+      "errors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "versions": [
+        "reference-v1",
+        "reference-v2",
+        "reference-v3",
+        "reference-v4"
+      ]
+    }
+  ],
+  "brokenImages": 0,
+  "errors": [],
+  "staticOnly": true
+}
