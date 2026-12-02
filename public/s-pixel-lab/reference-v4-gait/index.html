@@ -1,0 +1,10 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S型 R4 · 独立走行造形検証</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../reference-v1/review.css"></head><body>
+<header><a href="evidence/review.html">比較動画・問題姿勢・検証記録</a><span>S–01 · R4 GAIT EXPERIMENT</span></header><main>
+<h1>S型 R1 / R4 · 24姿勢の走行造形比較</h1><p>同じ周期・同じ視点で比較します。R4は製品採用前の独立実験です。</p>
+<div class="controls" id="views"><button data-yaw="0" data-tilt="0">側面</button><button data-yaw="-90" data-tilt="0">正面</button><button data-yaw="90" data-tilt="0">背面</button><button data-yaw="-45" data-tilt="13">斜め45°</button></div>
+<div class="controls"><button id="play">走行を再生</button><button id="idle">静止原本</button><label>姿勢 <input id="pose" type="range" min="0" max="23" step="1" value="0"></label><output id="phase">静止</output><label>再生速度 <select id="speed"><option value="1">通常</option><option value="0.5">1/2</option><option value="0.25">1/4</option></select></label></div>
+<div class="controls"><label>表示 <select id="method"><option value="surface">既存ピクセル表面</option><option value="stack">128層原本</option><option value="stack64">64層断面</option></select></label><label>倍率 <input id="zoom" type="range" min="0.5" max="2" step="0.01" value="1"></label></div>
+<div class="pair"><figure><figcaption>R1 <small>既存24姿勢</small></figcaption><canvas id="r1"></canvas></figure><figure><figcaption>R4 <small>局所断面を関節変形へ展開</small></figcaption><canvas id="r4"></canvas></figure></div>
+<p id="loading" role="status">素材を準備中…</p><p>ドラッグで両方の視点を変更。静止R1〜R4・レースロジックは保持。Ridge Ovalへの統合は行っていません。</p>
+<details><summary>唯一の最上位基準原画</summary><img class="reference" src="../v5/reference.png" alt="S型の最上位基準原画"></details>
+</main><script type="module" src="review.js"></script></body></html>

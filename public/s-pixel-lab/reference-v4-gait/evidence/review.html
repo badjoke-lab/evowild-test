@@ -1,0 +1,23 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R4 24姿勢 · 動画と問題記録</title><link rel="icon" href="data:,"><style>
+:root{color-scheme:dark;font:16px system-ui;background:#111b20;color:#e4eae8}body{max-width:1280px;margin:auto;padding:24px}a{color:#93ded1}p{line-height:1.8}h1{font-size:28px}h2{font-size:22px;margin-top:40px}video,img{display:block;max-width:100%;height:auto;background:#000;margin:14px 0}video{width:100%}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.notice{border-left:4px solid #e9b777;padding:12px 20px;background:#253039}li{margin:10px 0}@media(max-width:720px){.grid{grid-template-columns:1fr}body{padding:16px}}
+</style></head><body><a href="../index.html">24姿勢を操作して比較</a> · <a href="../README.md">実装・再現手順</a>
+<h1>S型 R1 / R4 — 24姿勢の走行造形検証</h1>
+<p class="notice">独立実験。製品採用の判定は行っていません。後脚の過伸長、強い関節の折り返し、骨盤上端の突出、接地指定と足先セルの不一致が残ります。静止R4や既存リグを変更せず、問題を姿勢番号で記録しています。</p>
+<h2>走行周期全体の4方向比較</h2><p>各段の左がR1、右がR4。上から側面・正面・背面・斜め45°。周期0.72秒、24姿勢を12周。カメラ・倍率・既存ピクセル表面シェーダーは共通です。補間生成はしていません。</p>
+<video controls loop playsinline preload="metadata" src="r1-r4-four-directions.mp4"></video>
+<p><a href="r1-r4-four-directions.mp4">通常速度MP4</a> · <a href="r1-r4-four-directions-half-speed.mp4">1/2速度MP4</a></p>
+<div class="grid">
+<section><h2>側面</h2><video controls loop playsinline preload="metadata" src="r1-r4-side.mp4"></video><a href="contact-sheet-side.png">24姿勢一覧</a></section>
+<section><h2>正面</h2><video controls loop playsinline preload="metadata" src="r1-r4-front.mp4"></video><a href="contact-sheet-front.png">24姿勢一覧</a></section>
+<section><h2>背面</h2><video controls loop playsinline preload="metadata" src="r1-r4-rear.mp4"></video><a href="contact-sheet-rear.png">24姿勢一覧</a></section>
+<section><h2>斜め45°</h2><video controls loop playsinline preload="metadata" src="r1-r4-quarter.mp4"></video><a href="contact-sheet-quarter.png">24姿勢一覧</a></section>
+</div>
+<h2>肩・胸・骨盤の周期内比較</h2><p>丸みと胸の溝は残りますが、白い肩面から細い上腕への切り替わりは急です。骨盤上端は姿勢04〜16で背中より強く立ち上がります。連結セルが保たれていることだけで自然な造形とは判定しません。</p>
+<a href="continuity-shoulder-chest.png"><img loading="lazy" src="continuity-shoulder-chest.png" alt="6姿勢の肩甲部と胸内側をR1/R4で比較"></a>
+<a href="continuity-pelvis-thigh.png"><img loading="lazy" src="continuity-pelvis-thigh.png" alt="6姿勢の骨盤と大腿をR1/R4で比較"></a>
+<h2>問題のある姿勢</h2><p>拡大図の橙線は既存リグの関節位置です。表面の細部を隠さないよう、上段には線のない原寸画像を併記しています。</p>
+<ul><li><a href="issue-08-far-hind.png">08：奥側後脚の下腿が2.039倍に伸びる</a></li><li><a href="issue-12-near-hind.png">12：手前側後脚の下腿が2.009倍に伸びる</a></li><li><a href="issue-00-folded-foreleg.png">00：奥側前脚の強い折り返し</a></li><li><a href="issue-18-folded-hindleg.png">18：手前側後脚の約153°の折り返し</a></li><li><a href="issue-08-pelvis-root.png">08：骨盤上端が背中から突出</a></li><li><a href="issue-06-foot-contact.png">06：非接地指定でも奥側後足に接地セルが残る</a></li></ul>
+<img loading="lazy" src="issue-08-pelvis-root.png" alt="姿勢08の骨盤上端の問題を拡大">
+<h2>検証・原本</h2><p><a href="validation.json">関節・接地・連結性の全24姿勢記録</a> · <a href="motion-review.md">目視所見と未解決事項</a> · <a href="cell-diff.json">操作ごとのセル変更</a> · <a href="capture-settings.json">実際の描画版・姿勢・撮影条件</a> · <a href="../assets/voxels/index.json">128層原本の索引</a></p>
+<h2>唯一の最上位基準</h2><p>原画は静止造形と種の形状を照合する基準です。走行時の関節位置の正解が描かれた資料ではありません。</p><img loading="lazy" src="../../v5/reference.png" alt="S型の最上位基準原画">
+</body></html>

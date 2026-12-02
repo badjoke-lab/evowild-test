@@ -1,0 +1,102 @@
+{
+  "videos": [
+    {
+      "file": "r1-r4-four-directions-half-speed.mp4",
+      "sha256": "0b938053ab7cf948d0eac431a0ae5f9ff95db1b4c6ba852578ed596029be456b",
+      "sourcePoses": 24,
+      "cycles": 12,
+      "noInterpolation": true,
+      "encoding": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 1792,
+        "avg_frame_rate": "50/3",
+        "duration": "17.280000",
+        "nb_read_frames": "288"
+      },
+      "decodeErrors": 0
+    },
+    {
+      "file": "r1-r4-four-directions.mp4",
+      "sha256": "b55c5ea6b9b4e3d1112a74ae8f64c818737d7036a3828a12b0ee5f60a724e5c0",
+      "sourcePoses": 24,
+      "cycles": 12,
+      "noInterpolation": true,
+      "encoding": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 1792,
+        "avg_frame_rate": "100/3",
+        "duration": "8.640000",
+        "nb_read_frames": "288"
+      },
+      "decodeErrors": 0
+    },
+    {
+      "file": "r1-r4-front.mp4",
+      "sha256": "f04123e39f5abbae37ce7c34d86e6ce8397674186576b26240d439fed28bd372",
+      "sourcePoses": 24,
+      "cycles": 12,
+      "noInterpolation": true,
+      "encoding": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 448,
+        "avg_frame_rate": "100/3",
+        "duration": "8.640000",
+        "nb_read_frames": "288"
+      },
+      "decodeErrors": 0
+    },
+    {
+      "file": "r1-r4-quarter.mp4",
+      "sha256": "b01e1062b3911bfb68e9a10ae44c4eacf111fc4b495ec2a88c8b526719bd7f53",
+      "sourcePoses": 24,
+      "cycles": 12,
+      "noInterpolation": true,
+      "encoding": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 448,
+        "avg_frame_rate": "100/3",
+        "duration": "8.640000",
+        "nb_read_frames": "288"
+      },
+      "decodeErrors": 0
+    },
+    {
+      "file": "r1-r4-rear.mp4",
+      "sha256": "3344211326f49cbdf0ef6299c804a6ffb95ea613790641d6b5d41a2507045117",
+      "sourcePoses": 24,
+      "cycles": 12,
+      "noInterpolation": true,
+      "encoding": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 448,
+        "avg_frame_rate": "100/3",
+        "duration": "8.640000",
+        "nb_read_frames": "288"
+      },
+      "decodeErrors": 0
+    },
+    {
+      "file": "r1-r4-side.mp4",
+      "sha256": "028983f6651f8c67cc6f8e38db4b1181c00076ac15014ed240c6d8d6d014a04d",
+      "sourcePoses": 24,
+      "cycles": 12,
+      "noInterpolation": true,
+      "encoding": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 448,
+        "avg_frame_rate": "100/3",
+        "duration": "8.640000",
+        "nb_read_frames": "288"
+      },
+      "decodeErrors": 0
+    }
+  ],
+  "captureImagesVerified": 232,
+  "note": "Encoding frame rate is not a game performance measurement."
+}

@@ -1,0 +1,242 @@
+{
+  "issues": [
+    {
+      "file": "issue-08-far-hind.png",
+      "frame": 8,
+      "view": "side",
+      "chain": "farH",
+      "cropXYXY": [
+        357,
+        141,
+        561,
+        333
+      ],
+      "scale": 3,
+      "jointOverlay": true,
+      "finding": "奥側後脚の下腿が静止長の2.039倍。R1と共通のリグ到達範囲超過。"
+    },
+    {
+      "file": "issue-12-near-hind.png",
+      "frame": 12,
+      "view": "side",
+      "chain": "nearH",
+      "cropXYXY": [
+        355,
+        145,
+        561,
+        330
+      ],
+      "scale": 3,
+      "jointOverlay": true,
+      "finding": "手前側後脚の下腿が静止長の2.009倍。膝下が伸び切り、張りを失う。"
+    },
+    {
+      "file": "issue-00-folded-foreleg.png",
+      "frame": 0,
+      "view": "quarter",
+      "chain": "farF",
+      "cropXYXY": [
+        230,
+        179,
+        301,
+        291
+      ],
+      "scale": 3,
+      "jointOverlay": true,
+      "finding": "奥側前脚が胸の下で強く折れる。分離は修正済みだが関節の見分けは弱い。"
+    },
+    {
+      "file": "issue-18-folded-hindleg.png",
+      "frame": 18,
+      "view": "quarter",
+      "chain": "nearH",
+      "cropXYXY": [
+        372,
+        128,
+        463,
+        268
+      ],
+      "scale": 3,
+      "jointOverlay": true,
+      "finding": "手前側後脚の膝下が約153°折り返す。脚同士の重なりで関節を読み取りにくい。"
+    },
+    {
+      "file": "issue-08-pelvis-root.png",
+      "frame": 8,
+      "view": "quarter",
+      "chain": "nearH",
+      "cropXYXY": [
+        347,
+        107,
+        455,
+        270
+      ],
+      "scale": 3,
+      "jointOverlay": true,
+      "finding": "骨盤上端が背中から強く突き出す。セルは連結するが、付け根の稜線は硬い。"
+    },
+    {
+      "file": "issue-06-foot-contact.png",
+      "frame": 6,
+      "view": "side",
+      "chain": "farH",
+      "cropXYXY": [
+        366,
+        142,
+        547,
+        340
+      ],
+      "scale": 3,
+      "jointOverlay": true,
+      "finding": "非接地指定の奥側後足に最下層28セルが残る。R1と同じ足形・足首回転に由来。"
+    }
+  ],
+  "continuity": [
+    {
+      "area": "shoulder-chest",
+      "frame": 0,
+      "view": "quarter",
+      "cropXYXY": [
+        234,
+        136,
+        394,
+        272
+      ],
+      "scale": 2
+    },
+    {
+      "area": "shoulder-chest",
+      "frame": 4,
+      "view": "quarter",
+      "cropXYXY": [
+        232,
+        130,
+        392,
+        266
+      ],
+      "scale": 2
+    },
+    {
+      "area": "shoulder-chest",
+      "frame": 8,
+      "view": "quarter",
+      "cropXYXY": [
+        233,
+        130,
+        393,
+        266
+      ],
+      "scale": 2
+    },
+    {
+      "area": "shoulder-chest",
+      "frame": 12,
+      "view": "quarter",
+      "cropXYXY": [
+        236,
+        143,
+        396,
+        279
+      ],
+      "scale": 2
+    },
+    {
+      "area": "shoulder-chest",
+      "frame": 16,
+      "view": "quarter",
+      "cropXYXY": [
+        239,
+        143,
+        399,
+        279
+      ],
+      "scale": 2
+    },
+    {
+      "area": "shoulder-chest",
+      "frame": 20,
+      "view": "quarter",
+      "cropXYXY": [
+        238,
+        135,
+        398,
+        271
+      ],
+      "scale": 2
+    },
+    {
+      "area": "pelvis-thigh",
+      "frame": 0,
+      "view": "quarter",
+      "cropXYXY": [
+        342,
+        115,
+        502,
+        251
+      ],
+      "scale": 2
+    },
+    {
+      "area": "pelvis-thigh",
+      "frame": 4,
+      "view": "quarter",
+      "cropXYXY": [
+        342,
+        119,
+        502,
+        255
+      ],
+      "scale": 2
+    },
+    {
+      "area": "pelvis-thigh",
+      "frame": 8,
+      "view": "quarter",
+      "cropXYXY": [
+        333,
+        119,
+        493,
+        255
+      ],
+      "scale": 2
+    },
+    {
+      "area": "pelvis-thigh",
+      "frame": 12,
+      "view": "quarter",
+      "cropXYXY": [
+        325,
+        123,
+        485,
+        259
+      ],
+      "scale": 2
+    },
+    {
+      "area": "pelvis-thigh",
+      "frame": 16,
+      "view": "quarter",
+      "cropXYXY": [
+        326,
+        118,
+        486,
+        254
+      ],
+      "scale": 2
+    },
+    {
+      "area": "pelvis-thigh",
+      "frame": 20,
+      "view": "quarter",
+      "cropXYXY": [
+        335,
+        110,
+        495,
+        246
+      ],
+      "scale": 2
+    }
+  ],
+  "capturePixels": "unchanged; labels, crop and nearest-neighbour enlargement only",
+  "video": "24 discrete source poses, no optical flow/interpolation"
+}

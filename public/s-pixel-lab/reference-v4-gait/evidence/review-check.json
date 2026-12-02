@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "views": true,
+      "playPause": true,
+      "pose8And18": true,
+      "surface128And64": true,
+      "idle": true,
+      "noOverflow": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "views": true,
+      "playPause": true,
+      "pose8And18": true,
+      "surface128And64": true,
+      "idle": true,
+      "noOverflow": true
+    },
+    {
+      "comparisonVideoPlayed": true
+    }
+  ],
+  "errors": []
+}
