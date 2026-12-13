@@ -1,0 +1,46 @@
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>S型 R4　走行比較と検証結果</title>
+<link rel="stylesheet" href="../../reference-v1/review.css">
+<style>
+main{max-width:1390px}video,img{display:block;width:100%;height:auto;background:#000}video{margin:20px 0}
+h2{font-size:20px}p{max-width:84ch}a{line-height:2}table{border-collapse:collapse;width:100%;max-width:840px}
+td,th{border-bottom:1px solid #33474f;padding:10px;text-align:right}td:first-child,th:first-child{text-align:left}
+td:last-child{color:#8fe4c9}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.gallery figure{background:#111d29;align-self:start}figcaption{color:#c6d4dd}a:focus-visible{outline:2px solid white}
+@media(max-width:740px){.gallery{grid-template-columns:1fr}td,th{font-size:13px;padding:6px}}
+</style></head><body>
+<header><a href="../index.html">← 姿勢を選んで比較する</a><span>EVOWILD RUN　/　S　/　R4</span></header>
+<main>
+<h1>走行中の後脚と骨盤はどう変わったか</h1>
+<p>左が前回のR4、右が骨の長さを固定した候補です。姿勢08と12で下腿の過伸長が解消し、骨盤の上端も背中に沿うようになりました。姿勢17〜19では左右の前脚が重なり、肘がまだ読み取りにくくなります。製品採用は未判定です。</p>
+<video src="r4-vs-ik.mp4" poster="comparison.png" controls playsinline loop muted preload="metadata"></video>
+<p><a href="r4-vs-ik.mp4">前回R4との比較</a>　<a href="r4-vs-ik-slow.mp4">同じ比較を半速で見る</a>　<a href="r1-vs-ik.mp4">R1との比較</a></p>
+<p>各映像には側面・正面・斜め45°・背面の全24姿勢が入っています。1周期0.72秒を10周収録しました。足先の水平位置と接地指定は3版とも同じです。</p>
+<section><h2>128層原本と関節の検証</h2>
+<table><thead><tr><th>周期内の測定値</th><th>前回R4</th><th>修正候補</th></tr></thead>
+<tbody>
+<tr><td>最大骨長比</td><td>2.039倍</td><td>1.000倍</td></tr>
+<tr><td>関節の最大折り返し角</td><td>174.5°</td><td>121.9°</td></tr>
+<tr><td>接地指定と最下層の不一致</td><td>9 / 96</td><td>0 / 96</td></tr>
+<tr><td>足裏重心の最大移動量（進行補償後）</td><td>6.93</td><td>2.25</td></tr>
+<tr><td>骨盤外側上端の上下幅（胴体基準）</td><td>29.93</td><td>3.00</td></tr>
+</tbody></table>
+<p>距離は原画座標の単位です。接地中の足先基準点は進行量を差し引くとほぼ静止しますが、足裏の接地セル重心には最大2.25単位の変化があります。新しい分離セル群はなく、以前から存在した小さな分離セルは残っています。</p></section>
+<section><h2>注目姿勢を同じ範囲で拡大</h2>
+<div class="gallery">
+<figure><a href="pose-08-side.png"><img loading="lazy" src="pose-08-side.png" alt="08 奥側後脚"></a><figcaption><a href="../index.html?pose=8">08を操作する</a>　奥側後脚と骨盤</figcaption></figure>
+<figure><a href="pose-12-side.png"><img loading="lazy" src="pose-12-side.png" alt="12 手前後脚"></a><figcaption><a href="../index.html?pose=12">12を操作する</a>　手前側後脚</figcaption></figure>
+<figure><a href="pose-00-quarter.png"><img loading="lazy" src="pose-00-quarter.png" alt="00 前脚の折り返し"></a><figcaption><a href="../index.html?pose=0">00を操作する</a>　胸と前脚</figcaption></figure>
+<figure><a href="pose-06-side.png"><img loading="lazy" src="pose-06-side.png" alt="06 奥側後足の離地"></a><figcaption><a href="../index.html?pose=6">06を操作する</a>　奥側後足の離地</figcaption></figure>
+<figure><a href="pose-08-quarter.png"><img loading="lazy" src="pose-08-quarter.png" alt="08 肩と胸、骨盤上端"></a><figcaption>08　肩の白い面と胸の溝、骨盤上端</figcaption></figure>
+<figure><a href="pose-18-quarter.png"><img loading="lazy" src="pose-18-quarter.png" alt="18 手前後脚の折れ"></a><figcaption><a href="../index.html?pose=18">18を操作する</a>　後脚の折り返し</figcaption></figure>
+</div></section>
+<section><h2>残る課題</h2>
+<p>肩と上腕の白い面のつながりは依然として急です。前脚を伸ばす姿勢17から18の間には、手前側の肘に周期内で最も大きい角度変化が残ります。斜め45°からも確認できます。</p>
+<a href="foreleg-17-19.png"><img loading="lazy" src="foreleg-17-19.png" alt="前脚の連続3姿勢を修正前後で比較"></a>
+<a href="../index.html?pose=17">17からコマ送りで確認</a></section>
+<section><h2>24姿勢の一覧と計測記録</h2>
+<p><a href="cycle-side.png">側面</a>　<a href="cycle-front.png">正面</a>　<a href="cycle-rear.png">背面</a>　<a href="cycle-quarter.png">斜め45°</a></p>
+<p><a href="validation.json">全関節と足裏</a>　<a href="cell-diff.json">断面操作とセル差分</a>　<a href="capture.json">撮影条件</a>　<a href="../assets/voxels/index.json">原本の索引</a>　<a href="../README.md">再現手順</a></p>
+</section></main></body></html>
