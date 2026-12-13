@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S型 R4 走行実験 | 前脚と足裏</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="../reference-v1/review.css">
+<style>
+canvas[hidden]{display:none}main{max-width:1520px}h1{font-weight:600}header{align-items:center}button.active{border-color:#81d7c6;background:#1f524a}
+.controls{gap:8px}#phase{font-variant-numeric:tabular-nums}#pose{flex:1;min-width:160px}
+#status{min-height:1.5em;color:#a3ddce}button,select{font-size:14px}canvas{touch-action:none}
+#facts{background:#19282f;padding:15px 19px;border-left:3px solid #91dac5;color:#f5f7fa}
+@media(max-width:700px){header{padding:12px}#pose{order:10;flex-basis:100%}.controls{margin:12px 0}button,select{padding:7px}figcaption{padding:7px 12px}small{display:inline;margin-left:8px}}
+</style></head><body>
+<header><a href="evidence/index.html">比較動画・問題姿勢・検証記録 ↗</a><span>EVOWILD RUN　/　S 　·　R4　/　GAIT 02</span></header>
+<main><h1>前脚の伸びと接地を比べる</h1>
+<p>24姿勢を同じ視点と周期で再生します。両方とも骨長固定です。姿勢16〜20の上腕と肘、跨ぎ目の23→00を確認できます。</p>
+<div class="controls" id="views">
+<button data-view="side">側面</button><button data-view="front">正面</button><button data-view="rear">背面</button><button data-view="quarter">斜め45°</button></div>
+<div class="pair">
+<figure><figcaption id="baseline">R4　IK1　<small>旧候補</small></figcaption><canvas id="a"></canvas></figure>
+<figure><figcaption>R4　IK2　<small>前脚・上腕断面・足裏</small></figcaption><canvas id="b"></canvas></figure>
+</div>
+<div class="controls">
+<button id="play">再生</button><button id="prev" aria-label="前の姿勢">−1</button><button id="next" aria-label="次の姿勢">＋1</button>
+<output id="phase"></output><input id="pose" aria-label="走行姿勢" type="range" min="0" max="23" value="17">
+<label>速度 <select id="speed"><option value="1">等速</option><option selected value=".5">1/2</option><option value=".25">1/4</option></select></label>
+<label>表示 <select id="method"><option value="surface">ピクセル表面</option><option value="128">128層</option><option value="64">64層</option></select></label></div>
+<div class="controls" id="jump">注目姿勢 <button data-f="16">16</button><button data-f="17">17</button><button data-f="18">18</button><button data-f="19">19</button><button data-f="20">20</button><button data-f="23">23</button><button data-f="0">00</button></div>
+<p id="facts"></p><p id="status" role="status">原本を読み込んでいます…</p>
+</main><script type="module" src="viewer.js"></script></body></html>

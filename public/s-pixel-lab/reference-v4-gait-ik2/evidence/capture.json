@@ -1,0 +1,3468 @@
+{
+  "rows": [
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        1
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 0,
+      "view": "side",
+      "sha256": "65e0ad5138491797b03e427c4f08e62e28cb161301d21d9a07275befe1c3bf4a",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-00.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        1
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 0,
+      "view": "side",
+      "sha256": "1c55c2f604b41456975186d4b818797777654aedae5a96a8b11bd6078c964b84",
+      "file": "frames/ik-side-00.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        2
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 1,
+      "view": "side",
+      "sha256": "43873ebd33f83b2146ba1d4174892784b72778b52488527dc6b2f6f1ada24833",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-01.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        2
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 1,
+      "view": "side",
+      "sha256": "edfe60cedc7f48fb81cc2d32974d9c0a81e3d99aa7d52acad67b06a95dbf5f86",
+      "file": "frames/ik-side-01.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        3
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 2,
+      "view": "side",
+      "sha256": "92dc59a7b63ca2a4ca6174e694faa161498dd15cbb77a21d1dfec33e90add15d",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-02.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        3
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 2,
+      "view": "side",
+      "sha256": "3a1c3224eb4f47d14b98f52caabe3ddab5ed5ddbcde13949fe9350bc4782ad3d",
+      "file": "frames/ik-side-02.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        4
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 3,
+      "view": "side",
+      "sha256": "fa0868f42af7813d9ab497b960f2cb5ab4f967dca139cc42fab50e654cee3a68",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-03.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        4
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 3,
+      "view": "side",
+      "sha256": "946575b6c316264d01484ba3b8f9cd2275b702c4554ee5e5521145edcbe2f4ad",
+      "file": "frames/ik-side-03.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        5
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 4,
+      "view": "side",
+      "sha256": "00b040a334f437fda2a4957c021c0fa51d5eecd53232d04e0809f4ac82aca522",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-04.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        5
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 4,
+      "view": "side",
+      "sha256": "aa89f157df423b62aada7f48f528a071d27eb1c879e364a01864b84e2374c6a0",
+      "file": "frames/ik-side-04.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        6
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 5,
+      "view": "side",
+      "sha256": "a2ce015427e49d6ef6d9a4df74f26fb8fe1e7247f659706b7121c58bb58a8dec",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-05.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        6
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 5,
+      "view": "side",
+      "sha256": "d8c315b9b516f390f2d45a8247d31e15f99fda15a31e22f6bb8a0b275261123f",
+      "file": "frames/ik-side-05.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        7
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 6,
+      "view": "side",
+      "sha256": "949e524e772d34853dc33b33bb45ca9141f920d2628cb4959dcae3b10523ecf2",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-06.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        7
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 6,
+      "view": "side",
+      "sha256": "62980064ebb86d00df9be4837a3b7bc73e4c821522eb88c11a4bca7e8579ba33",
+      "file": "frames/ik-side-06.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        8
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 7,
+      "view": "side",
+      "sha256": "17b81bb9b7abd9ff37ac40d4bf19c594fb7dd3d2f2774c2347f143d2b9f00d01",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-07.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        8
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 7,
+      "view": "side",
+      "sha256": "f79a6657125a699815e83387c7c04aed806f8bce90b88a0d2194367e298cad92",
+      "file": "frames/ik-side-07.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        9
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 8,
+      "view": "side",
+      "sha256": "f6182a5d1a3ad6d6bd3b182858f693b9a23c9d1ce6a511f6630aeebf79f3c7ec",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-08.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        9
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 8,
+      "view": "side",
+      "sha256": "419760e4569c5d1628f3f8be89dbafdc6015c4366ad99237bb2ea40a1ea9e250",
+      "file": "frames/ik-side-08.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        10
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 9,
+      "view": "side",
+      "sha256": "211cfea5923d5851f479b4d9ec5c5325850d0891c40d42c8b4eb83a3fe00990b",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-09.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        10
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 9,
+      "view": "side",
+      "sha256": "c0aa6d22b50c89eff03fc57d269173940fbc902eac0f84ad633b6da1ca319313",
+      "file": "frames/ik-side-09.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        11
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 10,
+      "view": "side",
+      "sha256": "d7332f4242cfc372243703b07aae87b581c474744fd400c0e2bb623f32876526",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-10.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        11
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 10,
+      "view": "side",
+      "sha256": "fc34cfd1c8b59da57ed8e55868215458790e5f1a5b76b8d6b91068e0ee80dc13",
+      "file": "frames/ik-side-10.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        12
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 11,
+      "view": "side",
+      "sha256": "558d143779b3fffc50dab56a9a3de0a8e02aab10f1814ba4a18afba63e0b3282",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-11.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        12
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 11,
+      "view": "side",
+      "sha256": "7efc75c9018e3749b229b2ea76999fbceef602b5dd449104d3f4c4a96962a848",
+      "file": "frames/ik-side-11.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        13
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 12,
+      "view": "side",
+      "sha256": "b7ffa50230260e9f75f0afc4fc817410ce3cdf7d2105d5c3cbab6f85e1228ed0",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-12.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        13
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 12,
+      "view": "side",
+      "sha256": "15e70ebadfb14185a6e72ad47225f1e8578413c639492d94f69b3f8fea8b80d6",
+      "file": "frames/ik-side-12.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        14
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 13,
+      "view": "side",
+      "sha256": "1ffafdad88f65fb4fb34a14ade62bc7fa656745047726fe0133849e4eec684df",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-13.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        14
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 13,
+      "view": "side",
+      "sha256": "c98b4cc923a648073cb93a1e97de7322051f1e979c75b17a907413e00ab6118a",
+      "file": "frames/ik-side-13.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        15
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 14,
+      "view": "side",
+      "sha256": "893f4ad2cf1726f1a2bf9edbbec0a9f8d34d9c20e920d47bbed2783e295e85ce",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-14.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        15
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 14,
+      "view": "side",
+      "sha256": "e4a878caa32549241ea6131e585fcf916fadc1add9ab7cd2ad5799d348240075",
+      "file": "frames/ik-side-14.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        16
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 15,
+      "view": "side",
+      "sha256": "7726c81956b7fef2a31c5f82c6d0ca7a1932e7726accae7df1145c91d5c290af",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-15.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        16
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 15,
+      "view": "side",
+      "sha256": "4c3b6f8d76e5d77d5665c10bdfc4d9f07fbecfd9db9a0133685abf5fda0e1527",
+      "file": "frames/ik-side-15.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        17
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 16,
+      "view": "side",
+      "sha256": "5db7355a17267ae511f383fc834c31b827c77d30acca55be980993a8bad2412e",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-16.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        17
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 16,
+      "view": "side",
+      "sha256": "318eb740278dcbf71f70d4d2ac901e2ab6b774b59b454929f47535439b2420dd",
+      "file": "frames/ik-side-16.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        18
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 17,
+      "view": "side",
+      "sha256": "8ea4800391696783aaf9a7d804fdef935f562873b6f8aa8bb8a675833a6f9eb6",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-17.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        18
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 17,
+      "view": "side",
+      "sha256": "243fd1a2464353cb040759dd6211511678eb7da6ef49d43b3ddabf16bc788724",
+      "file": "frames/ik-side-17.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        19
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 18,
+      "view": "side",
+      "sha256": "431df126abcab749ebbafefafe21bbb244872956b98759d7d743e2880af81f2a",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-18.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        19
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 18,
+      "view": "side",
+      "sha256": "c3672846cfcca29b4f10a3bc72dbe75975e44b4be8bb28eabcd85f1012701790",
+      "file": "frames/ik-side-18.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        20
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 19,
+      "view": "side",
+      "sha256": "d8744375007da3e27916aafbe44eb23c677d3e642fe0857ba169a31becea9a20",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-19.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        20
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 19,
+      "view": "side",
+      "sha256": "f2e92787cc2dff39d888f199eab853cf473b6ec770ca51e86bd4b365d7b3678f",
+      "file": "frames/ik-side-19.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        21
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 20,
+      "view": "side",
+      "sha256": "d20579718c4b3707bd6d404026b1f14d9aaf4816ca3b3e4bda6c5a8df659417d",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-20.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        21
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 20,
+      "view": "side",
+      "sha256": "e0de94dd57e061cac2c5bb3397779a411aaf249aef59c279919c1d3f83ecb6eb",
+      "file": "frames/ik-side-20.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        22
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 21,
+      "view": "side",
+      "sha256": "1f238b73c5119550547e21514d2985ea77c23c61b6f69f424e7a53142526d402",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-21.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        22
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 21,
+      "view": "side",
+      "sha256": "25a0e63664fccc055c81f4adb4bc79254b5fd6fc1fbbe4c7c958c475cfdbc3a6",
+      "file": "frames/ik-side-21.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        23
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 22,
+      "view": "side",
+      "sha256": "35dfddbbf54369f9299f7a4943ac5f5b6dfaccaa11d229d6ca684d592a979afa",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-22.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        23
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 22,
+      "view": "side",
+      "sha256": "514c59ba413ebcb42455af8aa44f2dd9fce96981b910dacf56d57768e790d271",
+      "file": "frames/ik-side-22.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        24
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 23,
+      "view": "side",
+      "sha256": "d10893fa79425bef63ca9ed679496d3afa8f765afb72bdafa23ea687d59c9180",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-side-23.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        0,
+        0
+      ],
+      "actual": [
+        24
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 23,
+      "view": "side",
+      "sha256": "5ddd00c88fb19e4764eecf65c3cefd62366f89caaea4d3c3cebb9222061fe223",
+      "file": "frames/ik-side-23.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        1
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 0,
+      "view": "front",
+      "sha256": "0bd440760ec63642677ac3371bea9757df90e931c832d91034c0e510ca70a989",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-00.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        1
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 0,
+      "view": "front",
+      "sha256": "88c2fa3eb0d69d0dbdc6fc8817154b869307dd5ac9a22fc4187ca2e72b0e8d8d",
+      "file": "frames/ik-front-00.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        2
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 1,
+      "view": "front",
+      "sha256": "7a695c45bba9afe083895657c22eecdb0ac2e756caf974425d7457a9c0daeed6",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-01.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        2
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 1,
+      "view": "front",
+      "sha256": "2b264ac2800e221d785a5b2cbc4ac4bf4b6bce84d01bc57c354194c4f382027d",
+      "file": "frames/ik-front-01.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        3
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 2,
+      "view": "front",
+      "sha256": "9d442a2b63dfadbebd43731846bf59e45307d6c929417e10c84dc7c85e31170e",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-02.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        3
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 2,
+      "view": "front",
+      "sha256": "8a03c03da1b64ea691f10c6435d1b8817f6b49e3bcff511fc6c74a5a0ccff5f5",
+      "file": "frames/ik-front-02.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        4
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 3,
+      "view": "front",
+      "sha256": "2ef0f113ee3f6d8a12456342a6deb4df3ca8a44ca8dda3dbc877d0181c40ec6e",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-03.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        4
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 3,
+      "view": "front",
+      "sha256": "175a3e343d316e7d4c71dad59ccb616dd717eef142152a87759564ab8f8ca0e4",
+      "file": "frames/ik-front-03.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        5
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 4,
+      "view": "front",
+      "sha256": "d22fce08ec4376fa09ff40d81c6bccaf28a6cca97d60312c9783a67c18dd65e8",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-04.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        5
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 4,
+      "view": "front",
+      "sha256": "0f4efc1cc3f8dae998ef4293b50f383c914b13c6ecf2cc03d308301500232461",
+      "file": "frames/ik-front-04.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        6
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 5,
+      "view": "front",
+      "sha256": "8ad570ee2a79a1b68177f3fa90c9cf5a1dcb13776706d45584be2ea17ada3f5f",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-05.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        6
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 5,
+      "view": "front",
+      "sha256": "55383f5aae41d09c5cd9aa3eb4cc0d0b1765dc47fa027ec582dcb19a53e20810",
+      "file": "frames/ik-front-05.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        7
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 6,
+      "view": "front",
+      "sha256": "be035bac203da9dca8a9c15b36ca3b86e8f371ab0788a9a18ca91b2ca63029e2",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-06.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        7
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 6,
+      "view": "front",
+      "sha256": "4d172004eb7a28297d5fa04cd4e2a08c61cb81805d7f0472a400105953fab685",
+      "file": "frames/ik-front-06.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        8
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 7,
+      "view": "front",
+      "sha256": "769fb871238d1106b456f481faa2236d3d2cbb2f935ad5c38aecd98cfe74f1a8",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-07.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        8
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 7,
+      "view": "front",
+      "sha256": "4b2ffdae2c09213445f20233f2906dcfce451700d8803e82ae025ff9c65d0a1e",
+      "file": "frames/ik-front-07.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        9
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 8,
+      "view": "front",
+      "sha256": "3a7162b4cb03dc99d8b99254d1c1311aa16f7d45fe995d845a5b4b679c40de25",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-08.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        9
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 8,
+      "view": "front",
+      "sha256": "e9799d724f88e412cd3450739d786e981b19459e15d19f29350f2798aaee2e7a",
+      "file": "frames/ik-front-08.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        10
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 9,
+      "view": "front",
+      "sha256": "e4daf13f2ee6270a61e8f73994da7f7f9b001e02481938b3309496e41e2f5dcc",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-09.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        10
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 9,
+      "view": "front",
+      "sha256": "2ca2ed6fcfd171d049cc6888b097ba6805ac7900a37ec689fe11fc7768aac983",
+      "file": "frames/ik-front-09.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        11
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 10,
+      "view": "front",
+      "sha256": "21414fdd905cc9d363a2fdbd6a8ffb80c0a60acfe7744641cff86771cb1ce854",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-10.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        11
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 10,
+      "view": "front",
+      "sha256": "b809ab15cbed0eb0ea7d1e47d3cedbd268371b3074353ba38769b7cc7dbe3afe",
+      "file": "frames/ik-front-10.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        12
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 11,
+      "view": "front",
+      "sha256": "2027d1b7fdb5742ffcd2bde78bf0075a1d441471c137e0495f7e46b02f3a9a7a",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-11.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        12
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 11,
+      "view": "front",
+      "sha256": "4237210133b2b3097099ce0c52d7526b775c49928a6988f2bfd7995e97489754",
+      "file": "frames/ik-front-11.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        13
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 12,
+      "view": "front",
+      "sha256": "3ad9e352b6d477b2b2d93d6cf53dbff756883c46466b58ec1e16efd14f1dbba5",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-12.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        13
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 12,
+      "view": "front",
+      "sha256": "64d2e6f2c905e897194f9d938e2a67bbfb82fe1df0bb818eed9edcc20797aaa9",
+      "file": "frames/ik-front-12.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        14
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 13,
+      "view": "front",
+      "sha256": "26e259d776c996f69dccab121fcf84713449a9093d2aeeff1774537247f4afb1",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-13.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        14
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 13,
+      "view": "front",
+      "sha256": "316f2a1ccbe30629981109fe3e7c561a8946dd2b30fafc7921abef6fa47e6db5",
+      "file": "frames/ik-front-13.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        15
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 14,
+      "view": "front",
+      "sha256": "9c966e9e4dbe54d6b8a5882faa11491e0a78c1e5f97d1b3eb4f6970aac877520",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-14.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        15
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 14,
+      "view": "front",
+      "sha256": "a7d5f6267a0a54ddb5549c2a5d0ef3bd94245c00d0e8bd5ad0430d28fec4f8d1",
+      "file": "frames/ik-front-14.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        16
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 15,
+      "view": "front",
+      "sha256": "f34bfe9642eeb8e8370b6173b1b26e65d8cfcad41564a699b1121ecd11672075",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-15.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        16
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 15,
+      "view": "front",
+      "sha256": "54ea47a5b5ffdb21f7156d289ec628a2d6020fce10626e0a4540caa5ce37c61c",
+      "file": "frames/ik-front-15.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        17
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 16,
+      "view": "front",
+      "sha256": "e141bfca2d6baeb84721e760b87d8073c267d0bec42dbcbe3ddc50825109e80a",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-16.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        17
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 16,
+      "view": "front",
+      "sha256": "a3e210cab788d902ae3e2b1f658d154e872c6fca8bf044bbda22c668d529502d",
+      "file": "frames/ik-front-16.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        18
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 17,
+      "view": "front",
+      "sha256": "456f21687d99340fe299ab15dfd41357f02a969a25d7bf6be81a0b187417dc8b",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-17.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        18
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 17,
+      "view": "front",
+      "sha256": "28308cf0be0e1825ba7ceb3b6280258a7af0c52a56e207474b44659de3da29b3",
+      "file": "frames/ik-front-17.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        19
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 18,
+      "view": "front",
+      "sha256": "b3945e618eb6ec6fd0f50ed00c6eb2f0a0dbcb39414b59f728302ae626064302",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-18.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        19
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 18,
+      "view": "front",
+      "sha256": "abdd02a86f702fb629b9ccc46e5df802e51464368c869dc984c39e031983060a",
+      "file": "frames/ik-front-18.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        20
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 19,
+      "view": "front",
+      "sha256": "6632ebae24742d4a15cd62b24ba6658d7ae6e59ca9c83e374fcb4a2e49a56832",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-19.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        20
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 19,
+      "view": "front",
+      "sha256": "27f5dc48f2a601c342efb4ffe1646e54adbdc55faa0297384d18fa0d0641e1e4",
+      "file": "frames/ik-front-19.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        21
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 20,
+      "view": "front",
+      "sha256": "2636f00070b1426ecff70720620f40330a5fdbd5ca36d705cec493faf33eff95",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-20.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        21
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 20,
+      "view": "front",
+      "sha256": "e2532a86239d7c1e3072d30802cf7fb805cde985dd9033329498b1b2f7f2bd41",
+      "file": "frames/ik-front-20.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        22
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 21,
+      "view": "front",
+      "sha256": "21b37ad2398b56962609aaa1d4eac6ce9dcb236d1666c7de9d187885d4370dc9",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-21.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        22
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 21,
+      "view": "front",
+      "sha256": "8bfe620a56af7b8ea6cd6b3a26022798dd8c53d37bf99fb13126a91cf2ba6fb4",
+      "file": "frames/ik-front-21.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        23
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 22,
+      "view": "front",
+      "sha256": "0d30053327a7b16069627a7640ccbbb4ef0bba1c1d4f9dad45b95718b0ec5e90",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-22.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        23
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 22,
+      "view": "front",
+      "sha256": "e2d72f7b1aa94c8b8da739e190ab125795144d4256c668560ef932e15a62794d",
+      "file": "frames/ik-front-22.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        24
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 23,
+      "view": "front",
+      "sha256": "6fde3f39e83ca85b4cc891f77639afbded6a7c50b171c22dba664c5a40fc4930",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-front-23.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -90,
+        0
+      ],
+      "actual": [
+        24
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 23,
+      "view": "front",
+      "sha256": "6f204ac7254293c22b6d587ce8294a9d2aa7123533ada58cd31133877a45cfc2",
+      "file": "frames/ik-front-23.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        1
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 0,
+      "view": "rear",
+      "sha256": "b59b65e810389a55e42ad639809f41fc8d2f8b61fe9fd9beb7176996554307c6",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-00.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        1
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 0,
+      "view": "rear",
+      "sha256": "6f171c28637ba3aec38f22ad1bc40c3ccb51db3b0ebe0573cd312fe20e320651",
+      "file": "frames/ik-rear-00.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        2
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 1,
+      "view": "rear",
+      "sha256": "24c740729191fa41a0dd023fd5cff9461187c312f0c73db7e4576234e9c8dfd6",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-01.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        2
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 1,
+      "view": "rear",
+      "sha256": "d9e1a51981f1d70e668677abd4b040cf6aaa97ca7abb37b2cbc40d0958071440",
+      "file": "frames/ik-rear-01.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        3
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 2,
+      "view": "rear",
+      "sha256": "96821309293bbfabde5f78e92dd87f2080e1c7143ffe35d29dab5e46e4c6fb10",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-02.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        3
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 2,
+      "view": "rear",
+      "sha256": "d0e82b5dac2cec3b781d1a58241576a32ef3d87c53dd87820d16576df631cb18",
+      "file": "frames/ik-rear-02.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        4
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 3,
+      "view": "rear",
+      "sha256": "176882af6cadb6a83821ed27454e85c43545b88609b3769ef748c108080ffaa2",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-03.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        4
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 3,
+      "view": "rear",
+      "sha256": "47c0a45f22a596152ea1eec12d7dcca1690ba761000959b32c9119614f7a5ca5",
+      "file": "frames/ik-rear-03.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        5
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 4,
+      "view": "rear",
+      "sha256": "4ae07bf8241b8aacd676c71ec39cdb09e7ec4cfbce09482086a9469bdb9379f2",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-04.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        5
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 4,
+      "view": "rear",
+      "sha256": "3e6918e3daa863a1c2dd63a8a15412e830a8e92df6d9f33f854752c502d25be4",
+      "file": "frames/ik-rear-04.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        6
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 5,
+      "view": "rear",
+      "sha256": "ce6da256ac73f259dc8694e15d32d2a4e416e415e397fe8eea324491c1736534",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-05.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        6
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 5,
+      "view": "rear",
+      "sha256": "1451b86a76fe04a341942dd3fe0e4fab11916f331b98137c00e370c483529f45",
+      "file": "frames/ik-rear-05.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        7
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 6,
+      "view": "rear",
+      "sha256": "4d28beff721515a5a52450a683bf4c38873b622b0039d4836a073cc29a1ff1ad",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-06.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        7
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 6,
+      "view": "rear",
+      "sha256": "6afbb3aef29975e6f7c227d7144fb6698108961988948e5bb30b9860fc83e6a3",
+      "file": "frames/ik-rear-06.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        8
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 7,
+      "view": "rear",
+      "sha256": "9f6fe9e433522d6d2ef7eedb1d75e672119bfce3f8efadfacb2d4abe0964bc19",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-07.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        8
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 7,
+      "view": "rear",
+      "sha256": "610e1728c73783b76042f18b61f088d311e533dfe28c4b9cd1206144d4da9ee8",
+      "file": "frames/ik-rear-07.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        9
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 8,
+      "view": "rear",
+      "sha256": "7f38b25b46391dcc0131cf7cd0c5293e2aff5aff91ac19a7ee9778d1278c45b9",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-08.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        9
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 8,
+      "view": "rear",
+      "sha256": "2a5c9eed1ff141b1c8d3acbaa5f89801f50ecb226d5152c200df267ab7cdbfa6",
+      "file": "frames/ik-rear-08.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        10
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 9,
+      "view": "rear",
+      "sha256": "e36a5354a5e51a10633fae14b91e9416e32b5afbb64ad0b81fbfca9a90bbaa1b",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-09.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        10
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 9,
+      "view": "rear",
+      "sha256": "e195460222495d72ec088c5307a68ab46fa414d45fa51a93580ee32f3a349177",
+      "file": "frames/ik-rear-09.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        11
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 10,
+      "view": "rear",
+      "sha256": "2462f835f0038fd9a71a6470b16af333b147873b778ac1d9de4d34a27c27d483",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-10.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        11
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 10,
+      "view": "rear",
+      "sha256": "abb0148db87f18b671b4d850db7758fe339b04e6d0e44420c3af59e187773fcb",
+      "file": "frames/ik-rear-10.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        12
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 11,
+      "view": "rear",
+      "sha256": "5b0ca6533c27b82faf400bd4295044350b32729c8e43257433648cbf6e7a12f6",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-11.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        12
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 11,
+      "view": "rear",
+      "sha256": "829fa2cf8a72348092c27fbd9d6288e10c38e9c0949a9272863ff05dc5a7a9d5",
+      "file": "frames/ik-rear-11.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        13
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 12,
+      "view": "rear",
+      "sha256": "780b113fe6055a0967b03fe7b1405aa8fb13d7ddf80b8b1711b47500fe01e1c5",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-12.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        13
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 12,
+      "view": "rear",
+      "sha256": "e6b666a985b8f228378b5d88a86a135f6e62bf99b07330085e2b72e14aa28865",
+      "file": "frames/ik-rear-12.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        14
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 13,
+      "view": "rear",
+      "sha256": "c49e8f1188b190f003287131d9cb336c2a53c2a89eeeccee4754f8e7cf15cb2d",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-13.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        14
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 13,
+      "view": "rear",
+      "sha256": "592151c1139dbed763a368d8ef4ba61825a04a92ca6c11f7d8d91f3926325b0a",
+      "file": "frames/ik-rear-13.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        15
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 14,
+      "view": "rear",
+      "sha256": "a06ee321c96c189461d08b6a664fec71807843d92d824c084815c00ab46a355e",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-14.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        15
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 14,
+      "view": "rear",
+      "sha256": "660aaf4cfd199502091635d17e2b12ed283b5a1f6ee04a11883c0ab97326d3a5",
+      "file": "frames/ik-rear-14.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        16
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 15,
+      "view": "rear",
+      "sha256": "bb8bce7d852013387f2a53845ee4b08cf8706000d76d97be0c18a2d569ca5004",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-15.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        16
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 15,
+      "view": "rear",
+      "sha256": "c1214d428253fb379c5a57dc46336f3d3d6cb2bf53872d2d11d61a56596d5b17",
+      "file": "frames/ik-rear-15.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        17
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 16,
+      "view": "rear",
+      "sha256": "6c2d44ba0cc630dc875fc4a8112ab9939a99f402c5921c2078a9004bef0584b8",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-16.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        17
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 16,
+      "view": "rear",
+      "sha256": "b10ef2d816012df71a7ef27ba4ab7fce422e46926d26a986846778c0b417159c",
+      "file": "frames/ik-rear-16.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        18
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 17,
+      "view": "rear",
+      "sha256": "b78c7f40d999d8ed2cb6383c4b79025c353bc6a55d6e4bce73a563505a9c7406",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-17.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        18
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 17,
+      "view": "rear",
+      "sha256": "6e2f844f585afe72fdb88bc7665139fd9c2e4d26bf29a1a243003d26dda231e6",
+      "file": "frames/ik-rear-17.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        19
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 18,
+      "view": "rear",
+      "sha256": "4955149758ff125c6f9a8a11d55145aa62572d3b542c0d4ea696615a178883ee",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-18.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        19
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 18,
+      "view": "rear",
+      "sha256": "2d2491b616b24e5ae12ff6b97bbebb664d72f19bd2513b381b7adcb70632c784",
+      "file": "frames/ik-rear-18.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        20
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 19,
+      "view": "rear",
+      "sha256": "604442c43f18238e4f38fb65beeabbaf061fe8c9ef9352d7637c7361a8a4b9ed",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-19.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        20
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 19,
+      "view": "rear",
+      "sha256": "8a3d3385794ce151bf795e8a3bf20d0d469c3bf1f7902fad6d708460cd9c2335",
+      "file": "frames/ik-rear-19.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        21
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 20,
+      "view": "rear",
+      "sha256": "267298941e711149710e1ba5779bf7609141d0ed49355ead15a5ba01a25850b4",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-20.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        21
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 20,
+      "view": "rear",
+      "sha256": "254c899146e2a2ab203ea148f2b0f6679238490ae77c6a67a1a61f69497cb5e8",
+      "file": "frames/ik-rear-20.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        22
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 21,
+      "view": "rear",
+      "sha256": "6296a21d149b258f8baf28218cf9de72d6eb076ed8797013769a7590586f75db",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-21.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        22
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 21,
+      "view": "rear",
+      "sha256": "6d48e84b19daab49817a66ab2797668dec834487b31c1374875c6c1d817a5ba5",
+      "file": "frames/ik-rear-21.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        23
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 22,
+      "view": "rear",
+      "sha256": "0b7c6f1d82c3b71617eb9715c60809c0eba50646e5b74a48c781238d579b3994",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-22.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        23
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 22,
+      "view": "rear",
+      "sha256": "0d2e5266218b8cba8c76839e9930b0357a3518e15d81dc9267018c5983f34c4b",
+      "file": "frames/ik-rear-22.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        24
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 23,
+      "view": "rear",
+      "sha256": "62265a7ed8b3f095039ecaeb31130956d94c722658c5629eb379ecdee1f902cd",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-rear-23.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        90,
+        0
+      ],
+      "actual": [
+        24
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 23,
+      "view": "rear",
+      "sha256": "c09e78edb6de17bc20c5d57fb87a78080d287a829eb51f1faf51ffa4822e00ed",
+      "file": "frames/ik-rear-23.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        1
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 0,
+      "view": "quarter",
+      "sha256": "5c8a7eccf852cfede1a89d6ab5cc144ac6378a780539ad644771a0831d47ea21",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-00.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        1
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 0,
+      "view": "quarter",
+      "sha256": "63dc5cae1b6d2ccf0298beb63aa63de00987ba5d0092cb11e9d6842a7078e456",
+      "file": "frames/ik-quarter-00.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        2
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 1,
+      "view": "quarter",
+      "sha256": "3be9461aab6dc2d99dfd64fdde57e8bdce22b9da8b696c02821dea554e40075c",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-01.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        2
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 1,
+      "view": "quarter",
+      "sha256": "cb87276f8422f9e9412b286024c09ac5b4512b87aa23f22a9d79318b8c03f360",
+      "file": "frames/ik-quarter-01.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        3
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 2,
+      "view": "quarter",
+      "sha256": "0ba238e37457281b7a517a6f5210ac2c386cd323a4e12eea268c2c2d2e678c0b",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-02.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        3
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 2,
+      "view": "quarter",
+      "sha256": "36463939285a19d14b8844f2753138ee48d7adf9552d401333437206256c8c32",
+      "file": "frames/ik-quarter-02.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        4
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 3,
+      "view": "quarter",
+      "sha256": "36613641f158b305fba72a57f7ad6afb18504a0d379ec2625caedef4d5bb9c01",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-03.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        4
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 3,
+      "view": "quarter",
+      "sha256": "87fc7086aa0f5d97b09d3653d8404710e13755e8fd1cb61e808503d63beafe21",
+      "file": "frames/ik-quarter-03.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        5
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 4,
+      "view": "quarter",
+      "sha256": "b7cc35cbd075ac1a5096f845938f0858c74d410f270adb388d77306673b706e0",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-04.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        5
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 4,
+      "view": "quarter",
+      "sha256": "b1523312ba05f09db4b0a5a7a581727ceefedb3bb2587b58f2049ba4712af460",
+      "file": "frames/ik-quarter-04.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        6
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 5,
+      "view": "quarter",
+      "sha256": "f72e7e5e62f5ad30520d91e56d5a43dd144dc6e055e113e4ae8739feb290f937",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-05.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        6
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 5,
+      "view": "quarter",
+      "sha256": "0e1a5482f33a11d8d6c05253bf47c2f3c92303dede8c31e721ffff7273884f8a",
+      "file": "frames/ik-quarter-05.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        7
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 6,
+      "view": "quarter",
+      "sha256": "f82fc194b4899a1ef80652840c90a901fea7d9e9e5be14e8e6a7f91dd41918cf",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-06.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        7
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 6,
+      "view": "quarter",
+      "sha256": "d570386db2e5cb9f11edaa4a0e9b77b93e4a168f351e423a2a15da19b77f4105",
+      "file": "frames/ik-quarter-06.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        8
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 7,
+      "view": "quarter",
+      "sha256": "fd345aff17d2d0b831d8ba8320388fa11d95913d687d0f9519623cef8987a1dd",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-07.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        8
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 7,
+      "view": "quarter",
+      "sha256": "2d742d1989351faa8efc0fb81fcd5a92e8729d82142cb21a2f1f5d8b826b8d6a",
+      "file": "frames/ik-quarter-07.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        9
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 8,
+      "view": "quarter",
+      "sha256": "50fc23cef4dbf6020aa90e384d245b85a58a589826d5201d10f8f5e4a0840d06",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-08.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        9
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 8,
+      "view": "quarter",
+      "sha256": "f6c8f57ab032953bc189f97381bba0a2a5e525296951e1f626b81536addd420f",
+      "file": "frames/ik-quarter-08.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        10
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 9,
+      "view": "quarter",
+      "sha256": "9a977f72bd673d4b5cefccccf6e6f626399bc67367457da5b574d9428605ae6f",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-09.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        10
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 9,
+      "view": "quarter",
+      "sha256": "02ce8b1a06d4f82048d05c08432d2b95b4bc48fc7a5c9cb132eb3d719a4ff1e8",
+      "file": "frames/ik-quarter-09.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        11
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 10,
+      "view": "quarter",
+      "sha256": "7816f8e8523befbb8e2ee62787f620deee1c6158294a45ea77a6942f2db05373",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-10.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        11
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 10,
+      "view": "quarter",
+      "sha256": "7ea6e596d9d386bda5613b316d7fd611766f94ec1dfe56fc499e81e0e4e8ea91",
+      "file": "frames/ik-quarter-10.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        12
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 11,
+      "view": "quarter",
+      "sha256": "b5ed25504927dee9f571d4790f363e47aeec1a422e9d0531eaa4b8e9ac83c38b",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-11.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        12
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 11,
+      "view": "quarter",
+      "sha256": "83a636b28ba6b754c9bfdbf29645183735fbd7049ecac646b121ccdcf0b9f47d",
+      "file": "frames/ik-quarter-11.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        13
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 12,
+      "view": "quarter",
+      "sha256": "ce8a89231696cb8f78507ca98c458a93af141863b02ed8a65e40fd60fcb85c81",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-12.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        13
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 12,
+      "view": "quarter",
+      "sha256": "c514570651570952bd0b414f289f8946003bab3c6bb67746ec80860756ac66e5",
+      "file": "frames/ik-quarter-12.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        14
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 13,
+      "view": "quarter",
+      "sha256": "c01c2101133c5e5ff8276a072b34ba4be7bf30e896f5879522c2540525932386",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-13.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        14
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 13,
+      "view": "quarter",
+      "sha256": "5b27314c5058ddfb5cea7ade49b652c14d1591d2469e02790fe493cfcac2bef2",
+      "file": "frames/ik-quarter-13.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        15
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 14,
+      "view": "quarter",
+      "sha256": "cc3b8ef7ed7de545599385db93a416e5933f93c8907101795f4ac708a848b1e9",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-14.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        15
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 14,
+      "view": "quarter",
+      "sha256": "ea67359e20feed06006cda8507ae0d47611609e6efa352bba4c243e366b2527d",
+      "file": "frames/ik-quarter-14.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        16
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 15,
+      "view": "quarter",
+      "sha256": "84e35f62182dcec22a0b88ca75c6a5f3b11f7de8d9d602aa740443d69d365016",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-15.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        16
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 15,
+      "view": "quarter",
+      "sha256": "b314733002322f51e586f18fb0cb0531d6e9acce1c641cd50f72529a07498fb2",
+      "file": "frames/ik-quarter-15.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        17
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 16,
+      "view": "quarter",
+      "sha256": "5464fe790a32a0c7625fe4cbedd91bb62cfed844e2e3f95b48d4c9f2f846e01c",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-16.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        17
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 16,
+      "view": "quarter",
+      "sha256": "07726b6fa0776904db63899db70f0ac461016fe3ce841cf17171bca76a91bc54",
+      "file": "frames/ik-quarter-16.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        18
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 17,
+      "view": "quarter",
+      "sha256": "9f789df469cc26f2cf8ef096c0dc0a285cbcaa68a8bd96a160eec0ac50aba702",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-17.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        18
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 17,
+      "view": "quarter",
+      "sha256": "9e03d386e734c35d783394595d1860a1ad6a1184d5756d355c2a886159c580de",
+      "file": "frames/ik-quarter-17.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        19
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 18,
+      "view": "quarter",
+      "sha256": "8f51fde81cd901666d72e3ff4d81fc3c0ac01bfba6e103942b691fe9d167cca4",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-18.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        19
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 18,
+      "view": "quarter",
+      "sha256": "e508dc60dd810a72fbac6a222828cd6bcacf8febb09b8a79d46a654f7bb179fa",
+      "file": "frames/ik-quarter-18.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        20
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 19,
+      "view": "quarter",
+      "sha256": "7f5eae259c6cb14e616a5f5d568deff5b3094f7b1ccc91e403cf5978c6049b37",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-19.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        20
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 19,
+      "view": "quarter",
+      "sha256": "155d778355dd257074b51fc217590c8a88fd7b18d6f2b567e2fc523720916a65",
+      "file": "frames/ik-quarter-19.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        21
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 20,
+      "view": "quarter",
+      "sha256": "aaa28070d13de0150417ab6a4f44a32eb1cb6d94ec4569abf8fd46a9d8f479a2",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-20.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        21
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 20,
+      "view": "quarter",
+      "sha256": "29720cfade0985d8dadc2ed587c5228f8ac14b66d9ec07a1c9fb2b42930a6942",
+      "file": "frames/ik-quarter-20.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        22
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 21,
+      "view": "quarter",
+      "sha256": "86a997b43bf5f7279a416fd803707d50a07ed45ddd5f1a7b6e618e47ae4d2626",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-21.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        22
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 21,
+      "view": "quarter",
+      "sha256": "0f285c679d9105d965c8abf28ab3e2b5239fada9dd3c60810913b7bf958455bb",
+      "file": "frames/ik-quarter-21.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        23
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 22,
+      "view": "quarter",
+      "sha256": "2ad821a17685584ddddf5d2c17c2713d23710e091980f9cf8598898a3ac66db3",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-22.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        23
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 22,
+      "view": "quarter",
+      "sha256": "0164376f8162296ab60350f9fbf33de72a3e36dc564ff3f8ab77f62a3c7e4f17",
+      "file": "frames/ik-quarter-22.png"
+    },
+    {
+      "id": "prev",
+      "version": "reference-v4-gait-ik",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        24
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik/assets/runtime/index.json",
+      "source": "0b1baed8d13283c951de3fd7ce70fd8012cba865f124050946d0c52d41902655",
+      "frame": 23,
+      "view": "quarter",
+      "sha256": "0a368cc7fa7a677c4a91d9c0bfb446e29f05a56915696e0972334a2994dd707a",
+      "file": "../../reference-v4-gait-ik/evidence/frames/ik-quarter-23.png"
+    },
+    {
+      "id": "ik",
+      "version": "reference-v4-gait-ik2",
+      "camera": [
+        -45,
+        13
+      ],
+      "actual": [
+        24
+      ],
+      "gl": 0,
+      "asset": "/evowild-test/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json",
+      "source": "5c051594d77c718c3984ae8012ea932da069a62cca0b592aa397837cb80f5914",
+      "frame": 23,
+      "view": "quarter",
+      "sha256": "1b28a7a2151f5cc9f629accc3ead6d3454009086b0a59b7aa39a94ee9b937f22",
+      "file": "frames/ik-quarter-23.png"
+    }
+  ],
+  "raster": [
+    640,
+    400
+  ],
+  "period": 0.72,
+  "heroAA": 0,
+  "method": "v4.1 fine surface",
+  "baselineImagesReproduced": 96
+}

@@ -1,0 +1,51 @@
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>S型 R4　IK1とIK2の比較</title>
+<link rel="stylesheet" href="../../reference-v1/review.css">
+<style>
+main{max-width:1390px}video,img{display:block;width:100%;height:auto;background:#000}video{margin:20px 0}
+h2{font-size:20px}p{max-width:84ch}a{line-height:2}table{border-collapse:collapse;width:100%;max-width:840px}
+td,th{border-bottom:1px solid #33474f;padding:10px;text-align:right}td:first-child,th:first-child{text-align:left}
+td:last-child{color:#8fe4c9}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.gallery figure{background:#111d29;align-self:start}figcaption{color:#c6d4dd}a:focus-visible{outline:2px solid white}
+@media(max-width:740px){.gallery{grid-template-columns:1fr}td,th{font-size:13px;padding:6px}}
+</style></head><body>
+<header><a href="../index.html">← 姿勢を選んで比較する</a><span>EVOWILD RUN　/　S　/　R4</span></header>
+<main>
+<h1>前脚の伸びと足裏の動き</h1>
+<p>左が骨長固定の旧候補 IK1、右が今回の IK2 です。姿勢17→18で手前の肘が一気に伸びる動きを前後の姿勢に分けました。側面では18で両前脚が重なります。正面と斜め45°では、左右の肘が別々に動く様子を追えます。</p>
+<video src="ik1-vs-ik2.mp4" poster="comparison.png" controls playsinline loop muted preload="metadata"></video>
+<p><a href="ik1-vs-ik2.mp4">等速で開く</a>　<a href="ik1-vs-ik2-slow.mp4">半速で開く</a>　<a href="../index.html?pose=16">16からコマ送りする</a></p>
+<p>1周期24姿勢、等速で0.72秒。両方とも同じ視点と倍率で10周を収録しました。評価用の中間時刻は映像に含めていません。</p>
+<section><h2>姿勢16〜20と周期境界</h2>
+<p>上段はIK1、下段はIK2です。肩甲部と胸郭を固定し、上腕の付け根で細くくびれていた外側の面を、肘まで連続する断面に変えました。数値は手前前脚の上腕と前腕の向きの差です。</p>
+<div class="gallery">
+<figure><a href="detail-side.png"><img src="detail-side.png" alt="側面" loading="lazy"></a><figcaption>側面</figcaption></figure>
+<figure><a href="detail-quarter.png"><img src="detail-quarter.png" alt="斜め45°" loading="lazy"></a><figcaption>斜め45°</figcaption></figure>
+<figure><a href="detail-front.png"><img src="detail-front.png" alt="正面" loading="lazy"></a><figcaption>正面</figcaption></figure>
+<figure><a href="detail-rear.png"><img src="detail-rear.png" alt="背面" loading="lazy"></a><figcaption>背面</figcaption></figure>
+<figure><a href="detail-shoulder.png"><img src="detail-shoulder.png" alt="肩から肘の3倍拡大" loading="lazy"></a><figcaption>肩から肘の3倍拡大</figcaption></figure>
+<figure><a href="detail-return.png"><img src="detail-return.png" alt="周期の継ぎ目　22〜02" loading="lazy"></a><figcaption>周期の継ぎ目　22〜02</figcaption></figure>
+</div></section>
+<section><h2>骨長と接地を維持したまま変わった点</h2>
+<table><thead><tr><th>測定項目</th><th>IK1</th><th>IK2</th></tr></thead><tbody>
+<tr><td>17→18の手前の肘の変化</td><td>28.17°</td><td>16.45°</td></tr>
+<tr><td>手前の肘の最大変化</td><td>28.17°</td><td>16.54°</td></tr>
+<tr><td>奥側の肘の最大変化</td><td>23.31°</td><td>17.10°</td></tr>
+<tr><td>骨長比</td><td>1.000</td><td>1.000</td></tr>
+<tr><td>接地指定と最下層の不一致</td><td>0 / 96</td><td>0 / 96</td></tr>
+<tr><td>前足の接地重心の最大移動</td><td>2.25</td><td>0.75</td></tr>
+<tr><td>後足の接地重心の最大移動</td><td>2.25</td><td>0.09</td></tr>
+</tbody></table>
+<p>接地したまま次の姿勢へ移る区間で、進行量23.25を引いた距離を原画座標で測っています。足先の基準点の移動は両方ともほぼゼロです。接地セルを列ごとに違うタイミングで丸め、足裏全体の重心の揺れを抑えました。各列の端では最大2.25の変化が残ります。</p>
+<div class="gallery">
+<figure><a href="measurements.png"><img src="measurements.png" alt="各姿勢の肘の角度変化と上腕外側の深さ" loading="lazy"></a><figcaption>肘の変化と上腕外側の位置</figcaption></figure>
+<figure><a href="sole-traces.png"><img src="sole-traces.png" alt="進行量を差し引いた接地形状と重心" loading="lazy"></a><figcaption>接地セルと重心</figcaption></figure>
+</div></section>
+<section><h2>周期全体と中間時刻</h2>
+<p>中間時刻では関節を1/4姿勢ごとに評価し、1/2姿勢ごとに128層の形状を検証しました。下段のリンクでは、各保存姿勢の隣に検証専用の中間姿勢を並べています。操作画面は従来通り24姿勢で動きます。</p>
+<p>全24姿勢の新旧比較　<a href="cycle-side.png">側面</a>　<a href="cycle-front.png">正面</a>　<a href="cycle-rear.png">背面</a>　<a href="cycle-quarter.png">斜め45°</a></p>
+<p>各姿勢と中間時刻　<a href="half-side.png">側面</a>　<a href="half-front.png">正面</a>　<a href="half-rear.png">背面</a>　<a href="half-quarter.png">斜め45°</a></p>
+<p><a href="poses.csv">姿勢別の表</a>　<a href="validation.json">全関節・接地・骨長</a>　<a href="cell-diff.json">セル差分</a>　<a href="silhouettes.json">輪郭の変化</a>　<a href="capture.json">撮影条件</a></p>
+<p><a href="quarter-steps.json">1/4刻みの関節</a>　<a href="half-steps.json">1/2刻みの断面と接地</a>　<a href="half-renders.json">中間画像の測定</a>　<a href="../assets/voxels/index.json">原本の索引</a>　<a href="../README.md">再現手順</a></p>
+</section></main></body></html>

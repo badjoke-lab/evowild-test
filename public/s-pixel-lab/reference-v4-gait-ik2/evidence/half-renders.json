@@ -1,0 +1,970 @@
+{
+  "side": [
+    {
+      "frame": 0,
+      "mid": 0.5,
+      "to": 1,
+      "halfCaptureSHA256": "79b45429b03ef6bb9f043857de064f3509c12e5e4bbe7dacd10296813e410a0e",
+      "halfSilhouetteXorOverUnion": [
+        0.16024159502018429,
+        0.17398229546359542
+      ]
+    },
+    {
+      "frame": 1,
+      "mid": 1.5,
+      "to": 2,
+      "halfCaptureSHA256": "df27d95bc7cf0279bd576fa131adb480db0ec2762f3116d934c9e94d53f73dd2",
+      "halfSilhouetteXorOverUnion": [
+        0.1919702287304853,
+        0.17705857256049248
+      ]
+    },
+    {
+      "frame": 2,
+      "mid": 2.5,
+      "to": 3,
+      "halfCaptureSHA256": "c222202570a966a6453db29de0d499aa303296e4f3849a6c6f00cebd310e2853",
+      "halfSilhouetteXorOverUnion": [
+        0.19339281408246925,
+        0.18636404738222262
+      ]
+    },
+    {
+      "frame": 3,
+      "mid": 3.5,
+      "to": 4,
+      "halfCaptureSHA256": "90a07c2919ebab97969f18389b69f52d9cd6ad942cbd072f8fab37693d37d975",
+      "halfSilhouetteXorOverUnion": [
+        0.19015774005877767,
+        0.18672534578767738
+      ]
+    },
+    {
+      "frame": 4,
+      "mid": 4.5,
+      "to": 5,
+      "halfCaptureSHA256": "37e4328a66958b497c8b42ae9bf8313e454d4af519cf278956c6c1ddf21e21f7",
+      "halfSilhouetteXorOverUnion": [
+        0.17905954602926125,
+        0.17985243186267127
+      ]
+    },
+    {
+      "frame": 5,
+      "mid": 5.5,
+      "to": 6,
+      "halfCaptureSHA256": "2d66c7702a1131d6d8b13cd408ddcdb7878500ad54857098d7af662f207ca271",
+      "halfSilhouetteXorOverUnion": [
+        0.173873981792046,
+        0.14217763819861573
+      ]
+    },
+    {
+      "frame": 6,
+      "mid": 6.5,
+      "to": 7,
+      "halfCaptureSHA256": "bba7f064c4ab6d9e8a9bde89e45fb3d22e0721502797bdf019cddc3e0057a208",
+      "halfSilhouetteXorOverUnion": [
+        0.12506611081728525,
+        0.12149826880705068
+      ]
+    },
+    {
+      "frame": 7,
+      "mid": 7.5,
+      "to": 8,
+      "halfCaptureSHA256": "1572d253627d55f9a8295a5281adb4c5ed042c7f852bc3652d1c797243bd92af",
+      "halfSilhouetteXorOverUnion": [
+        0.1169781185114199,
+        0.14693864722152375
+      ]
+    },
+    {
+      "frame": 8,
+      "mid": 8.5,
+      "to": 9,
+      "halfCaptureSHA256": "190aa62a172c6bd8de81ff02b213bbaf6d1e91519491851d1f7e72482a8ed9c2",
+      "halfSilhouetteXorOverUnion": [
+        0.14542658045075021,
+        0.13491761723700887
+      ]
+    },
+    {
+      "frame": 9,
+      "mid": 9.5,
+      "to": 10,
+      "halfCaptureSHA256": "18482fc00f0c3a1221a0b77c702cfb41ee9508deff31a44eab3cbef9581840e0",
+      "halfSilhouetteXorOverUnion": [
+        0.15385091821250504,
+        0.15329800840489677
+      ]
+    },
+    {
+      "frame": 10,
+      "mid": 10.5,
+      "to": 11,
+      "halfCaptureSHA256": "ba2e468eb9c02cd7570c5bcddaf27d3359a3ff0167a1eb218b6cea674649d108",
+      "halfSilhouetteXorOverUnion": [
+        0.16566137885276555,
+        0.17162575294366922
+      ]
+    },
+    {
+      "frame": 11,
+      "mid": 11.5,
+      "to": 12,
+      "halfCaptureSHA256": "618d35312ca549029c65d1165eb48a29124eb2791923fb93144e8da7bdd0e2a8",
+      "halfSilhouetteXorOverUnion": [
+        0.20342420807731312,
+        0.19115129306460818
+      ]
+    },
+    {
+      "frame": 12,
+      "mid": 12.5,
+      "to": 13,
+      "halfCaptureSHA256": "a657f899c0ca41afcf6bcae2760ebb8c870b1f3666a19a2e729e18abdabc4193",
+      "halfSilhouetteXorOverUnion": [
+        0.19516594516594515,
+        0.19009763322552367
+      ]
+    },
+    {
+      "frame": 13,
+      "mid": 13.5,
+      "to": 14,
+      "halfCaptureSHA256": "87b7dbea6f7cd9859f869064564e718b1c6a8611941a074c0224983f0419c039",
+      "halfSilhouetteXorOverUnion": [
+        0.1864067055393586,
+        0.19406337258710696
+      ]
+    },
+    {
+      "frame": 14,
+      "mid": 14.5,
+      "to": 15,
+      "halfCaptureSHA256": "16e3097000bc92fa703842c4b1833d9074f604713448d1937d996144d89cab3b",
+      "halfSilhouetteXorOverUnion": [
+        0.20257692890707898,
+        0.1982455075279262
+      ]
+    },
+    {
+      "frame": 15,
+      "mid": 15.5,
+      "to": 16,
+      "halfCaptureSHA256": "0489b3f756a1c705e32c897eea00dc2e9a4411ecdc1c8784bfaf69248dbe698c",
+      "halfSilhouetteXorOverUnion": [
+        0.19428762216961087,
+        0.1879729070051257
+      ]
+    },
+    {
+      "frame": 16,
+      "mid": 16.5,
+      "to": 17,
+      "halfCaptureSHA256": "fef26bb2118f3e3590990e25c59d5a2fc46cf23640c15666315e6ae355195cf3",
+      "halfSilhouetteXorOverUnion": [
+        0.18403764475815076,
+        0.1710970593652158
+      ]
+    },
+    {
+      "frame": 17,
+      "mid": 17.5,
+      "to": 18,
+      "halfCaptureSHA256": "f59eac359e591e3dd685498920f565618b2a66f0d7d606bf631689f9b5b932d4",
+      "halfSilhouetteXorOverUnion": [
+        0.17274939172749393,
+        0.16130844622011362
+      ]
+    },
+    {
+      "frame": 18,
+      "mid": 18.5,
+      "to": 19,
+      "halfCaptureSHA256": "67423a85913c28deb0a387ff99759f638042e164f71bbd5a779140594354149c",
+      "halfSilhouetteXorOverUnion": [
+        0.1280643513789581,
+        0.1206402749490835
+      ]
+    },
+    {
+      "frame": 19,
+      "mid": 19.5,
+      "to": 20,
+      "halfCaptureSHA256": "4e5aa12ba89792aaee191998f89f5864e80215f1a64df262aa3532fc90ed3036",
+      "halfSilhouetteXorOverUnion": [
+        0.12146590265096656,
+        0.12053430785709786
+      ]
+    },
+    {
+      "frame": 20,
+      "mid": 20.5,
+      "to": 21,
+      "halfCaptureSHA256": "99f665776168ef26a793c5ae6ec6720faeda98488b366130d03f2b39d15a015e",
+      "halfSilhouetteXorOverUnion": [
+        0.13024547232914746,
+        0.13950991537198434
+      ]
+    },
+    {
+      "frame": 21,
+      "mid": 21.5,
+      "to": 22,
+      "halfCaptureSHA256": "7dd30af06b8b573275dd76b7fc08875372c46fd4974af7345fcebd20faf2cb85",
+      "halfSilhouetteXorOverUnion": [
+        0.14370229007633586,
+        0.15191056124750307
+      ]
+    },
+    {
+      "frame": 22,
+      "mid": 22.5,
+      "to": 23,
+      "halfCaptureSHA256": "b7db81458bd2eefc66e942764dd8bc79d2d45240e4a7ef69ac38b3ea77965b00",
+      "halfSilhouetteXorOverUnion": [
+        0.17785414761799664,
+        0.17457658663688813
+      ]
+    },
+    {
+      "frame": 23,
+      "mid": 23.5,
+      "to": 0,
+      "halfCaptureSHA256": "9f1a6c1616a627f554004169a5ef90d7c43ffc4dc26eec616f66ca1f755f98fb",
+      "halfSilhouetteXorOverUnion": [
+        0.1666408308789335,
+        0.1655580192165558
+      ]
+    }
+  ],
+  "front": [
+    {
+      "frame": 0,
+      "mid": 0.5,
+      "to": 1,
+      "halfCaptureSHA256": "e71073e1e0050ea2793182c5e4dd70c31596512f006e8b82e47ea5c9037ed918",
+      "halfSilhouetteXorOverUnion": [
+        0.060533413245430025,
+        0.05817444828103888
+      ]
+    },
+    {
+      "frame": 1,
+      "mid": 1.5,
+      "to": 2,
+      "halfCaptureSHA256": "9a2b44dc986ec46af63f296b78afde78cf8f660e8e67491d4f744249910a08f5",
+      "halfSilhouetteXorOverUnion": [
+        0.07146024238841266,
+        0.05568308034061459
+      ]
+    },
+    {
+      "frame": 2,
+      "mid": 2.5,
+      "to": 3,
+      "halfCaptureSHA256": "6041886682f817223814512426cfb7d87a579dfad7a0484e461e7a5ec33a17ae",
+      "halfSilhouetteXorOverUnion": [
+        0.05851534828807556,
+        0.0687842278203724
+      ]
+    },
+    {
+      "frame": 3,
+      "mid": 3.5,
+      "to": 4,
+      "halfCaptureSHA256": "ec1afefd45d593973c499e5f553fb13cbd19642454f667246c4852fab29459b7",
+      "halfSilhouetteXorOverUnion": [
+        0.06204832469523323,
+        0.06492656681692599
+      ]
+    },
+    {
+      "frame": 4,
+      "mid": 4.5,
+      "to": 5,
+      "halfCaptureSHA256": "7bce08089daa5ace425adb7e92b100ab4f58333f8e1426ae8c4b57488db2cc04",
+      "halfSilhouetteXorOverUnion": [
+        0.06735266604303088,
+        0.062424025741866285
+      ]
+    },
+    {
+      "frame": 5,
+      "mid": 5.5,
+      "to": 6,
+      "halfCaptureSHA256": "584bab36e694271cdd338b8fd34e381e45c0a07ac15520a1c94ddd6f50086912",
+      "halfSilhouetteXorOverUnion": [
+        0.07241844929287186,
+        0.06307462048321574
+      ]
+    },
+    {
+      "frame": 6,
+      "mid": 6.5,
+      "to": 7,
+      "halfCaptureSHA256": "5a2f83b46319a357edff4054063ceb7b85dff5b922cd112d58753ef77e0ba3ed",
+      "halfSilhouetteXorOverUnion": [
+        0.0624822695035461,
+        0.05998728184837137
+      ]
+    },
+    {
+      "frame": 7,
+      "mid": 7.5,
+      "to": 8,
+      "halfCaptureSHA256": "3f68ee26ce1d612024923cbd529a0321cf1c75bde15c5602e5331038d7b02131",
+      "halfSilhouetteXorOverUnion": [
+        0.06015409627482859,
+        0.07717719828495115
+      ]
+    },
+    {
+      "frame": 8,
+      "mid": 8.5,
+      "to": 9,
+      "halfCaptureSHA256": "475408aab3e104a4ae36537904511819f12437893c846d8b2d002e988fdf3bc4",
+      "halfSilhouetteXorOverUnion": [
+        0.06936744847192608,
+        0.08410751010566626
+      ]
+    },
+    {
+      "frame": 9,
+      "mid": 9.5,
+      "to": 10,
+      "halfCaptureSHA256": "7f5dcb503021d89cf7591b21346d0b6ccd66457e42b3b2fcb8c999d8f481a13e",
+      "halfSilhouetteXorOverUnion": [
+        0.07059243397573162,
+        0.08033675799086758
+      ]
+    },
+    {
+      "frame": 10,
+      "mid": 10.5,
+      "to": 11,
+      "halfCaptureSHA256": "2f26ac2e978363127f7f109a7580db4bc553df0792889ddf7cc2ec5f25aec6ad",
+      "halfSilhouetteXorOverUnion": [
+        0.07797340998922027,
+        0.07451835696110505
+      ]
+    },
+    {
+      "frame": 11,
+      "mid": 11.5,
+      "to": 12,
+      "halfCaptureSHA256": "e036a80f168fe6b322bfacb845d05529e83b61aa340c1650d01452ddc2bc453e",
+      "halfSilhouetteXorOverUnion": [
+        0.07459292944110313,
+        0.06537245385690124
+      ]
+    },
+    {
+      "frame": 12,
+      "mid": 12.5,
+      "to": 13,
+      "halfCaptureSHA256": "f14eee0737da928637c196987be927349b1eaf7477ec1df719c0c33fad09a0b7",
+      "halfSilhouetteXorOverUnion": [
+        0.06345926800472255,
+        0.054420241036005686
+      ]
+    },
+    {
+      "frame": 13,
+      "mid": 13.5,
+      "to": 14,
+      "halfCaptureSHA256": "d3594f9327fe1660016f02c5c4101148a57bdb145da6e98b82e343ca22c16c69",
+      "halfSilhouetteXorOverUnion": [
+        0.05730573057305731,
+        0.06711560044893378
+      ]
+    },
+    {
+      "frame": 14,
+      "mid": 14.5,
+      "to": 15,
+      "halfCaptureSHA256": "0e4eacbe4b3459edab5af0c6e521f9cdb502e447fd0ba03176ee0abba0cc7068",
+      "halfSilhouetteXorOverUnion": [
+        0.0615315179780352,
+        0.0768019200480012
+      ]
+    },
+    {
+      "frame": 15,
+      "mid": 15.5,
+      "to": 16,
+      "halfCaptureSHA256": "9ef73f971e01676e550776b6e6647506fd0360e38b68c821bcac04f71b8802e8",
+      "halfSilhouetteXorOverUnion": [
+        0.07530687551773477,
+        0.059364170558987496
+      ]
+    },
+    {
+      "frame": 16,
+      "mid": 16.5,
+      "to": 17,
+      "halfCaptureSHA256": "aef83a9b983e2eeffc1c0b90b218d5fe95baee0e3878d43695d01243736f67f8",
+      "halfSilhouetteXorOverUnion": [
+        0.07077796028072271,
+        0.07298125046687085
+      ]
+    },
+    {
+      "frame": 17,
+      "mid": 17.5,
+      "to": 18,
+      "halfCaptureSHA256": "557a9c248a86d52450c2f389f6725a4ef18f1eeb29476d555b68079484050ef8",
+      "halfSilhouetteXorOverUnion": [
+        0.07117251680358476,
+        0.06651835372636263
+      ]
+    },
+    {
+      "frame": 18,
+      "mid": 18.5,
+      "to": 19,
+      "halfCaptureSHA256": "48977f9e2e6b83b05f2b39aca8eb67950fcd44dbe1626f09034b2ada1f2d2fad",
+      "halfSilhouetteXorOverUnion": [
+        0.07534397763225664,
+        0.06695735717980933
+      ]
+    },
+    {
+      "frame": 19,
+      "mid": 19.5,
+      "to": 20,
+      "halfCaptureSHA256": "44b460e824eb193332e5650e2dbc4821b035fb8da6ca6ca43b3f40df2a297bbb",
+      "halfSilhouetteXorOverUnion": [
+        0.06364102940098247,
+        0.06708119970738845
+      ]
+    },
+    {
+      "frame": 20,
+      "mid": 20.5,
+      "to": 21,
+      "halfCaptureSHA256": "7b41ad03464b3ad501107e12de56eac4c54f4369b89f1227cbd4f78dc2f9c1b0",
+      "halfSilhouetteXorOverUnion": [
+        0.06529891903816457,
+        0.07028894934196014
+      ]
+    },
+    {
+      "frame": 21,
+      "mid": 21.5,
+      "to": 22,
+      "halfCaptureSHA256": "b4fd2e1cbd2efb5101806ecf11efcac9adee2ce478809c1014df1393b009e1f7",
+      "halfSilhouetteXorOverUnion": [
+        0.07498341074983411,
+        0.06318374637195803
+      ]
+    },
+    {
+      "frame": 22,
+      "mid": 22.5,
+      "to": 23,
+      "halfCaptureSHA256": "675e8d2ee6925f3902bf181dffcde9af06d40f79134a0dda0dcea919feb94701",
+      "halfSilhouetteXorOverUnion": [
+        0.08758314855875832,
+        0.06348610067618332
+      ]
+    },
+    {
+      "frame": 23,
+      "mid": 23.5,
+      "to": 0,
+      "halfCaptureSHA256": "1221215517b900d79c2f27a97706c8b1a128f575f174998d9065493502d3caa5",
+      "halfSilhouetteXorOverUnion": [
+        0.07613568439928273,
+        0.06419197600299963
+      ]
+    }
+  ],
+  "rear": [
+    {
+      "frame": 0,
+      "mid": 0.5,
+      "to": 1,
+      "halfCaptureSHA256": "0643cd581aab255daf6b24ca3dc625af6b2bdffc22e64928e374a674ce7645c1",
+      "halfSilhouetteXorOverUnion": [
+        0.0606219557886849,
+        0.05929150405283699
+      ]
+    },
+    {
+      "frame": 1,
+      "mid": 1.5,
+      "to": 2,
+      "halfCaptureSHA256": "c0f207a36e28f1c5d0af300417cb7f0a986b7b4a71d1c739598fa42158769a56",
+      "halfSilhouetteXorOverUnion": [
+        0.0720201123927832,
+        0.05576125592417062
+      ]
+    },
+    {
+      "frame": 2,
+      "mid": 2.5,
+      "to": 3,
+      "halfCaptureSHA256": "ef087184d81caa3c61da3c73938c6ce47755895835be9084063339a16b72dfc6",
+      "halfSilhouetteXorOverUnion": [
+        0.058997050147492625,
+        0.06892020150397897
+      ]
+    },
+    {
+      "frame": 3,
+      "mid": 3.5,
+      "to": 4,
+      "halfCaptureSHA256": "633231eb9a288aac13b12a8d94ec320b7d865938a12943bbaa248b45a619d255",
+      "halfSilhouetteXorOverUnion": [
+        0.06228550565899964,
+        0.06496907966533284
+      ]
+    },
+    {
+      "frame": 4,
+      "mid": 4.5,
+      "to": 5,
+      "halfCaptureSHA256": "b5d01030241c53f1d205451186dad08280cd540a3425edbd8838f5feed0d0f23",
+      "halfSilhouetteXorOverUnion": [
+        0.06688264938804896,
+        0.06276808693165571
+      ]
+    },
+    {
+      "frame": 5,
+      "mid": 5.5,
+      "to": 6,
+      "halfCaptureSHA256": "a4c698f315961c3fde4c107ef986dfb71d76b59c2b441bfea82d45d5fd246bc7",
+      "halfSilhouetteXorOverUnion": [
+        0.07242359630419332,
+        0.06283431994864845
+      ]
+    },
+    {
+      "frame": 6,
+      "mid": 6.5,
+      "to": 7,
+      "halfCaptureSHA256": "2df21454e78d57dedc2ecb086543dfb64b063e6ef6ad2dc9242c2599474becdc",
+      "halfSilhouetteXorOverUnion": [
+        0.0630100049670049,
+        0.061400409807108036
+      ]
+    },
+    {
+      "frame": 7,
+      "mid": 7.5,
+      "to": 8,
+      "halfCaptureSHA256": "534ae9b634bda39d0e938460642a724f6f9c2aacfd104ce516f72f784f511f7f",
+      "halfSilhouetteXorOverUnion": [
+        0.060511805457373107,
+        0.07705286839145106
+      ]
+    },
+    {
+      "frame": 8,
+      "mid": 8.5,
+      "to": 9,
+      "halfCaptureSHA256": "9c28f019700d6beafd8ec2d3cb4c4f099cdcc2d861f1b4fa987b983e0a739ad5",
+      "halfSilhouetteXorOverUnion": [
+        0.0689998577322521,
+        0.08396025550035487
+      ]
+    },
+    {
+      "frame": 9,
+      "mid": 9.5,
+      "to": 10,
+      "halfCaptureSHA256": "bd10f04070f50cde5906e5289c77d03dd6d5e69b4a4026adb0a44b8149482ec3",
+      "halfSilhouetteXorOverUnion": [
+        0.07103591061612051,
+        0.08124108416547789
+      ]
+    },
+    {
+      "frame": 10,
+      "mid": 10.5,
+      "to": 11,
+      "halfCaptureSHA256": "cb73883ab0482d5ebd23dbde1e0c4ebddb3fe65a2b9a3c612157b085e797389a",
+      "halfSilhouetteXorOverUnion": [
+        0.07764198418404025,
+        0.0744324796274738
+      ]
+    },
+    {
+      "frame": 11,
+      "mid": 11.5,
+      "to": 12,
+      "halfCaptureSHA256": "9905ebf12706d0fa802a58da84e51280eb677a20e1fd5d0d2313062d4a36eca5",
+      "halfSilhouetteXorOverUnion": [
+        0.07456880733944954,
+        0.06511662129350305
+      ]
+    },
+    {
+      "frame": 12,
+      "mid": 12.5,
+      "to": 13,
+      "halfCaptureSHA256": "d48d71c10f7ffd68118ba4eb8162e272d79e7fa312e7985825db2af29b4aa12a",
+      "halfSilhouetteXorOverUnion": [
+        0.06416598981023407,
+        0.05476886191653555
+      ]
+    },
+    {
+      "frame": 13,
+      "mid": 13.5,
+      "to": 14,
+      "halfCaptureSHA256": "aa36a451fb6acbeffaa3ec654fb495d64b5cbae2991506de1d839443880edce0",
+      "halfSilhouetteXorOverUnion": [
+        0.05800255121182562,
+        0.06646209116084126
+      ]
+    },
+    {
+      "frame": 14,
+      "mid": 14.5,
+      "to": 15,
+      "halfCaptureSHA256": "785365d998bef76d8a839462f291c34e518ccb33bdd344bb8dcb6fdff5b1e9fe",
+      "halfSilhouetteXorOverUnion": [
+        0.06204407009099797,
+        0.0765998949658639
+      ]
+    },
+    {
+      "frame": 15,
+      "mid": 15.5,
+      "to": 16,
+      "halfCaptureSHA256": "74f7e94ab58465dd3efb8ef028cd4aeb36adb22e2d402150822ec8ba4b143690",
+      "halfSilhouetteXorOverUnion": [
+        0.07472693032015065,
+        0.05817633760361718
+      ]
+    },
+    {
+      "frame": 16,
+      "mid": 16.5,
+      "to": 17,
+      "halfCaptureSHA256": "9e6506f90f2e9f375eab177c5eb7d2daed6118a297949b2e773ab6ce81d8a28b",
+      "halfSilhouetteXorOverUnion": [
+        0.07034050179211469,
+        0.07278433716933194
+      ]
+    },
+    {
+      "frame": 17,
+      "mid": 17.5,
+      "to": 18,
+      "halfCaptureSHA256": "86371d3404cf1b26a938a5fa828e5dc18fb79f60814eb32ba94b3c489526961f",
+      "halfSilhouetteXorOverUnion": [
+        0.07097497198356369,
+        0.06604823747680891
+      ]
+    },
+    {
+      "frame": 18,
+      "mid": 18.5,
+      "to": 19,
+      "halfCaptureSHA256": "609b47821b49d15030dbfe4f081004428b008e5694c9384c0724cc2764d1ce19",
+      "halfSilhouetteXorOverUnion": [
+        0.07556471194172615,
+        0.06724303554274735
+      ]
+    },
+    {
+      "frame": 19,
+      "mid": 19.5,
+      "to": 20,
+      "halfCaptureSHA256": "de565c93f6202b7ac0b799cf32f4ed3ac7e0722f3692c13a82e196c1cb3da4b9",
+      "halfSilhouetteXorOverUnion": [
+        0.06370033719395983,
+        0.06714944042132982
+      ]
+    },
+    {
+      "frame": 20,
+      "mid": 20.5,
+      "to": 21,
+      "halfCaptureSHA256": "4bf0a15c1631347b72ce0687d981c6a170c1d832bb3dacc0b5b69df54d73bafa",
+      "halfSilhouetteXorOverUnion": [
+        0.06581366276932127,
+        0.06962537719879297
+      ]
+    },
+    {
+      "frame": 21,
+      "mid": 21.5,
+      "to": 22,
+      "halfCaptureSHA256": "00db2b5061f1dee4b5226ce96932f415390248b8ba2d4a21309192c581dbb78f",
+      "halfSilhouetteXorOverUnion": [
+        0.07425998376024212,
+        0.06341172968145281
+      ]
+    },
+    {
+      "frame": 22,
+      "mid": 22.5,
+      "to": 23,
+      "halfCaptureSHA256": "86d86107d45411d588f2031cb4b00aaeef4d71b83ba37b89b472bcfcf1f40ad0",
+      "halfSilhouetteXorOverUnion": [
+        0.08687615526802218,
+        0.0628476920763795
+      ]
+    },
+    {
+      "frame": 23,
+      "mid": 23.5,
+      "to": 0,
+      "halfCaptureSHA256": "dcdc03f9430267e4f0051b6e7387f18478f93b87ab0e26e88a71f4701b5acb02",
+      "halfSilhouetteXorOverUnion": [
+        0.0765839808726838,
+        0.06399099774943735
+      ]
+    }
+  ],
+  "quarter": [
+    {
+      "frame": 0,
+      "mid": 0.5,
+      "to": 1,
+      "halfCaptureSHA256": "0e598972a3e85a0ee7e8989c46d8a1974b1c950fac9ae0e17663dd8db80a7d4b",
+      "halfSilhouetteXorOverUnion": [
+        0.12559775925672906,
+        0.12849924894169057
+      ]
+    },
+    {
+      "frame": 1,
+      "mid": 1.5,
+      "to": 2,
+      "halfCaptureSHA256": "694e13d7663f7a2d2e4b401340950ff4685f9a3feb33da745d08095c592092a1",
+      "halfSilhouetteXorOverUnion": [
+        0.1423677069199457,
+        0.1360741169658367
+      ]
+    },
+    {
+      "frame": 2,
+      "mid": 2.5,
+      "to": 3,
+      "halfCaptureSHA256": "c9d9f8adaf3df99f77318ca861f1833b89787f4b3296bcefc42569de6d91a457",
+      "halfSilhouetteXorOverUnion": [
+        0.15146206710685892,
+        0.14285234561268007
+      ]
+    },
+    {
+      "frame": 3,
+      "mid": 3.5,
+      "to": 4,
+      "halfCaptureSHA256": "51d107671c053b8f129835f49b4fc6ace6cb6b76eceaece3e63f62460fd9d325",
+      "halfSilhouetteXorOverUnion": [
+        0.14089163466354984,
+        0.14524823639025689
+      ]
+    },
+    {
+      "frame": 4,
+      "mid": 4.5,
+      "to": 5,
+      "halfCaptureSHA256": "45822cecbec180110c36fab7c74c110463aa5ab589353ddebf60e3a65fef8d72",
+      "halfSilhouetteXorOverUnion": [
+        0.13554841731914608,
+        0.1417768746460575
+      ]
+    },
+    {
+      "frame": 5,
+      "mid": 5.5,
+      "to": 6,
+      "halfCaptureSHA256": "22024045e7cbfa3322fbf4773c7c1e027c49943208e778b49047eeb96fc25e5f",
+      "halfSilhouetteXorOverUnion": [
+        0.12818883947975526,
+        0.11601987377467436
+      ]
+    },
+    {
+      "frame": 6,
+      "mid": 6.5,
+      "to": 7,
+      "halfCaptureSHA256": "dde00ac18cc330f40e7f46c7383f6308b68992a1b1b72fca1b6fc670791c8356",
+      "halfSilhouetteXorOverUnion": [
+        0.098,
+        0.10185029153045061
+      ]
+    },
+    {
+      "frame": 7,
+      "mid": 7.5,
+      "to": 8,
+      "halfCaptureSHA256": "961ad14bd969321f4a906ec591c2909076439d2fea4c945c99243e6f7d0221b3",
+      "halfSilhouetteXorOverUnion": [
+        0.10741833791669461,
+        0.13026272031925507
+      ]
+    },
+    {
+      "frame": 8,
+      "mid": 8.5,
+      "to": 9,
+      "halfCaptureSHA256": "7fbe068290d796cb38103300a06680fb24e441ec1cc4578738be3eccb646e069",
+      "halfSilhouetteXorOverUnion": [
+        0.11520924105785794,
+        0.12907263930710153
+      ]
+    },
+    {
+      "frame": 9,
+      "mid": 9.5,
+      "to": 10,
+      "halfCaptureSHA256": "f4bb3ecc5f63275a82793230a53f347d1e7117c928f365c73d053d31cb2a0226",
+      "halfSilhouetteXorOverUnion": [
+        0.11970465140018374,
+        0.11544985751119555
+      ]
+    },
+    {
+      "frame": 10,
+      "mid": 10.5,
+      "to": 11,
+      "halfCaptureSHA256": "c9b592bc121c5a435817bf2965fc5174f57098e8023728c825ed4d23ace20f97",
+      "halfSilhouetteXorOverUnion": [
+        0.10870081814169807,
+        0.11273628126378661
+      ]
+    },
+    {
+      "frame": 11,
+      "mid": 11.5,
+      "to": 12,
+      "halfCaptureSHA256": "20687c153445ecb5621f3cdbb4ba54aa2c79558343957dd8cd672b5249ab6cd8",
+      "halfSilhouetteXorOverUnion": [
+        0.13395764105662403,
+        0.12502530876695686
+      ]
+    },
+    {
+      "frame": 12,
+      "mid": 12.5,
+      "to": 13,
+      "halfCaptureSHA256": "8faad72e6394398ef418ce472a271ed123d3a877ec4c80785cde9d7687a1b7a8",
+      "halfSilhouetteXorOverUnion": [
+        0.12724626890926935,
+        0.12933626076676238
+      ]
+    },
+    {
+      "frame": 13,
+      "mid": 13.5,
+      "to": 14,
+      "halfCaptureSHA256": "f121f0c97f6173d7d4a773afea2c4472ff099f5e08fc0ae7e0bc27ee3d19c6d2",
+      "halfSilhouetteXorOverUnion": [
+        0.12626467017401863,
+        0.1279516934286871
+      ]
+    },
+    {
+      "frame": 14,
+      "mid": 14.5,
+      "to": 15,
+      "halfCaptureSHA256": "c992983ea86f56d9d11f24cd2f33f824efb92ebdbfec1fd78e9d4febce445910",
+      "halfSilhouetteXorOverUnion": [
+        0.1278523376491667,
+        0.14164039970491582
+      ]
+    },
+    {
+      "frame": 15,
+      "mid": 15.5,
+      "to": 16,
+      "halfCaptureSHA256": "9bb004cd60989b19c8006a558f9b9a340e47a68fd59609c1cb93b6cccacbd74a",
+      "halfSilhouetteXorOverUnion": [
+        0.13728722330619658,
+        0.13036258895289732
+      ]
+    },
+    {
+      "frame": 16,
+      "mid": 16.5,
+      "to": 17,
+      "halfCaptureSHA256": "746485094b681716710aa30b7ab6ad6f66e2920db20d2152c4b6149bc53a5ce6",
+      "halfSilhouetteXorOverUnion": [
+        0.13084016742096846,
+        0.11561030850005147
+      ]
+    },
+    {
+      "frame": 17,
+      "mid": 17.5,
+      "to": 18,
+      "halfCaptureSHA256": "2943dde5ee0165811753b3c90a255041dc568e2efa24252370aabc35dda40689",
+      "halfSilhouetteXorOverUnion": [
+        0.1235509456985967,
+        0.12725807534752534
+      ]
+    },
+    {
+      "frame": 18,
+      "mid": 18.5,
+      "to": 19,
+      "halfCaptureSHA256": "52514af14d8efc17d676034a01eb2359635a1f8f319aeeca5b227b1b54a519ea",
+      "halfSilhouetteXorOverUnion": [
+        0.11998784933171325,
+        0.10802785173049355
+      ]
+    },
+    {
+      "frame": 19,
+      "mid": 19.5,
+      "to": 20,
+      "halfCaptureSHA256": "1fa2eaec7e6efcb273aa2cdf2ce0412e5de3cf2a96417438eb67d002b75e0f20",
+      "halfSilhouetteXorOverUnion": [
+        0.10128446651823943,
+        0.09777380788786588
+      ]
+    },
+    {
+      "frame": 20,
+      "mid": 20.5,
+      "to": 21,
+      "halfCaptureSHA256": "82d694749691b3af4555b41926bee81af4e1fef35c58a18a0eb582875c3861cc",
+      "halfSilhouetteXorOverUnion": [
+        0.10719196919691969,
+        0.11274207897077944
+      ]
+    },
+    {
+      "frame": 21,
+      "mid": 21.5,
+      "to": 22,
+      "halfCaptureSHA256": "69e154af31b5d4375a6b1f70cfe9d6c0a468b99113766f2b0d858349f0458593",
+      "halfSilhouetteXorOverUnion": [
+        0.12102931152010907,
+        0.1323099911702778
+      ]
+    },
+    {
+      "frame": 22,
+      "mid": 22.5,
+      "to": 23,
+      "halfCaptureSHA256": "afeac402db07dc1b290f4293572206482678ff8c82569ce75e62f658f278ee82",
+      "halfSilhouetteXorOverUnion": [
+        0.15026635842798272,
+        0.12929518398268397
+      ]
+    },
+    {
+      "frame": 23,
+      "mid": 23.5,
+      "to": 0,
+      "halfCaptureSHA256": "889a0bcca573be78d12dfce5e0872feb955d355262ce2848c624a28047044f52",
+      "halfSilhouetteXorOverUnion": [
+        0.12984988648300633,
+        0.1352643896482719
+      ]
+    }
+  ]
+}

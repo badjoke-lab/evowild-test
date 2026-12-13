@@ -1,0 +1,22 @@
+[
+  {
+    "file": "ik1-vs-ik2.mp4",
+    "sha256": "13e5e69c034b4d3580c1048e5a6fd1c761f68a1b731096fd92215dc955e30da9",
+    "cycles": 10,
+    "width": 1600,
+    "height": 880,
+    "avg_frame_rate": "100/3",
+    "duration": "7.200000",
+    "nb_read_frames": "240"
+  },
+  {
+    "file": "ik1-vs-ik2-slow.mp4",
+    "sha256": "718087f470863f6747af2168da801e6de8e809a9af674d928a0bda5a7e131d37",
+    "cycles": 10,
+    "width": 1600,
+    "height": 880,
+    "avg_frame_rate": "50/3",
+    "duration": "14.400000",
+    "nb_read_frames": "240"
+  }
+]

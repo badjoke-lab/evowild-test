@@ -1,0 +1,1354 @@
+{
+  "side": [
+    {
+      "frame": 0,
+      "to": 1,
+      "IK1": {
+        "xorOverUnion": 0.2626312431115494,
+        "area": 29986,
+        "meanChannelDeltaOnOverlap": 19.614771401224612
+      },
+      "IK2": {
+        "xorOverUnion": 0.26500638569604085,
+        "area": 29931,
+        "meanChannelDeltaOnOverlap": 19.225429797541004
+      }
+    },
+    {
+      "frame": 1,
+      "to": 2,
+      "IK1": {
+        "xorOverUnion": 0.28799383420872343,
+        "area": 29915,
+        "meanChannelDeltaOnOverlap": 21.752943377567522
+      },
+      "IK2": {
+        "xorOverUnion": 0.28918733176794,
+        "area": 29843,
+        "meanChannelDeltaOnOverlap": 21.671339752111617
+      }
+    },
+    {
+      "frame": 2,
+      "to": 3,
+      "IK1": {
+        "xorOverUnion": 0.29630681011723964,
+        "area": 30060,
+        "meanChannelDeltaOnOverlap": 23.863743327013324
+      },
+      "IK2": {
+        "xorOverUnion": 0.30264050661540204,
+        "area": 29902,
+        "meanChannelDeltaOnOverlap": 24.25584789394738
+      }
+    },
+    {
+      "frame": 3,
+      "to": 4,
+      "IK1": {
+        "xorOverUnion": 0.30545863815419244,
+        "area": 29956,
+        "meanChannelDeltaOnOverlap": 25.785123966942148
+      },
+      "IK2": {
+        "xorOverUnion": 0.30179674340258283,
+        "area": 30137,
+        "meanChannelDeltaOnOverlap": 26.31289371397936
+      }
+    },
+    {
+      "frame": 4,
+      "to": 5,
+      "IK1": {
+        "xorOverUnion": 0.28791475891696344,
+        "area": 30268,
+        "meanChannelDeltaOnOverlap": 25.64430773301581
+      },
+      "IK2": {
+        "xorOverUnion": 0.2866988673276276,
+        "area": 30353,
+        "meanChannelDeltaOnOverlap": 26.14118454573054
+      }
+    },
+    {
+      "frame": 5,
+      "to": 6,
+      "IK1": {
+        "xorOverUnion": 0.2522584927987993,
+        "area": 30309,
+        "meanChannelDeltaOnOverlap": 23.272178690444026
+      },
+      "IK2": {
+        "xorOverUnion": 0.25418011992619927,
+        "area": 30303,
+        "meanChannelDeltaOnOverlap": 23.207826008529498
+      }
+    },
+    {
+      "frame": 6,
+      "to": 7,
+      "IK1": {
+        "xorOverUnion": 0.19283039381493114,
+        "area": 30245,
+        "meanChannelDeltaOnOverlap": 17.171973410159513
+      },
+      "IK2": {
+        "xorOverUnion": 0.191895724587394,
+        "area": 30256,
+        "meanChannelDeltaOnOverlap": 16.82427908250258
+      }
+    },
+    {
+      "frame": 7,
+      "to": 8,
+      "IK1": {
+        "xorOverUnion": 0.19735083242192247,
+        "area": 29594,
+        "meanChannelDeltaOnOverlap": 19.59157204138279
+      },
+      "IK2": {
+        "xorOverUnion": 0.19591452108094964,
+        "area": 29670,
+        "meanChannelDeltaOnOverlap": 19.200337718635012
+      }
+    },
+    {
+      "frame": 8,
+      "to": 9,
+      "IK1": {
+        "xorOverUnion": 0.2195583596214511,
+        "area": 29742,
+        "meanChannelDeltaOnOverlap": 25.856462768346358
+      },
+      "IK2": {
+        "xorOverUnion": 0.21774509508453632,
+        "area": 29679,
+        "meanChannelDeltaOnOverlap": 25.83725021831818
+      }
+    },
+    {
+      "frame": 9,
+      "to": 10,
+      "IK1": {
+        "xorOverUnion": 0.2481233752957327,
+        "area": 29520,
+        "meanChannelDeltaOnOverlap": 26.431422059928003
+      },
+      "IK2": {
+        "xorOverUnion": 0.24658495919501566,
+        "area": 29458,
+        "meanChannelDeltaOnOverlap": 26.4850979021884
+      }
+    },
+    {
+      "frame": 10,
+      "to": 11,
+      "IK1": {
+        "xorOverUnion": 0.2746274599021727,
+        "area": 30459,
+        "meanChannelDeltaOnOverlap": 27.58534258569543
+      },
+      "IK2": {
+        "xorOverUnion": 0.27445001709791406,
+        "area": 30486,
+        "meanChannelDeltaOnOverlap": 27.651453857533745
+      }
+    },
+    {
+      "frame": 11,
+      "to": 12,
+      "IK1": {
+        "xorOverUnion": 0.30988326411493994,
+        "area": 30212,
+        "meanChannelDeltaOnOverlap": 26.500426950758346
+      },
+      "IK2": {
+        "xorOverUnion": 0.3089385160600776,
+        "area": 30067,
+        "meanChannelDeltaOnOverlap": 26.330592863926196
+      }
+    },
+    {
+      "frame": 12,
+      "to": 13,
+      "IK1": {
+        "xorOverUnion": 0.30206501389913204,
+        "area": 30017,
+        "meanChannelDeltaOnOverlap": 22.68897920476868
+      },
+      "IK2": {
+        "xorOverUnion": 0.30175050985723995,
+        "area": 30057,
+        "meanChannelDeltaOnOverlap": 23.108176815004125
+      }
+    },
+    {
+      "frame": 13,
+      "to": 14,
+      "IK1": {
+        "xorOverUnion": 0.2960313599816876,
+        "area": 29842,
+        "meanChannelDeltaOnOverlap": 19.482095679388692
+      },
+      "IK2": {
+        "xorOverUnion": 0.2987836217234881,
+        "area": 29898,
+        "meanChannelDeltaOnOverlap": 19.8644162119608
+      }
+    },
+    {
+      "frame": 14,
+      "to": 15,
+      "IK1": {
+        "xorOverUnion": 0.30964597229348384,
+        "area": 29710,
+        "meanChannelDeltaOnOverlap": 22.35275334792243
+      },
+      "IK2": {
+        "xorOverUnion": 0.31122666439348734,
+        "area": 29682,
+        "meanChannelDeltaOnOverlap": 22.698748624862485
+      }
+    },
+    {
+      "frame": 15,
+      "to": 16,
+      "IK1": {
+        "xorOverUnion": 0.31630073564916067,
+        "area": 29591,
+        "meanChannelDeltaOnOverlap": 25.534058964452385
+      },
+      "IK2": {
+        "xorOverUnion": 0.3120115938734335,
+        "area": 29751,
+        "meanChannelDeltaOnOverlap": 25.590681921440666
+      }
+    },
+    {
+      "frame": 16,
+      "to": 17,
+      "IK1": {
+        "xorOverUnion": 0.2857060601698575,
+        "area": 29687,
+        "meanChannelDeltaOnOverlap": 27.12000053739605
+      },
+      "IK2": {
+        "xorOverUnion": 0.2860149335485917,
+        "area": 29651,
+        "meanChannelDeltaOnOverlap": 27.01402460362325
+      }
+    },
+    {
+      "frame": 17,
+      "to": 18,
+      "IK1": {
+        "xorOverUnion": 0.2689661230345797,
+        "area": 29859,
+        "meanChannelDeltaOnOverlap": 25.62231478885462
+      },
+      "IK2": {
+        "xorOverUnion": 0.26452993959298576,
+        "area": 29802,
+        "meanChannelDeltaOnOverlap": 25.882460826920777
+      }
+    },
+    {
+      "frame": 18,
+      "to": 19,
+      "IK1": {
+        "xorOverUnion": 0.2026574023282745,
+        "area": 29261,
+        "meanChannelDeltaOnOverlap": 21.515186261020233
+      },
+      "IK2": {
+        "xorOverUnion": 0.20043791624851748,
+        "area": 29381,
+        "meanChannelDeltaOnOverlap": 21.148803184745677
+      }
+    },
+    {
+      "frame": 19,
+      "to": 20,
+      "IK1": {
+        "xorOverUnion": 0.1899227164851214,
+        "area": 29717,
+        "meanChannelDeltaOnOverlap": 17.071501903044872
+      },
+      "IK2": {
+        "xorOverUnion": 0.1852517437787457,
+        "area": 29794,
+        "meanChannelDeltaOnOverlap": 16.6365720836916
+      }
+    },
+    {
+      "frame": 20,
+      "to": 21,
+      "IK1": {
+        "xorOverUnion": 0.22146400120246507,
+        "area": 29773,
+        "meanChannelDeltaOnOverlap": 21.53082606121451
+      },
+      "IK2": {
+        "xorOverUnion": 0.21998497370398196,
+        "area": 29786,
+        "meanChannelDeltaOnOverlap": 21.488139729018172
+      }
+    },
+    {
+      "frame": 21,
+      "to": 22,
+      "IK1": {
+        "xorOverUnion": 0.2580877931449188,
+        "area": 29390,
+        "meanChannelDeltaOnOverlap": 24.42423137191333
+      },
+      "IK2": {
+        "xorOverUnion": 0.2519929943229859,
+        "area": 29444,
+        "meanChannelDeltaOnOverlap": 24.25256684563939
+      }
+    },
+    {
+      "frame": 22,
+      "to": 23,
+      "IK1": {
+        "xorOverUnion": 0.28373947718210013,
+        "area": 28546,
+        "meanChannelDeltaOnOverlap": 24.572216036400125
+      },
+      "IK2": {
+        "xorOverUnion": 0.28678296865759906,
+        "area": 28443,
+        "meanChannelDeltaOnOverlap": 24.157829277393144
+      }
+    },
+    {
+      "frame": 23,
+      "to": 0,
+      "IK1": {
+        "xorOverUnion": 0.27253474136180333,
+        "area": 29558,
+        "meanChannelDeltaOnOverlap": 22.56913260219342
+      },
+      "IK2": {
+        "xorOverUnion": 0.27155861908501294,
+        "area": 29498,
+        "meanChannelDeltaOnOverlap": 22.255596369347067
+      }
+    }
+  ],
+  "front": [
+    {
+      "frame": 0,
+      "to": 1,
+      "IK1": {
+        "xorOverUnion": 0.07821642841271018,
+        "area": 12982,
+        "meanChannelDeltaOnOverlap": 21.19796437659033
+      },
+      "IK2": {
+        "xorOverUnion": 0.07434088377274416,
+        "area": 12974,
+        "meanChannelDeltaOnOverlap": 21.528883183568677
+      }
+    },
+    {
+      "frame": 1,
+      "to": 2,
+      "IK1": {
+        "xorOverUnion": 0.08250897633179453,
+        "area": 12964,
+        "meanChannelDeltaOnOverlap": 23.110401192662994
+      },
+      "IK2": {
+        "xorOverUnion": 0.0832965740332304,
+        "area": 12955,
+        "meanChannelDeltaOnOverlap": 23.49846285454594
+      }
+    },
+    {
+      "frame": 2,
+      "to": 3,
+      "IK1": {
+        "xorOverUnion": 0.06967751349773822,
+        "area": 13204,
+        "meanChannelDeltaOnOverlap": 20.674849031448513
+      },
+      "IK2": {
+        "xorOverUnion": 0.0784813816220943,
+        "area": 13116,
+        "meanChannelDeltaOnOverlap": 21.37698349939375
+      }
+    },
+    {
+      "frame": 3,
+      "to": 4,
+      "IK1": {
+        "xorOverUnion": 0.08349556565001082,
+        "area": 13253,
+        "meanChannelDeltaOnOverlap": 21.107308630320194
+      },
+      "IK2": {
+        "xorOverUnion": 0.07901395214342515,
+        "area": 13253,
+        "meanChannelDeltaOnOverlap": 21.864207221350078
+      }
+    },
+    {
+      "frame": 4,
+      "to": 5,
+      "IK1": {
+        "xorOverUnion": 0.08497615828054943,
+        "area": 13327,
+        "meanChannelDeltaOnOverlap": 21.200487412823104
+      },
+      "IK2": {
+        "xorOverUnion": 0.08335710211066742,
+        "area": 13320,
+        "meanChannelDeltaOnOverlap": 22.409438610138725
+      }
+    },
+    {
+      "frame": 5,
+      "to": 6,
+      "IK1": {
+        "xorOverUnion": 0.09423534350076955,
+        "area": 13581,
+        "meanChannelDeltaOnOverlap": 24.13012023377359
+      },
+      "IK2": {
+        "xorOverUnion": 0.09559854219231848,
+        "area": 13559,
+        "meanChannelDeltaOnOverlap": 24.339997933457326
+      }
+    },
+    {
+      "frame": 6,
+      "to": 7,
+      "IK1": {
+        "xorOverUnion": 0.07155950366610266,
+        "area": 13660,
+        "meanChannelDeltaOnOverlap": 19.298276254840914
+      },
+      "IK2": {
+        "xorOverUnion": 0.07078398195149464,
+        "area": 13613,
+        "meanChannelDeltaOnOverlap": 20.008801213960545
+      }
+    },
+    {
+      "frame": 7,
+      "to": 8,
+      "IK1": {
+        "xorOverUnion": 0.08987041939529052,
+        "area": 13693,
+        "meanChannelDeltaOnOverlap": 23.08550214329455
+      },
+      "IK2": {
+        "xorOverUnion": 0.08888114325548972,
+        "area": 13751,
+        "meanChannelDeltaOnOverlap": 23.74952818158633
+      }
+    },
+    {
+      "frame": 8,
+      "to": 9,
+      "IK1": {
+        "xorOverUnion": 0.0983835005574136,
+        "area": 13725,
+        "meanChannelDeltaOnOverlap": 24.520685213807315
+      },
+      "IK2": {
+        "xorOverUnion": 0.09423643247791334,
+        "area": 13664,
+        "meanChannelDeltaOnOverlap": 24.675362543221343
+      }
+    },
+    {
+      "frame": 9,
+      "to": 10,
+      "IK1": {
+        "xorOverUnion": 0.09434494429558596,
+        "area": 13567,
+        "meanChannelDeltaOnOverlap": 26.41002283816049
+      },
+      "IK2": {
+        "xorOverUnion": 0.09480988458542802,
+        "area": 13516,
+        "meanChannelDeltaOnOverlap": 26.547950563204004
+      }
+    },
+    {
+      "frame": 10,
+      "to": 11,
+      "IK1": {
+        "xorOverUnion": 0.10751698754246886,
+        "area": 13459,
+        "meanChannelDeltaOnOverlap": 26.7426970153594
+      },
+      "IK2": {
+        "xorOverUnion": 0.09919013832150791,
+        "area": 13391,
+        "meanChannelDeltaOnOverlap": 25.728511947383776
+      }
+    },
+    {
+      "frame": 11,
+      "to": 12,
+      "IK1": {
+        "xorOverUnion": 0.09467540889113049,
+        "area": 13278,
+        "meanChannelDeltaOnOverlap": 26.256453110492107
+      },
+      "IK2": {
+        "xorOverUnion": 0.09164733178654293,
+        "area": 13131,
+        "meanChannelDeltaOnOverlap": 26.51740102171137
+      }
+    },
+    {
+      "frame": 12,
+      "to": 13,
+      "IK1": {
+        "xorOverUnion": 0.07475463065456424,
+        "area": 13166,
+        "meanChannelDeltaOnOverlap": 21.85125219333227
+      },
+      "IK2": {
+        "xorOverUnion": 0.06981898780938309,
+        "area": 13189,
+        "meanChannelDeltaOnOverlap": 21.93656341011385
+      }
+    },
+    {
+      "frame": 13,
+      "to": 14,
+      "IK1": {
+        "xorOverUnion": 0.07746846779610418,
+        "area": 12923,
+        "meanChannelDeltaOnOverlap": 20.272308065690478
+      },
+      "IK2": {
+        "xorOverUnion": 0.08184048167694938,
+        "area": 12936,
+        "meanChannelDeltaOnOverlap": 19.864637305699482
+      }
+    },
+    {
+      "frame": 14,
+      "to": 15,
+      "IK1": {
+        "xorOverUnion": 0.09936543486375514,
+        "area": 12837,
+        "meanChannelDeltaOnOverlap": 23.668020557029177
+      },
+      "IK2": {
+        "xorOverUnion": 0.09108527131782945,
+        "area": 12869,
+        "meanChannelDeltaOnOverlap": 23.639084795801214
+      }
+    },
+    {
+      "frame": 15,
+      "to": 16,
+      "IK1": {
+        "xorOverUnion": 0.09698548567175289,
+        "area": 12622,
+        "meanChannelDeltaOnOverlap": 21.679497747005165
+      },
+      "IK2": {
+        "xorOverUnion": 0.0952239691486206,
+        "area": 12741,
+        "meanChannelDeltaOnOverlap": 21.775273224043715
+      }
+    },
+    {
+      "frame": 16,
+      "to": 17,
+      "IK1": {
+        "xorOverUnion": 0.0979498861047836,
+        "area": 12945,
+        "meanChannelDeltaOnOverlap": 25.702101661779082
+      },
+      "IK2": {
+        "xorOverUnion": 0.09361168486279138,
+        "area": 12943,
+        "meanChannelDeltaOnOverlap": 24.569002468733892
+      }
+    },
+    {
+      "frame": 17,
+      "to": 18,
+      "IK1": {
+        "xorOverUnion": 0.08946672542970471,
+        "area": 12940,
+        "meanChannelDeltaOnOverlap": 26.41833387114123
+      },
+      "IK2": {
+        "xorOverUnion": 0.09688733011836914,
+        "area": 12900,
+        "meanChannelDeltaOnOverlap": 26.056688241639698
+      }
+    },
+    {
+      "frame": 18,
+      "to": 19,
+      "IK1": {
+        "xorOverUnion": 0.09856696006401397,
+        "area": 13070,
+        "meanChannelDeltaOnOverlap": 25.11585431461158
+      },
+      "IK2": {
+        "xorOverUnion": 0.09299289133903961,
+        "area": 13146,
+        "meanChannelDeltaOnOverlap": 24.85060780550224
+      }
+    },
+    {
+      "frame": 19,
+      "to": 20,
+      "IK1": {
+        "xorOverUnion": 0.0870009488358514,
+        "area": 13069,
+        "meanChannelDeltaOnOverlap": 23.158952221067498
+      },
+      "IK2": {
+        "xorOverUnion": 0.0844136926438456,
+        "area": 13144,
+        "meanChannelDeltaOnOverlap": 23.864317344151885
+      }
+    },
+    {
+      "frame": 20,
+      "to": 21,
+      "IK1": {
+        "xorOverUnion": 0.09104803493449781,
+        "area": 13141,
+        "meanChannelDeltaOnOverlap": 26.67905089812368
+      },
+      "IK2": {
+        "xorOverUnion": 0.09063136456211812,
+        "area": 13157,
+        "meanChannelDeltaOnOverlap": 26.454727243641017
+      }
+    },
+    {
+      "frame": 21,
+      "to": 22,
+      "IK1": {
+        "xorOverUnion": 0.0861299992688455,
+        "area": 13088,
+        "meanChannelDeltaOnOverlap": 23.827879563698428
+      },
+      "IK2": {
+        "xorOverUnion": 0.08580228806101496,
+        "area": 13093,
+        "meanChannelDeltaOnOverlap": 23.73779346489117
+      }
+    },
+    {
+      "frame": 22,
+      "to": 23,
+      "IK1": {
+        "xorOverUnion": 0.10153396639883126,
+        "area": 13088,
+        "meanChannelDeltaOnOverlap": 24.762710027100272
+      },
+      "IK2": {
+        "xorOverUnion": 0.10388470261174922,
+        "area": 13009,
+        "meanChannelDeltaOnOverlap": 25.19985304922851
+      }
+    },
+    {
+      "frame": 23,
+      "to": 0,
+      "IK1": {
+        "xorOverUnion": 0.0873420527599202,
+        "area": 12902,
+        "meanChannelDeltaOnOverlap": 22.769465360429656
+      },
+      "IK2": {
+        "xorOverUnion": 0.09669828663872343,
+        "area": 12909,
+        "meanChannelDeltaOnOverlap": 23.55826006729621
+      }
+    }
+  ],
+  "rear": [
+    {
+      "frame": 0,
+      "to": 1,
+      "IK1": {
+        "xorOverUnion": 0.07806829123768609,
+        "area": 12980,
+        "meanChannelDeltaOnOverlap": 24.321014434535766
+      },
+      "IK2": {
+        "xorOverUnion": 0.07524884861090476,
+        "area": 12967,
+        "meanChannelDeltaOnOverlap": 24.05738078025009
+      }
+    },
+    {
+      "frame": 1,
+      "to": 2,
+      "IK1": {
+        "xorOverUnion": 0.0822831184056272,
+        "area": 12968,
+        "meanChannelDeltaOnOverlap": 24.142674650698602
+      },
+      "IK2": {
+        "xorOverUnion": 0.08428865373309818,
+        "area": 12944,
+        "meanChannelDeltaOnOverlap": 24.298691918786613
+      }
+    },
+    {
+      "frame": 2,
+      "to": 3,
+      "IK1": {
+        "xorOverUnion": 0.06949412365866121,
+        "area": 13205,
+        "meanChannelDeltaOnOverlap": 23.31149813027902
+      },
+      "IK2": {
+        "xorOverUnion": 0.07837995337995338,
+        "area": 13125,
+        "meanChannelDeltaOnOverlap": 23.233533565180736
+      }
+    },
+    {
+      "frame": 3,
+      "to": 4,
+      "IK1": {
+        "xorOverUnion": 0.08458321315258148,
+        "area": 13241,
+        "meanChannelDeltaOnOverlap": 22.556045687278456
+      },
+      "IK2": {
+        "xorOverUnion": 0.07923082483915275,
+        "area": 13255,
+        "meanChannelDeltaOnOverlap": 22.49501452461333
+      }
+    },
+    {
+      "frame": 4,
+      "to": 5,
+      "IK1": {
+        "xorOverUnion": 0.08454415954415954,
+        "area": 13322,
+        "meanChannelDeltaOnOverlap": 23.069633548587877
+      },
+      "IK2": {
+        "xorOverUnion": 0.0837729930129759,
+        "area": 13315,
+        "meanChannelDeltaOnOverlap": 23.247088423728375
+      }
+    },
+    {
+      "frame": 5,
+      "to": 6,
+      "IK1": {
+        "xorOverUnion": 0.09470147686708197,
+        "area": 13571,
+        "meanChannelDeltaOnOverlap": 23.201175197154786
+      },
+      "IK2": {
+        "xorOverUnion": 0.09562535053280988,
+        "area": 13562,
+        "meanChannelDeltaOnOverlap": 23.220206718346255
+      }
+    },
+    {
+      "frame": 6,
+      "to": 7,
+      "IK1": {
+        "xorOverUnion": 0.07222457328255043,
+        "area": 13650,
+        "meanChannelDeltaOnOverlap": 21.36979879377629
+      },
+      "IK2": {
+        "xorOverUnion": 0.07090447297869339,
+        "area": 13602,
+        "meanChannelDeltaOnOverlap": 20.798187662945807
+      }
+    },
+    {
+      "frame": 7,
+      "to": 8,
+      "IK1": {
+        "xorOverUnion": 0.08988920632708522,
+        "area": 13682,
+        "meanChannelDeltaOnOverlap": 22.825944925095065
+      },
+      "IK2": {
+        "xorOverUnion": 0.08873386815486571,
+        "area": 13741,
+        "meanChannelDeltaOnOverlap": 22.73648217612085
+      }
+    },
+    {
+      "frame": 8,
+      "to": 9,
+      "IK1": {
+        "xorOverUnion": 0.0983001254005852,
+        "area": 13730,
+        "meanChannelDeltaOnOverlap": 22.08563187308455
+      },
+      "IK2": {
+        "xorOverUnion": 0.0931489540923768,
+        "area": 13657,
+        "meanChannelDeltaOnOverlap": 21.73297726862244
+      }
+    },
+    {
+      "frame": 9,
+      "to": 10,
+      "IK1": {
+        "xorOverUnion": 0.09420392046255817,
+        "area": 13567,
+        "meanChannelDeltaOnOverlap": 23.201229954849758
+      },
+      "IK2": {
+        "xorOverUnion": 0.0939625850340136,
+        "area": 13508,
+        "meanChannelDeltaOnOverlap": 22.75092549142291
+      }
+    },
+    {
+      "frame": 10,
+      "to": 11,
+      "IK1": {
+        "xorOverUnion": 0.10856334041047416,
+        "area": 13461,
+        "meanChannelDeltaOnOverlap": 25.8654599343707
+      },
+      "IK2": {
+        "xorOverUnion": 0.09931875224094658,
+        "area": 13390,
+        "meanChannelDeltaOnOverlap": 25.14254246284501
+      }
+    },
+    {
+      "frame": 11,
+      "to": 12,
+      "IK1": {
+        "xorOverUnion": 0.09473684210526316,
+        "area": 13265,
+        "meanChannelDeltaOnOverlap": 23.721062971222256
+      },
+      "IK2": {
+        "xorOverUnion": 0.09139082462253194,
+        "area": 13115,
+        "meanChannelDeltaOnOverlap": 23.65364437698064
+      }
+    },
+    {
+      "frame": 12,
+      "to": 13,
+      "IK1": {
+        "xorOverUnion": 0.07486709982279977,
+        "area": 13161,
+        "meanChannelDeltaOnOverlap": 23.87384942803937
+      },
+      "IK2": {
+        "xorOverUnion": 0.07094819303820855,
+        "area": 13178,
+        "meanChannelDeltaOnOverlap": 23.654098056373133
+      }
+    },
+    {
+      "frame": 13,
+      "to": 14,
+      "IK1": {
+        "xorOverUnion": 0.07765250503994624,
+        "area": 12913,
+        "meanChannelDeltaOnOverlap": 25.611889149734207
+      },
+      "IK2": {
+        "xorOverUnion": 0.08085391252603392,
+        "area": 12924,
+        "meanChannelDeltaOnOverlap": 25.310431334466294
+      }
+    },
+    {
+      "frame": 14,
+      "to": 15,
+      "IK1": {
+        "xorOverUnion": 0.09909640803524755,
+        "area": 12833,
+        "meanChannelDeltaOnOverlap": 27.6066534040672
+      },
+      "IK2": {
+        "xorOverUnion": 0.09033315942461057,
+        "area": 12877,
+        "meanChannelDeltaOnOverlap": 27.56048067731804
+      }
+    },
+    {
+      "frame": 15,
+      "to": 16,
+      "IK1": {
+        "xorOverUnion": 0.09688941806816491,
+        "area": 12622,
+        "meanChannelDeltaOnOverlap": 26.906888595912985
+      },
+      "IK2": {
+        "xorOverUnion": 0.09516750667061963,
+        "area": 12745,
+        "meanChannelDeltaOnOverlap": 26.736320445609437
+      }
+    },
+    {
+      "frame": 16,
+      "to": 17,
+      "IK1": {
+        "xorOverUnion": 0.0969069135258247,
+        "area": 12952,
+        "meanChannelDeltaOnOverlap": 26.972339733159778
+      },
+      "IK2": {
+        "xorOverUnion": 0.09348964093489641,
+        "area": 12955,
+        "meanChannelDeltaOnOverlap": 26.557218381455876
+      }
+    },
+    {
+      "frame": 17,
+      "to": 18,
+      "IK1": {
+        "xorOverUnion": 0.08866524645559391,
+        "area": 12951,
+        "meanChannelDeltaOnOverlap": 27.03715943898114
+      },
+      "IK2": {
+        "xorOverUnion": 0.09674826452320058,
+        "area": 12903,
+        "meanChannelDeltaOnOverlap": 27.08545694792762
+      }
+    },
+    {
+      "frame": 18,
+      "to": 19,
+      "IK1": {
+        "xorOverUnion": 0.09809343618105079,
+        "area": 13068,
+        "meanChannelDeltaOnOverlap": 25.972244634500566
+      },
+      "IK2": {
+        "xorOverUnion": 0.09279547268374085,
+        "area": 13143,
+        "meanChannelDeltaOnOverlap": 25.82085732565579
+      }
+    },
+    {
+      "frame": 19,
+      "to": 20,
+      "IK1": {
+        "xorOverUnion": 0.08619430241051863,
+        "area": 13068,
+        "meanChannelDeltaOnOverlap": 22.26474820143885
+      },
+      "IK2": {
+        "xorOverUnion": 0.08372804780295853,
+        "area": 13144,
+        "meanChannelDeltaOnOverlap": 22.65516144425004
+      }
+    },
+    {
+      "frame": 20,
+      "to": 21,
+      "IK1": {
+        "xorOverUnion": 0.09044530282049414,
+        "area": 13132,
+        "meanChannelDeltaOnOverlap": 24.837767094017092
+      },
+      "IK2": {
+        "xorOverUnion": 0.08965115432233632,
+        "area": 13153,
+        "meanChannelDeltaOnOverlap": 24.813573333333334
+      }
+    },
+    {
+      "frame": 21,
+      "to": 22,
+      "IK1": {
+        "xorOverUnion": 0.08730622989178122,
+        "area": 13069,
+        "meanChannelDeltaOnOverlap": 24.07453399562036
+      },
+      "IK2": {
+        "xorOverUnion": 0.0868289821061895,
+        "area": 13078,
+        "meanChannelDeltaOnOverlap": 24.083493950101722
+      }
+    },
+    {
+      "frame": 22,
+      "to": 23,
+      "IK1": {
+        "xorOverUnion": 0.10105217010083296,
+        "area": 13089,
+        "meanChannelDeltaOnOverlap": 28.312471212983283
+      },
+      "IK2": {
+        "xorOverUnion": 0.10341799019249066,
+        "area": 13010,
+        "meanChannelDeltaOnOverlap": 28.751210884353743
+      }
+    },
+    {
+      "frame": 23,
+      "to": 0,
+      "IK1": {
+        "xorOverUnion": 0.08721359940872137,
+        "area": 12900,
+        "meanChannelDeltaOnOverlap": 26.79438596491228
+      },
+      "IK2": {
+        "xorOverUnion": 0.09709452004413387,
+        "area": 12903,
+        "meanChannelDeltaOnOverlap": 26.26153428377461
+      }
+    }
+  ],
+  "quarter": [
+    {
+      "frame": 0,
+      "to": 1,
+      "IK1": {
+        "xorOverUnion": 0.21216370454916028,
+        "area": 27468,
+        "meanChannelDeltaOnOverlap": 20.740593567614553
+      },
+      "IK2": {
+        "xorOverUnion": 0.21214097088644737,
+        "area": 27447,
+        "meanChannelDeltaOnOverlap": 20.93543270159177
+      }
+    },
+    {
+      "frame": 1,
+      "to": 2,
+      "IK1": {
+        "xorOverUnion": 0.22191984967764927,
+        "area": 27356,
+        "meanChannelDeltaOnOverlap": 23.73328614453651
+      },
+      "IK2": {
+        "xorOverUnion": 0.22202013640792465,
+        "area": 27392,
+        "meanChannelDeltaOnOverlap": 23.694024658372992
+      }
+    },
+    {
+      "frame": 2,
+      "to": 3,
+      "IK1": {
+        "xorOverUnion": 0.2331031395869301,
+        "area": 27528,
+        "meanChannelDeltaOnOverlap": 26.815525076082878
+      },
+      "IK2": {
+        "xorOverUnion": 0.24065860429496794,
+        "area": 27352,
+        "meanChannelDeltaOnOverlap": 26.538905464274208
+      }
+    },
+    {
+      "frame": 3,
+      "to": 4,
+      "IK1": {
+        "xorOverUnion": 0.2461611374407583,
+        "area": 27737,
+        "meanChannelDeltaOnOverlap": 27.883216675747796
+      },
+      "IK2": {
+        "xorOverUnion": 0.2415929203539823,
+        "area": 27784,
+        "meanChannelDeltaOnOverlap": 28.001416902817137
+      }
+    },
+    {
+      "frame": 4,
+      "to": 5,
+      "IK1": {
+        "xorOverUnion": 0.22796837138120138,
+        "area": 27772,
+        "meanChannelDeltaOnOverlap": 26.894110844965724
+      },
+      "IK2": {
+        "xorOverUnion": 0.2304128454923365,
+        "area": 27852,
+        "meanChannelDeltaOnOverlap": 27.584322942437737
+      }
+    },
+    {
+      "frame": 5,
+      "to": 6,
+      "IK1": {
+        "xorOverUnion": 0.19942411595328222,
+        "area": 27806,
+        "meanChannelDeltaOnOverlap": 26.12639590489661
+      },
+      "IK2": {
+        "xorOverUnion": 0.20335174007961987,
+        "area": 27913,
+        "meanChannelDeltaOnOverlap": 25.84667257730851
+      }
+    },
+    {
+      "frame": 6,
+      "to": 7,
+      "IK1": {
+        "xorOverUnion": 0.17051730335609946,
+        "area": 27848,
+        "meanChannelDeltaOnOverlap": 19.263614755282408
+      },
+      "IK2": {
+        "xorOverUnion": 0.1615188716207392,
+        "area": 28049,
+        "meanChannelDeltaOnOverlap": 19.657373155250962
+      }
+    },
+    {
+      "frame": 7,
+      "to": 8,
+      "IK1": {
+        "xorOverUnion": 0.2017276259593462,
+        "area": 28136,
+        "meanChannelDeltaOnOverlap": 22.06670957533824
+      },
+      "IK2": {
+        "xorOverUnion": 0.1944978838014621,
+        "area": 28260,
+        "meanChannelDeltaOnOverlap": 21.77524347849163
+      }
+    },
+    {
+      "frame": 8,
+      "to": 9,
+      "IK1": {
+        "xorOverUnion": 0.20722556439614465,
+        "area": 27864,
+        "meanChannelDeltaOnOverlap": 25.742850148912733
+      },
+      "IK2": {
+        "xorOverUnion": 0.20217306946061311,
+        "area": 28050,
+        "meanChannelDeltaOnOverlap": 25.71095438824038
+      }
+    },
+    {
+      "frame": 9,
+      "to": 10,
+      "IK1": {
+        "xorOverUnion": 0.19529695704641076,
+        "area": 27565,
+        "meanChannelDeltaOnOverlap": 27.04288088193572
+      },
+      "IK2": {
+        "xorOverUnion": 0.19505915327705894,
+        "area": 27546,
+        "meanChannelDeltaOnOverlap": 26.922085459011527
+      }
+    },
+    {
+      "frame": 10,
+      "to": 11,
+      "IK1": {
+        "xorOverUnion": 0.18687528581694648,
+        "area": 27769,
+        "meanChannelDeltaOnOverlap": 28.412686297352668
+      },
+      "IK2": {
+        "xorOverUnion": 0.18748165302195113,
+        "area": 27835,
+        "meanChannelDeltaOnOverlap": 28.601688678361633
+      }
+    },
+    {
+      "frame": 11,
+      "to": 12,
+      "IK1": {
+        "xorOverUnion": 0.2142098316324888,
+        "area": 27738,
+        "meanChannelDeltaOnOverlap": 27.078386387534653
+      },
+      "IK2": {
+        "xorOverUnion": 0.21651010166001802,
+        "area": 27735,
+        "meanChannelDeltaOnOverlap": 26.83315540226109
+      }
+    },
+    {
+      "frame": 12,
+      "to": 13,
+      "IK1": {
+        "xorOverUnion": 0.21483721528760777,
+        "area": 27734,
+        "meanChannelDeltaOnOverlap": 23.703556502499385
+      },
+      "IK2": {
+        "xorOverUnion": 0.21166870928207443,
+        "area": 27703,
+        "meanChannelDeltaOnOverlap": 24.070272334274296
+      }
+    },
+    {
+      "frame": 13,
+      "to": 14,
+      "IK1": {
+        "xorOverUnion": 0.20355328306527296,
+        "area": 27756,
+        "meanChannelDeltaOnOverlap": 20.717809109747673
+      },
+      "IK2": {
+        "xorOverUnion": 0.20612984659201242,
+        "area": 27746,
+        "meanChannelDeltaOnOverlap": 20.36385502874149
+      }
+    },
+    {
+      "frame": 14,
+      "to": 15,
+      "IK1": {
+        "xorOverUnion": 0.21757966689130645,
+        "area": 27756,
+        "meanChannelDeltaOnOverlap": 23.314684932255993
+      },
+      "IK2": {
+        "xorOverUnion": 0.21611874939627138,
+        "area": 27681,
+        "meanChannelDeltaOnOverlap": 23.01912781543096
+      }
+    },
+    {
+      "frame": 15,
+      "to": 16,
+      "IK1": {
+        "xorOverUnion": 0.2202032546471988,
+        "area": 27786,
+        "meanChannelDeltaOnOverlap": 25.656136154300874
+      },
+      "IK2": {
+        "xorOverUnion": 0.2166123252735901,
+        "area": 27721,
+        "meanChannelDeltaOnOverlap": 25.957843985659537
+      }
+    },
+    {
+      "frame": 16,
+      "to": 17,
+      "IK1": {
+        "xorOverUnion": 0.20658867998305583,
+        "area": 27555,
+        "meanChannelDeltaOnOverlap": 27.40104316399031
+      },
+      "IK2": {
+        "xorOverUnion": 0.20684935970543192,
+        "area": 27523,
+        "meanChannelDeltaOnOverlap": 27.220985169056323
+      }
+    },
+    {
+      "frame": 17,
+      "to": 18,
+      "IK1": {
+        "xorOverUnion": 0.2103341304207329,
+        "area": 27483,
+        "meanChannelDeltaOnOverlap": 26.195536822577786
+      },
+      "IK2": {
+        "xorOverUnion": 0.21265961563265834,
+        "area": 27507,
+        "meanChannelDeltaOnOverlap": 25.87222017446861
+      }
+    },
+    {
+      "frame": 18,
+      "to": 19,
+      "IK1": {
+        "xorOverUnion": 0.20060190278946347,
+        "area": 27900,
+        "meanChannelDeltaOnOverlap": 22.34574748006315
+      },
+      "IK2": {
+        "xorOverUnion": 0.1889460991983315,
+        "area": 27922,
+        "meanChannelDeltaOnOverlap": 21.759629808207436
+      }
+    },
+    {
+      "frame": 19,
+      "to": 20,
+      "IK1": {
+        "xorOverUnion": 0.1576280790640312,
+        "area": 27705,
+        "meanChannelDeltaOnOverlap": 17.32440381977419
+      },
+      "IK2": {
+        "xorOverUnion": 0.15451174289245984,
+        "area": 27652,
+        "meanChannelDeltaOnOverlap": 17.445748379958907
+      }
+    },
+    {
+      "frame": 20,
+      "to": 21,
+      "IK1": {
+        "xorOverUnion": 0.17786587380244467,
+        "area": 27568,
+        "meanChannelDeltaOnOverlap": 21.654383990998955
+      },
+      "IK2": {
+        "xorOverUnion": 0.17639878595935604,
+        "area": 27589,
+        "meanChannelDeltaOnOverlap": 21.789331731090194
+      }
+    },
+    {
+      "frame": 21,
+      "to": 22,
+      "IK1": {
+        "xorOverUnion": 0.21194805194805194,
+        "area": 27588,
+        "meanChannelDeltaOnOverlap": 24.230814656119534
+      },
+      "IK2": {
+        "xorOverUnion": 0.2146850660892609,
+        "area": 27688,
+        "meanChannelDeltaOnOverlap": 24.187997256515775
+      }
+    },
+    {
+      "frame": 22,
+      "to": 23,
+      "IK1": {
+        "xorOverUnion": 0.2396191567953127,
+        "area": 27484,
+        "meanChannelDeltaOnOverlap": 24.103410248893727
+      },
+      "IK2": {
+        "xorOverUnion": 0.23710089399744572,
+        "area": 27555,
+        "meanChannelDeltaOnOverlap": 24.15434837197623
+      }
+    },
+    {
+      "frame": 23,
+      "to": 0,
+      "IK1": {
+        "xorOverUnion": 0.21920412437570486,
+        "area": 27799,
+        "meanChannelDeltaOnOverlap": 22.565189281391
+      },
+      "IK2": {
+        "xorOverUnion": 0.22192823954568922,
+        "area": 27659,
+        "meanChannelDeltaOnOverlap": 22.78405352354096
+      }
+    }
+  ]
+}
