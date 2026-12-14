@@ -57,10 +57,15 @@ async function json(relative) {
 
 export async function loadActors(THREE, renderer, racers, {variant='v4.1'}={}) {
   let SurfaceType=Surface, meta, atlas;
-  if(['v5','v5.1','reference-v1'].includes(variant)){
+  const ik=variant==='reference-v4-gait-ik'?'ik1':variant==='reference-v4-gait-ik2'?'ik2':null;
+  if(ik && (racers.length!==1 || racers[0].morph!=='S')) throw Error('R4 IK 比較はS型1体限定です');
+  if(ik || ['v5','v5.1','reference-v1'].includes(variant)){
     SurfaceType=(await import(new URL(`../s-pixel-lab/${variant}/surface.js`,import.meta.url).href)).Surface;
-    const base=new URL(`../s-pixel-lab/${variant}/assets/`,import.meta.url);
-    const descriptor=await json(`${variant}/assets/directions.json`);
+    // Only the far banks are new. Surface, pose order and contact bits stay
+    // in their original immutable IK packages.
+    const farRoot=ik?`r4-ik2-ridge-one/${ik}`:`${variant}/assets`;
+    const base=new URL(`../s-pixel-lab/${farRoot}/`,import.meta.url);
+    const descriptor=await json(`${farRoot}/directions.json`);
     const indexURL=new URL(descriptor.index,base);
     [meta,atlas]=await Promise.all([json(`${variant}/assets/manifest.json`),fetch(indexURL).then(r=>{if(!r.ok)throw Error('Candidate directions HTTP '+r.status);return r.json();})]);
     for(const bank of atlas.angles)for(const file of bank.files)for(const key of [0,3])file[key]=new URL(file[key],indexURL).href;
@@ -128,6 +133,8 @@ export async function loadActors(THREE, renderer, racers, {variant='v4.1'}={}) {
       const lod = card===1?'sprite':card>0?'transition':level;
       mix[lod]++;
       if (inspect) details.push({id:r.id, pose, feet:feet[pose], fraction:mask-feet[pose], span, lod,
+        ...(ik && {variant,unit,step,level,bank,card,source:surface.info.sourceIndexSHA256,
+          poseSHA256:surface.info.sourcePoseSHA256[pose],vp:vp.toArray()}),
         direction:[-Math.cos(theta),-Math.sin(theta)], base:[root.x,trackHeight,root.z],
         screen: new THREE.Vector3(root.x,trackHeight+214*unit,root.z).project(camera).toArray()});
       if (card<1) {

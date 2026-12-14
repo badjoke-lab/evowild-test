@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../reference-v1/review.css">
+<title>Ridge Oval｜S型1体の比較走行 · EvoWild Run</title>
+<style>
+:root{background:#0c171e;color:#f0f4f4;font:16px system-ui,sans-serif}
+main,header{max-width:1540px;margin:auto;padding:24px 5%}
+header{align-items:center;flex-wrap:wrap;font-size:14px}
+h1{font-size:clamp(24px,3.2vw,40px);line-height:1.4;letter-spacing:-.03em}
+h2{font-size:clamp(20px,2.3vw,26px);margin:0 0 12px}
+p,figcaption{max-width:79ch;line-height:1.8;color:#c4d3d8}
+p{margin:10px 0 18px}
+b{color:#ffbd82}a{color:#81e4cb;text-underline-offset:4px}
+video,img{display:block;width:100%;height:auto}
+video{aspect-ratio:1536/720;background:#091116;border:1px solid #354751;border-radius:6px}
+.controls{gap:9px;font-size:14px}
+button,.controls a{background:#192b35;color:#d8e6ec;border-color:#415661}
+button:hover,.controls a:hover{border-color:#81e4cb}
+:focus-visible{outline:3px solid #81e4cb;outline-offset:3px}
+#current{font:15px ui-monospace,monospace;color:#81e4cb}
+nav,.links{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:15px}
+section{padding-top:32px;margin-top:36px}
+figure{align-self:start;background:#152630}
+figcaption{max-width:none;font-size:14px;background:#152630}
+.pair{gap:16px;margin-top:16px;align-items:start}
+.notes{margin-top:14px;font-size:14px}
+@media(max-width:780px){.pair{grid-template-columns:1fr}header{gap:8px}main{padding-top:20px}.controls button{padding:8px 10px}p{font-size:15px}}
+</style>
+</head>
+<body>
+<header><span>EVOWILD RUN　 /　 RIDGE OVAL</span><a href="../reference-v4-gait-ik2/evidence/index.html">IK2の原本比較を見る ↗</a></header>
+<main>
+<h1>S型1体の走行比較　IK1 と IK2</h1>
+<p><b>18体への移行は保留。</b> 前脚の伸びは穏やかになりました。Followで接近すると、姿勢09でIK2の奥側後脚が足首の上で途切れます。下の「後脚の切れ」で該当コマを確認できます。</p>
+<video id="run" controls muted playsinline loop preload="auto" src="evidence/race-follow.mp4" aria-label="左がIK1、右がIK2。3秒ずつRaceとFollowを同期比較"></video>
+<div class="controls" aria-label="同期動画の操作">
+  <button data-f="0">Race</button><button data-f="90">Follow</button>
+  <button data-f="95">後脚の切れ</button><button data-f="123">23 → 00</button>
+  <button data-f="156">前脚の伸展</button>
+  <button data-step="-1">前のコマ</button><button data-step="1">次のコマ</button>
+  <output id="current"></output>
+</div>
+<p class="notes">左がIK1、右がIK2。ゲーム時刻3.033〜9.000秒の180コマを30 Hzで固定再生します。ゲーム状態とカメラは全コマで一致しました。実機のフレームレートは測定していません。</p>
+<nav><a href="evidence/race-follow.mp4">同期動画を開く</a><a href="evidence/frames.csv">180コマの記録</a><a href="evidence/game.json">状態と読込資産</a><a href="README.md">検証方法</a></nav>
+
+<section>
+<h2>後脚が途切れるのはどの距離か</h2>
+<p>Followの6.200〜6.233秒。下段のIK2は、姿勢09で後脚の下に緑の地面が見えます。姿勢10では両版に細い切れ目が出ます。同じカメラで既存の近景表面を指定して別撮りすると、切れ目が埋まります。</p>
+<a href="evidence/foot-break.png"><img src="evidence/foot-break.png" alt="姿勢08から11までの後脚。上段IK1と下段IK2、中央で後脚が離れる" loading="lazy"></a>
+<div class="pair">
+<figure><a href="evidence/detail.png"><img src="evidence/detail.png" loading="lazy" alt="本編と検証用の近景表面を同じカメラで比較"></a><figcaption>各組の左が本編、右が診断用の fine。実走のLOD設定は維持しました。</figcaption></figure>
+<div><a href="evidence/lod.png"><img src="evidence/lod.png" loading="lazy" alt="Followの接近に伴う mid、race、fine の切り替え"></a>
+<p>接近時は6.067秒で mid から race、6.433秒で race から fine へ切り替わります。後脚の切れは race 表面を使用中に生じます。</p>
+<nav><a href="evidence/detail-test.json">再描画の記録</a><a href="evidence/summary.json">輪郭の計測</a></nav></div>
+</div>
+</section>
+
+<section>
+<h2>前脚の曲がりと伸び　姿勢16〜20</h2>
+<p>肘の変化は斜め45度でよく見えます。姿勢18の側面では前脚が重なりますが、正面では左右を追えます。拡大動画はRace、Followの2区間、補助視点の正面・斜め・側面の順です。</p>
+<video controls muted playsinline loop preload="metadata" src="evidence/foreleg.mp4" aria-label="姿勢16から20を6分の1速で拡大"></video>
+<div class="pair">
+<figure><a href="evidence/front-steps.png"><img src="evidence/front-steps.png" loading="lazy" alt="Followで見た前脚の伸展"></a><figcaption>Follow　8.100〜8.333秒</figcaption></figure>
+<figure><a href="evidence/angle-45.png"><img src="evidence/angle-45.png" loading="lazy" alt="斜め45度での前脚と肩"></a><figcaption>同時刻を斜め45度から別撮り</figcaption></figure>
+</div>
+<div class="controls"><a href="evidence/foreleg.mp4">拡大動画</a><a href="evidence/race-steps.png">Race</a><a href="evidence/angle-0.png">正面</a><a href="evidence/angle-90.png">側面</a><a href="evidence/wrap.png">周期境界</a></div>
+</section>
+
+<section>
+<h2>足裏と地面</h2>
+<p>接地重心はカメラ移動を引くと、IK2で最大0.53 px動きました。接地列ごとのばらつきは残ります。足が地面を滑り続ける動きは等倍では確認できませんでした。</p>
+<div class="pair">
+<figure><a href="evidence/contact.png"><img src="evidence/contact.png" alt="足裏の生画像と投影した接地基準の対比" loading="lazy"></a><figcaption>白が足裏、橙が路面、緑が表示中の地面。両版とも表示面と路面に高さの差があります。</figcaption></figure>
+<figure><a href="evidence/slip.png"><img src="evidence/slip.png" alt="接地列の変化が最大の手前後脚" loading="lazy"></a><figcaption>7.500〜7.633秒　手前後脚の接地。水色の輪は走者に追従します。</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>スタートからの3秒間</h2>
+<video controls muted playsinline loop preload="metadata" src="evidence/lod-approach.mp4" aria-label="本編の直前、Raceの遠景から接近する区間"></video>
+<p>0.200秒で両版とも遠景の読込待ちになり、脚と尾の輪郭が細くなります。実時間での長さは読込状況によって変わります。</p>
+<nav><a href="evidence/lod-start.png">開始時の輪郭</a><a href="evidence/approach.csv">接近90コマ</a><a href="evidence/contact.json">接地記録</a><a href="evidence/sources.json">128層原本</a><a href="evidence/movies.json">動画のコマ対応表</a></nav>
+</section>
+
+<section>
+<h2>ゲームで表示を切り替える</h2>
+<p>実験用のS型1体で起動します。比較パネルでIK1とIK2を切り替えられます。固定時刻と乱数の同期は上の収録映像で確認してください。</p>
+<div class="controls">
+<a href="../../?raceTrial=1&amp;pixelStudy=1&amp;pixelRevision=r4-ik2&amp;verify=1&amp;field=s&amp;count=1&amp;look=pixel-ik1">IK1 で走る</a>
+<a href="../../?raceTrial=1&amp;pixelStudy=1&amp;pixelRevision=r4-ik2&amp;verify=1&amp;field=s&amp;count=1&amp;look=pixel-ik2">IK2 で走る</a>
+</div>
+</section>
+</main>
+<script>
+const film=document.querySelector('#run');
+const current=document.querySelector('#current');
+const frame=()=>Math.min(179,Math.floor(film.currentTime*30+1e-5));
+function update(){
+  const f=frame();
+  current.textContent='F'+String(f).padStart(3,'0')+'　'+((91+f)/30).toFixed(3)+' s';
+}
+for(const b of document.querySelectorAll('button')){
+  b.onclick=()=>{
+    film.pause();
+    const n=b.dataset.f===undefined?frame()+Number(b.dataset.step):Number(b.dataset.f);
+    film.currentTime=(Math.max(0,Math.min(179,n))+.5)/30;
+    update();
+  };
+}
+film.addEventListener('timeupdate',update);
+film.addEventListener('seeked',update);
+update();
+</script>
+</body>
+</html>

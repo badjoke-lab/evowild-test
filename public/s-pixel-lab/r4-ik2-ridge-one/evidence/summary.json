@@ -1,0 +1,1798 @@
+{
+ "fixedHz": 30,
+ "frames": 180,
+ "views": {
+  "race": 90,
+  "follow": 90
+ },
+ "equal": {
+  "engine": 180,
+  "ranking": 180,
+  "position": 180,
+  "speed": 180,
+  "camera": 180,
+  "travel": 180
+ },
+ "approachFrames": 90,
+ "elbow17to18": {
+  "ik1": -28.171969329056544,
+  "ik2": -16.450275747968092
+ },
+ "timing": {
+  "roadTriangles": 360,
+  "downwardFaces": 360,
+  "roadY": 0.029999999329447746,
+  "terrainY": -0.03,
+  "baseY": 0.034,
+  "mainLOD": {
+   "mid": 91,
+   "race": 11,
+   "fine": 78
+  },
+  "approachLOD": {
+   "mid": 60,
+   "sprite": 22,
+   "transition": 8
+  },
+  "switchFrames": [
+   -89,
+   -85,
+   -84,
+   -66,
+   -58,
+   91,
+   102
+  ],
+  "wrapFrames": [
+   29,
+   78,
+   123,
+   166
+  ],
+  "pendingFrames": [
+   -90,
+   -85
+  ],
+  "measuredFrames": 180,
+  "summary": {
+   "ik1": {
+    "stances": 203,
+    "footMaxima": {
+     "nearF": {
+      "compensatedPx": {
+       "value": 0.47373153185856787,
+       "frame": 150,
+       "foot": "nearF"
+      },
+      "roundingPx": {
+       "value": 0.3998214102325208,
+       "frame": 106,
+       "foot": "nearF"
+      },
+      "anchorPx": {
+       "value": 0.17737190646377182,
+       "frame": 146,
+       "foot": "nearF"
+      }
+     },
+     "farF": {
+      "compensatedPx": {
+       "value": 0.44265087633109296,
+       "frame": 143,
+       "foot": "farF"
+      },
+      "roundingPx": {
+       "value": 0.38349871029233523,
+       "frame": 143,
+       "foot": "farF"
+      },
+      "anchorPx": {
+       "value": 0.18944384831688096,
+       "frame": 138,
+       "foot": "farF"
+      }
+     },
+     "nearH": {
+      "compensatedPx": {
+       "value": 0.5426858400260993,
+       "frame": 177,
+       "foot": "nearH"
+      },
+      "roundingPx": {
+       "value": 0.5802408815718811,
+       "frame": 134,
+       "foot": "nearH"
+      },
+      "anchorPx": {
+       "value": 0.3666110236969131,
+       "frame": 179,
+       "foot": "nearH"
+      }
+     },
+     "farH": {
+      "compensatedPx": {
+       "value": 0.620879142228659,
+       "frame": 175,
+       "foot": "farH"
+      },
+      "roundingPx": {
+       "value": 0.5364195027811399,
+       "frame": 170,
+       "foot": "farH"
+      },
+      "anchorPx": {
+       "value": 0.5174203018234413,
+       "frame": 176,
+       "foot": "farH"
+      }
+     }
+    },
+    "peaks": {
+     "gapTerrainPx": {
+      "value": 4.923781400417428,
+      "frame": 133,
+      "foot": "farH"
+     },
+     "gapRoadPx": {
+      "value": 0.30821082023622726,
+      "frame": 133,
+      "foot": "farH"
+     },
+     "nearestActorPx": {
+      "value": 1.004064139165018,
+      "frame": 34,
+      "foot": "farH"
+     },
+     "compensatedPx": {
+      "value": 0.620879142228659,
+      "frame": 175,
+      "foot": "farH"
+     },
+     "anchorPx": {
+      "value": 0.5174203018234413,
+      "frame": 176,
+      "foot": "farH"
+     },
+     "roundingPx": {
+      "value": 0.5802408815718811,
+      "frame": 134,
+      "foot": "nearH"
+     },
+     "worldStep": {
+      "value": 0.015283687666007163,
+      "frame": 177,
+      "foot": "nearH"
+     },
+     "stripPx": {
+      "value": 0.6000350269643241,
+      "frame": 134,
+      "foot": "nearH"
+     },
+     "stripUnits": {
+      "value": 2.25,
+      "frame": 177,
+      "foot": "nearH"
+     }
+    },
+    "minimumCoverage": 13
+   },
+   "ik2": {
+    "stances": 203,
+    "footMaxima": {
+     "nearF": {
+      "compensatedPx": {
+       "value": 0.24221717467785794,
+       "frame": 148,
+       "foot": "nearF"
+      },
+      "roundingPx": {
+       "value": 0.1434181086500923,
+       "frame": 112,
+       "foot": "nearF"
+      },
+      "anchorPx": {
+       "value": 0.17737190646377182,
+       "frame": 146,
+       "foot": "nearF"
+      }
+     },
+     "farF": {
+      "compensatedPx": {
+       "value": 0.22608810615169472,
+       "frame": 141,
+       "foot": "farF"
+      },
+      "roundingPx": {
+       "value": 0.1369834728077291,
+       "frame": 104,
+       "foot": "farF"
+      },
+      "anchorPx": {
+       "value": 0.18944384831688096,
+       "frame": 138,
+       "foot": "farF"
+      }
+     },
+     "nearH": {
+      "compensatedPx": {
+       "value": 0.384013631827577,
+       "frame": 179,
+       "foot": "nearH"
+      },
+      "roundingPx": {
+       "value": 0.02820370582608624,
+       "frame": 179,
+       "foot": "nearH"
+      },
+      "anchorPx": {
+       "value": 0.3666110236969131,
+       "frame": 179,
+       "foot": "nearH"
+      }
+     },
+     "farH": {
+      "compensatedPx": {
+       "value": 0.5253950233229504,
+       "frame": 176,
+       "foot": "farH"
+      },
+      "roundingPx": {
+       "value": 0.027487337761850233,
+       "frame": 174,
+       "foot": "farH"
+      },
+      "anchorPx": {
+       "value": 0.5174203018234413,
+       "frame": 176,
+       "foot": "farH"
+      }
+     }
+    },
+    "peaks": {
+     "gapTerrainPx": {
+      "value": 4.921130845848362,
+      "frame": 133,
+      "foot": "farH"
+     },
+     "gapRoadPx": {
+      "value": 0.30804461873448974,
+      "frame": 133,
+      "foot": "farH"
+     },
+     "nearestActorPx": {
+      "value": 1.0696358286381773,
+      "frame": 34,
+      "foot": "farH"
+     },
+     "compensatedPx": {
+      "value": 0.5253950233229504,
+      "frame": 176,
+      "foot": "farH"
+     },
+     "anchorPx": {
+      "value": 0.5174203018234413,
+      "frame": 176,
+      "foot": "farH"
+     },
+     "roundingPx": {
+      "value": 0.1434181086500923,
+      "frame": 112,
+      "foot": "nearF"
+     },
+     "worldStep": {
+      "value": 0.006300521815969679,
+      "frame": 176,
+      "foot": "farH"
+     },
+     "stripPx": {
+      "value": 0.6281390995502629,
+      "frame": 137,
+      "foot": "nearH"
+     },
+     "stripUnits": {
+      "value": 2.25,
+      "frame": 179,
+      "foot": "nearH"
+     }
+    },
+    "minimumCoverage": 12
+   }
+  }
+ },
+ "diagnostics": [
+  {
+   "key": "ik1",
+   "frame": 7,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 2048,
+   "second": 54,
+   "bounds": [
+    357,
+    296,
+    367,
+    304
+   ],
+   "nearestMainPx": 2.8284271247461903
+  },
+  {
+   "key": "ik1",
+   "frame": 7,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 2048,
+   "second": 54,
+   "bounds": [
+    357,
+    296,
+    367,
+    304
+   ],
+   "nearestMainPx": 2.8284271247461903
+  },
+  {
+   "key": "ik1",
+   "frame": 7,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 4,
+   "largest": 2392,
+   "second": 4,
+   "bounds": [
+    366,
+    222,
+    368,
+    223
+   ],
+   "nearestMainPx": 3.605551275463989
+  },
+  {
+   "key": "ik1",
+   "frame": 9,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 11,
+   "largest": 1946,
+   "second": 92,
+   "bounds": [
+    368,
+    277,
+    374,
+    297
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 9,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 11,
+   "largest": 1946,
+   "second": 92,
+   "bounds": [
+    368,
+    277,
+    374,
+    297
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 9,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 3,
+   "largest": 2401,
+   "second": 6,
+   "bounds": [
+    366,
+    221,
+    368,
+    222
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik1",
+   "frame": 13,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 1961,
+   "second": 186,
+   "bounds": [
+    359,
+    280,
+    374,
+    304
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 13,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 1961,
+   "second": 186,
+   "bounds": [
+    359,
+    280,
+    374,
+    304
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 13,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 3,
+   "largest": 2460,
+   "second": 4,
+   "bounds": [
+    322,
+    296,
+    323,
+    297
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 19,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 1984,
+   "second": 59,
+   "bounds": [
+    371,
+    281,
+    377,
+    293
+   ],
+   "nearestMainPx": 5.0
+  },
+  {
+   "key": "ik1",
+   "frame": 19,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 1984,
+   "second": 59,
+   "bounds": [
+    371,
+    281,
+    377,
+    293
+   ],
+   "nearestMainPx": 5.0
+  },
+  {
+   "key": "ik1",
+   "frame": 19,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 2420,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 20,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 1986,
+   "second": 58,
+   "bounds": [
+    371,
+    281,
+    377,
+    292
+   ],
+   "nearestMainPx": 5.0
+  },
+  {
+   "key": "ik1",
+   "frame": 20,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 1986,
+   "second": 58,
+   "bounds": [
+    371,
+    281,
+    377,
+    292
+   ],
+   "nearestMainPx": 5.0
+  },
+  {
+   "key": "ik1",
+   "frame": 20,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 2408,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 67,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 2102,
+   "second": 3,
+   "bounds": [
+    371,
+    222,
+    372,
+    223
+   ],
+   "nearestMainPx": 2.23606797749979
+  },
+  {
+   "key": "ik1",
+   "frame": 67,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 2102,
+   "second": 3,
+   "bounds": [
+    371,
+    222,
+    372,
+    223
+   ],
+   "nearestMainPx": 2.23606797749979
+  },
+  {
+   "key": "ik1",
+   "frame": 67,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 3,
+   "largest": 2399,
+   "second": 2,
+   "bounds": [
+    323,
+    295,
+    323,
+    296
+   ],
+   "nearestMainPx": 2.23606797749979
+  },
+  {
+   "key": "ik1",
+   "frame": 90,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 2540,
+   "second": 1,
+   "bounds": [
+    276,
+    331,
+    276,
+    331
+   ],
+   "nearestMainPx": 2.23606797749979
+  },
+  {
+   "key": "ik1",
+   "frame": 90,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 2540,
+   "second": 1,
+   "bounds": [
+    276,
+    331,
+    276,
+    331
+   ],
+   "nearestMainPx": 2.23606797749979
+  },
+  {
+   "key": "ik1",
+   "frame": 90,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 2786,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 91,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 2954,
+   "second": 5,
+   "bounds": [
+    267,
+    339,
+    269,
+    341
+   ],
+   "nearestMainPx": 2.23606797749979
+  },
+  {
+   "key": "ik1",
+   "frame": 91,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 2954,
+   "second": 5,
+   "bounds": [
+    267,
+    339,
+    269,
+    341
+   ],
+   "nearestMainPx": 2.23606797749979
+  },
+  {
+   "key": "ik1",
+   "frame": 91,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 2,
+   "largest": 3166,
+   "second": 5,
+   "bounds": [
+    267,
+    339,
+    269,
+    341
+   ],
+   "nearestMainPx": 2.23606797749979
+  },
+  {
+   "key": "ik1",
+   "frame": 95,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 4432,
+   "second": 12,
+   "bounds": [
+    306,
+    232,
+    312,
+    234
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 95,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 4432,
+   "second": 12,
+   "bounds": [
+    306,
+    232,
+    312,
+    234
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 95,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 4736,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 96,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 4826,
+   "second": 14,
+   "bounds": [
+    305,
+    230,
+    312,
+    232
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 96,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 4826,
+   "second": 14,
+   "bounds": [
+    305,
+    230,
+    312,
+    232
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 96,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 5170,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 97,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 4892,
+   "second": 193,
+   "bounds": [
+    287,
+    362,
+    298,
+    385
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 97,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 4892,
+   "second": 193,
+   "bounds": [
+    287,
+    362,
+    298,
+    385
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 97,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 2,
+   "largest": 5542,
+   "second": 3,
+   "bounds": [
+    263,
+    375,
+    264,
+    376
+   ],
+   "nearestMainPx": 3.0
+  },
+  {
+   "key": "ik1",
+   "frame": 98,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 5230,
+   "second": 217,
+   "bounds": [
+    288,
+    366,
+    300,
+    391
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 98,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 5230,
+   "second": 217,
+   "bounds": [
+    288,
+    366,
+    300,
+    391
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 98,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 2,
+   "largest": 5951,
+   "second": 3,
+   "bounds": [
+    263,
+    379,
+    264,
+    380
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 101,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 6281,
+   "second": 9,
+   "bounds": [
+    308,
+    226,
+    311,
+    229
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik1",
+   "frame": 101,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 6281,
+   "second": 9,
+   "bounds": [
+    308,
+    226,
+    311,
+    229
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik1",
+   "frame": 101,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 6785,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 102,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 6944,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 102,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 6944,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 102,
+   "passName": "fine",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 6944,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 112,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 8174,
+   "second": 11,
+   "bounds": [
+    267,
+    383,
+    270,
+    386
+   ],
+   "nearestMainPx": 3.0
+  },
+  {
+   "key": "ik1",
+   "frame": 112,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 8174,
+   "second": 11,
+   "bounds": [
+    267,
+    383,
+    270,
+    386
+   ],
+   "nearestMainPx": 3.0
+  },
+  {
+   "key": "ik1",
+   "frame": 112,
+   "passName": "fine",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 8174,
+   "second": 11,
+   "bounds": [
+    267,
+    383,
+    270,
+    386
+   ],
+   "nearestMainPx": 3.0
+  },
+  {
+   "key": "ik1",
+   "frame": 133,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 9372,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 133,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 9372,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 133,
+   "passName": "fine",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 9372,
+   "second": 0
+  },
+  {
+   "key": "ik1",
+   "frame": 156,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 8618,
+   "second": 9,
+   "bounds": [
+    271,
+    393,
+    274,
+    396
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 156,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 8618,
+   "second": 9,
+   "bounds": [
+    271,
+    393,
+    274,
+    396
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik1",
+   "frame": 156,
+   "passName": "fine",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 8618,
+   "second": 9,
+   "bounds": [
+    271,
+    393,
+    274,
+    396
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 7,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 8,
+   "largest": 2096,
+   "second": 53,
+   "bounds": [
+    358,
+    296,
+    367,
+    304
+   ],
+   "nearestMainPx": 2.8284271247461903
+  },
+  {
+   "key": "ik2",
+   "frame": 7,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 8,
+   "largest": 2096,
+   "second": 53,
+   "bounds": [
+    358,
+    296,
+    367,
+    304
+   ],
+   "nearestMainPx": 2.8284271247461903
+  },
+  {
+   "key": "ik2",
+   "frame": 7,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 4,
+   "largest": 2399,
+   "second": 5,
+   "bounds": [
+    365,
+    222,
+    368,
+    223
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik2",
+   "frame": 9,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 10,
+   "largest": 2064,
+   "second": 49,
+   "bounds": [
+    358,
+    296,
+    366,
+    303
+   ],
+   "nearestMainPx": 3.605551275463989
+  },
+  {
+   "key": "ik2",
+   "frame": 9,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 10,
+   "largest": 2064,
+   "second": 49,
+   "bounds": [
+    358,
+    296,
+    366,
+    303
+   ],
+   "nearestMainPx": 3.605551275463989
+  },
+  {
+   "key": "ik2",
+   "frame": 9,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 3,
+   "largest": 2404,
+   "second": 6,
+   "bounds": [
+    366,
+    221,
+    368,
+    222
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik2",
+   "frame": 13,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 2083,
+   "second": 73,
+   "bounds": [
+    359,
+    293,
+    371,
+    304
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 13,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 2083,
+   "second": 73,
+   "bounds": [
+    359,
+    293,
+    371,
+    304
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 13,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 3,
+   "largest": 2466,
+   "second": 3,
+   "bounds": [
+    322,
+    296,
+    323,
+    297
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 19,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 1953,
+   "second": 52,
+   "bounds": [
+    341,
+    288,
+    351,
+    298
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 19,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 1953,
+   "second": 52,
+   "bounds": [
+    341,
+    288,
+    351,
+    298
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 19,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 2421,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 20,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 6,
+   "largest": 1971,
+   "second": 53,
+   "bounds": [
+    341,
+    288,
+    350,
+    298
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 20,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 6,
+   "largest": 1971,
+   "second": 53,
+   "bounds": [
+    341,
+    288,
+    350,
+    298
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 20,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 2417,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 67,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 8,
+   "largest": 1938,
+   "second": 159,
+   "bounds": [
+    360,
+    283,
+    373,
+    303
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 67,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 8,
+   "largest": 1938,
+   "second": 159,
+   "bounds": [
+    360,
+    283,
+    373,
+    303
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 67,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 4,
+   "largest": 2406,
+   "second": 7,
+   "bounds": [
+    319,
+    296,
+    322,
+    299
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 90,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 2315,
+   "second": 86,
+   "bounds": [
+    287,
+    335,
+    298,
+    348
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik2",
+   "frame": 90,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 7,
+   "largest": 2315,
+   "second": 86,
+   "bounds": [
+    287,
+    335,
+    298,
+    348
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik2",
+   "frame": 90,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 2790,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 91,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 2977,
+   "second": 3,
+   "bounds": [
+    268,
+    338,
+    269,
+    340
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 91,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 2977,
+   "second": 3,
+   "bounds": [
+    268,
+    338,
+    269,
+    340
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 91,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 2,
+   "largest": 3178,
+   "second": 3,
+   "bounds": [
+    268,
+    338,
+    269,
+    340
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 95,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 4242,
+   "second": 171,
+   "bounds": [
+    283,
+    359,
+    294,
+    378
+   ],
+   "nearestMainPx": 11.0
+  },
+  {
+   "key": "ik2",
+   "frame": 95,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 3,
+   "largest": 4242,
+   "second": 171,
+   "bounds": [
+    283,
+    359,
+    294,
+    378
+   ],
+   "nearestMainPx": 11.0
+  },
+  {
+   "key": "ik2",
+   "frame": 95,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 4739,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 96,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 4615,
+   "second": 186,
+   "bounds": [
+    283,
+    363,
+    295,
+    383
+   ],
+   "nearestMainPx": 11.0
+  },
+  {
+   "key": "ik2",
+   "frame": 96,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 4615,
+   "second": 186,
+   "bounds": [
+    283,
+    363,
+    295,
+    383
+   ],
+   "nearestMainPx": 11.0
+  },
+  {
+   "key": "ik2",
+   "frame": 96,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 5173,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 97,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 4939,
+   "second": 216,
+   "bounds": [
+    287,
+    362,
+    298,
+    385
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 97,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 4939,
+   "second": 216,
+   "bounds": [
+    287,
+    362,
+    298,
+    385
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 97,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 2,
+   "largest": 5537,
+   "second": 3,
+   "bounds": [
+    263,
+    375,
+    264,
+    376
+   ],
+   "nearestMainPx": 3.0
+  },
+  {
+   "key": "ik2",
+   "frame": 98,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 5266,
+   "second": 245,
+   "bounds": [
+    288,
+    366,
+    300,
+    391
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 98,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 5266,
+   "second": 245,
+   "bounds": [
+    288,
+    366,
+    300,
+    391
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 98,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 2,
+   "largest": 5954,
+   "second": 3,
+   "bounds": [
+    263,
+    379,
+    264,
+    380
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 101,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 6260,
+   "second": 9,
+   "bounds": [
+    308,
+    226,
+    311,
+    229
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik2",
+   "frame": 101,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 6260,
+   "second": 9,
+   "bounds": [
+    308,
+    226,
+    311,
+    229
+   ],
+   "nearestMainPx": 3.1622776601683795
+  },
+  {
+   "key": "ik2",
+   "frame": 101,
+   "passName": "fine",
+   "originalImageMatch": false,
+   "components": 1,
+   "largest": 6799,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 102,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 6960,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 102,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 6960,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 102,
+   "passName": "fine",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 6960,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 112,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 8207,
+   "second": 10,
+   "bounds": [
+    267,
+    383,
+    270,
+    386
+   ],
+   "nearestMainPx": 3.0
+  },
+  {
+   "key": "ik2",
+   "frame": 112,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 8207,
+   "second": 10,
+   "bounds": [
+    267,
+    383,
+    270,
+    386
+   ],
+   "nearestMainPx": 3.0
+  },
+  {
+   "key": "ik2",
+   "frame": 112,
+   "passName": "fine",
+   "originalImageMatch": true,
+   "components": 4,
+   "largest": 8207,
+   "second": 10,
+   "bounds": [
+    267,
+    383,
+    270,
+    386
+   ],
+   "nearestMainPx": 3.0
+  },
+  {
+   "key": "ik2",
+   "frame": 133,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 9379,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 133,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 9379,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 133,
+   "passName": "fine",
+   "originalImageMatch": true,
+   "components": 1,
+   "largest": 9379,
+   "second": 0
+  },
+  {
+   "key": "ik2",
+   "frame": 156,
+   "passName": "native",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 8655,
+   "second": 9,
+   "bounds": [
+    271,
+    393,
+    274,
+    396
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 156,
+   "passName": "all",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 8655,
+   "second": 9,
+   "bounds": [
+    271,
+    393,
+    274,
+    396
+   ],
+   "nearestMainPx": 2.0
+  },
+  {
+   "key": "ik2",
+   "frame": 156,
+   "passName": "fine",
+   "originalImageMatch": true,
+   "components": 2,
+   "largest": 8655,
+   "second": 9,
+   "bounds": [
+    271,
+    393,
+    274,
+    396
+   ],
+   "nearestMainPx": 2.0
+  }
+ ],
+ "sha256": {
+  "angle-0.png": "a3bf5ad8cc1f3596390c524d629b3640feb90f9242b7ce5a4529724824c1bcad",
+  "angle-45.png": "41ebb5b4511bfa1db5be22f521d2e0a5f2e86197a1710f2614615e493e725483",
+  "angle-90.png": "8cd69cfa1e73f28c135b928da7c393a7480cd0df8776d3eed18ee9756ffced32",
+  "approach.csv": "4bb805b957c548707d29f1d36ae9e3bb7db007a3abb3dff364f702af481a5bbc",
+  "contact.json": "7cee2ed735f60d1712ba778315cc6ddc9413d80ae9bd49b9938fbb0114ffb471",
+  "contact.png": "a0c5bd716b96fefae59b5ba83bf9d14cf8a8104c87ae8ee561302ebeedad7121",
+  "detail-test.json": "fb95168f9900f41b8ae5be32d1588608ae75b7a565d7ff841154793a4699277d",
+  "detail.png": "df5657094fe90ae3d174bf6dba7d6324ac9b1d21aa94dbd568b6fc6470a9f03c",
+  "follow.png": "1697314a19430019b6eb9f598f74e290539d35c2dae36237319d0a718d0e6165",
+  "foot-break.png": "32bc8449108140f287d2ff68f7ae1b97245a6fb2ef4150ed9e144fa86c8ff018",
+  "foreleg.mp4": "8595b0e0784fd798be236409d2d1850748f844ad55e28e18088435aa99c96704",
+  "frames.csv": "d5baf1b004bcda813f7f1f05ea36dd6087378370ed5a1563f0bc663e776ac8f8",
+  "front-steps.png": "b79b9059cdbc37a89c1349f0941d21e87e109c74a7c4c40478efb450a87c18fe",
+  "game.json": "d81ade706ef1123acc72d867274db3955559bce29c786e422a65c7a2ab1ed071",
+  "ik1-controls.png": "72a3dc9f03c9a50ad1c9a7c9ebcc80d780397f6da32d6d56719406f415356589",
+  "ik2-controls.png": "2f35d7f4e85e46255775c26dc2c55e4042feaef04730c113498c8d42398cb579",
+  "lod-approach.mp4": "dfa3de50513e2765bd96ef2b6b5f49afbbd5350cf1b5380d86b9f9a3714deff9",
+  "lod-start.png": "7df6d7a707a26f586a147179bffea037fcb2c069f45df393db467914b2ba6fae",
+  "lod.png": "8cf1bd6f4bdbf836c600e81a72dc11ac453071e382ee095a010dc70a6737ddac",
+  "movies.json": "1077797796c2480f7e3655693a4e00d78a3e405669d3a8e3230a34f5dbef800e",
+  "observer.json": "3c720f4a30e4e7ecf2316d9b62cb3ff36ba3b0503d4a96030fce40e18373bb9a",
+  "race-follow.mp4": "289d05540c7de06a9d77452d2863d6c78bae9f093ae55358add5043636f613f5",
+  "race-steps.png": "35794af4503263f7ee06fe62ab14c557be12708fa69f65fa048940936b438f05",
+  "race.png": "1da137182baee8346b1ec1e08ceecefcd35c9778ed40be69da70f30164735cc0",
+  "road.json": "7b4b5bd6151f7b3bc232adfb4a06d0228b3e778b18326ab3fe33460f25e78edd",
+  "slip.png": "bc892f9d2d0ed70b0002ba5b39145866f255c14a00d4bcd0a246236811e3bdac",
+  "sources.json": "d9aa80978625b96ed142ae65cf31766e58fc06cc9d8450c657f7c2ac039280b1",
+  "wrap.png": "c2bf761ac709f6384c2c4fc4c79f421ae39d4b05c25c0db54fb001310d178b86"
+ }
+}

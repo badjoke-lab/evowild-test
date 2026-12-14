@@ -1,9 +1,12 @@
 // Opt-in adapter for the Ridge Oval game. No references are written back to a racer.
 const query = new URLSearchParams(location.search);
 export const trialEnabled = query.get('raceTrial') === '1';
+// The IK comparison is deliberately scoped to one S on an opt-in trial URL.
+const ikStudy = trialEnabled && query.get('pixelStudy') === '1' && query.get('pixelRevision') === 'r4-ik2';
+const ikVariants = new Map([['pixel-ik1','reference-v4-gait-ik'],['pixel-ik2','reference-v4-gait-ik2']]);
 const counts = [1, 10, 18, 50, 100];
-export const fieldSize = trialEnabled && counts.includes(Number(query.get('count'))) ? Number(query.get('count')) : 18;
-export const sprintField = trialEnabled && query.get('field') === 's';
+export const fieldSize = ikStudy ? 1 : trialEnabled && counts.includes(Number(query.get('count'))) ? Number(query.get('count')) : 18;
+export const sprintField = ikStudy || (trialEnabled && query.get('field') === 's');
 const byId = id => document.getElementById(id);
 const root = new URL(import.meta.env.BASE_URL, document.baseURI);
 const verify = query.get('verify') === '1';
@@ -16,9 +19,14 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
   const pixelStudy=query.get('pixelStudy')==='1';
   const referenceStudy=pixelStudy&&(query.get('pixelRevision')==='reference-v1'||query.get('look')==='pixel-reference-v1');
   const pixelRevision51=referenceStudy||pixelStudy&&(query.get('pixelRevision')==='5.1'||query.get('look')==='pixel-v5.1');
-  const pixelVersion=value=>value==='pixel-reference-v1'?'reference-v1':value==='pixel-v5.1'?'v5.1':value==='pixel-v5'?'v5':'v4.1';
+  const pixelVersion=value=>ikVariants.get(value) ?? (value==='pixel-reference-v1'?'reference-v1':value==='pixel-v5.1'?'v5.1':value==='pixel-v5'?'v5':'v4.1');
   const formStudy=!pixelStudy&&query.get('sForm')==='1';
-  if(pixelStudy){
+  if(ikStudy){
+    mode.replaceChildren(new Option('R4 IK1　旧候補','pixel-ik1'),new Option('R4 IK2　前脚・足裏修正','pixel-ik2'));
+    count.replaceChildren(new Option('1','1'));
+    field.replaceChildren(new Option('S のみ','s'));
+    panel.querySelector('h2').textContent='R4 走行比較　S型1体';
+  }else if(pixelStudy){
     mode.replaceChildren(new Option('旧ピクセル v4.1','pixel'),new Option('候補ピクセル v5','pixel-v5'));
     if(pixelRevision51){mode.options[1].textContent='現行ピクセル v5';mode.add(new Option('改修ピクセル v5.1','pixel-v5.1'));}
     if(referenceStudy)mode.add(new Option('新候補 R1（原画断面設計）','pixel-reference-v1'));
@@ -31,7 +39,8 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
   count.value = String(fieldSize); field.value = sprintField ? 's' : 'mixed';
   mode.value = query.get('look') === 'classic' ? 'classic' : 'pixel';
   if(formStudy&&query.get('look')==='form')mode.value='form';
-  if(pixelStudy){const requested=query.get('look');mode.value=[...mode.options].some(o=>o.value===requested)?requested:referenceStudy?'pixel-reference-v1':pixelRevision51?'pixel-v5.1':'pixel-v5';}
+  if(ikStudy) mode.value=query.get('look')==='pixel-ik1'?'pixel-ik1':'pixel-ik2';
+  else if(pixelStudy){const requested=query.get('look');mode.value=[...mode.options].some(o=>o.value===requested)?requested:referenceStudy?'pixel-reference-v1':pixelRevision51?'pixel-v5.1':'pixel-v5';}
   byId('trial-apply').onclick = () => {
     const next = new URL(location.href);
     for (const [k,v] of [['count',count.value],['field',field.value],['look',mode.value]]) next.searchParams.set(k,v);
@@ -61,7 +70,7 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
   }
   async function load() {
     if (mode.value==='classic') return;
-    if(actorCache.has(mode.value)){actors=actorCache.get(mode.value);actorMode=mode.value;controls();return;}
+    if(actorCache.has(mode.value)){actors=actorCache.get(mode.value);actorMode=mode.value;if(ikStudy)loadError=null;controls();return;}
     if(loading)return;
     const wanted=mode.value;
     const token = generation;
@@ -77,6 +86,11 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
       }
     } catch(error) {
       if(token===generation) {
+        if(ikStudy){
+          loadError=String(error.message);
+          byId('trial-note').textContent='走行比較を中断しました。'+loadError;
+          return;
+        }
         loadError=String(error.message); mode.value=pixelStudy?'pixel':'classic';
         byId('trial-note').textContent='従来表示で継続。v4.1 読込エラー '+loadError;
       }
@@ -103,7 +117,7 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
     const c=renderer.domElement;
     saved=null;
     run={schema:'evowild-ridge-race/1',protocol:'ridge-oval-30hz-24warm-96raf-v1',
-      integrated_build:pixelStudy?(referenceStudy?'ridge-reference-voxel-r1':pixelRevision51?'ridge-pixel-sculpt-v5.1':'ridge-pixel-sculpt-v5'):formStudy?'ridge-s-form-20261128':'ridge-surface-ground-1',started_at:new Date().toISOString(),device_label:byId('trial-device').value,renderer:gpu(),
+      integrated_build:ikStudy?'ridge-r4-ik2-one':pixelStudy?(referenceStudy?'ridge-reference-voxel-r1':pixelRevision51?'ridge-pixel-sculpt-v5.1':'ridge-pixel-sculpt-v5'):formStudy?'ridge-s-form-20261128':'ridge-surface-ground-1',started_at:new Date().toISOString(),device_label:byId('trial-device').value,renderer:gpu(),
       user_agent:navigator.userAgent,dpr:devicePixelRatio,raster:[c.width,c.height],mobile,
       version:mode.value==='classic'?'classic':mode.value==='form'?'s-form-20261128':pixelVersion(mode.value),camera:view,count:racers.length,s_count:sCount,
       field:sprintField?'s':'mixed',antialias:renderer.getContext().getContextAttributes().antialias,
@@ -128,7 +142,8 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
     return {fps:intervals.length*1000/intervals.reduce((a,b)=>a+b,0),p95_ms:sorted[Math.ceil(.95*sorted.length)-1]};
   }
   return {
-    get active(){return !!actors && actorMode===mode.value && mode.value!=='classic';},
+    // During IK loading or an error, never expose the classic S as a candidate.
+    get active(){return ikStudy || (!!actors && actorMode===mode.value && mode.value!=='classic');},
     get step(){return run?.step_ms;},
     resetTravel, cancel,
     sync(){
@@ -141,9 +156,16 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
     },
     draw(camera,view){
       lastDraw=null;
-      if(this.active && (view==='race'||view==='follow')){
+      if(this.active && actors && actorMode===mode.value && (view==='race'||view==='follow')){
         try{ lastDraw=actors(camera,travel,verify); }
         catch(error){
+          if(ikStudy){
+            loadError=String(error.message);
+            actorCache.delete(mode.value);actorMode=null;actors=null;
+            cancel('描画エラーのため中断しました。');
+            byId('trial-note').textContent='走行比較を中断しました。'+loadError;
+            controls();return;
+          }
           mode.value=pixelStudy?'pixel':'classic'; loadError=String(error.message);
           cancel('描画エラーのため中断しました。');
           byId('trial-note').textContent='従来表示に復帰しました。 '+loadError;

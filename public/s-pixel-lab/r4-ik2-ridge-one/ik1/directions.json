@@ -1,0 +1,42 @@
+{
+  "index": "angles-2ef8ac0b5f7afd46/index.json",
+  "stack128SHA256": "75d93f933a39a5ded10ad7bcfc9a907261a0b76d1162dc1d6b66b59aa45ba2de",
+  "recipeSHA256": "94a1ed0da942d41883a347db606a44083b2fbc4162c330a5a1c4ba2cbad37f3f",
+  "indexSHA256": "7ab6568b54020cbaa3175b91db679fe6e79b8b6f03fef89640ccb6c9681735c7",
+  "pageSHA256": {
+    "e0-0-paint.png": "8cfd783460ae5fd0a6f70966acbd4da04ff2fb56f89dfe8f7ac03ca8d1d56e29",
+    "e0-0-depth.png": "677a354ecf02992dc3bdd0e4c38de91b3c8424edd31518ca0c83d4e63f6a1400",
+    "e10-0-paint.png": "ba2c1cce480f07deae0af84468a541110698c667c6de2debc3ca9dbe68abde9f",
+    "e10-0-depth.png": "a0196af07f58077a4b0ed088a8a1dba0a56078eac7cfe4fe5398f6bfd03b3470",
+    "e20-0-paint.png": "58513d74aaa3c4a475db068cb7d1291f0256b0394bebd2c56172618bb62f7c67",
+    "e20-0-depth.png": "2c37cec71473e99a7a6ee21097c0caa730109cd05547fa11e014bd42a8320bff",
+    "e30-0-paint.png": "b19df4c7685658f27b366167f7029cda63fd0b4ef23dc31eb558d16cdf7f3ce6",
+    "e30-0-depth.png": "ef8ae37f88e9ccbeb5f9d1b999f641089c1e20845e8b774ddcaaf24f83a11e89",
+    "e40-0-paint.png": "b264a42a9d5461bc9693e551b8f23cd599dd00fa61e23f05c4fa15d34ccdc560",
+    "e40-0-depth.png": "ebfdb1743f7fb37a03c3f13be563ad46265c82af053cd58425fba50833409758",
+    "e50-0-paint.png": "3326fa1cc731aa4e100f30c346255cffb30efd91170f6a7aa0fa6adf6ef9bbbe",
+    "e50-0-depth.png": "9ad49aec9db832c2a568d386bb3e5f4e2429416d6df2f850778b94fc9a952dae",
+    "e60-0-paint.png": "2fb20854d77f1d39d4d9e9643ae73bbff43cbc2c3fc453785c7fef434491ca94",
+    "e60-0-depth.png": "54498b5065d47cbbb874572b6aaedec005ce08c83a12dfb974501e26eef2e29b",
+    "e70-0-paint.png": "f43d5f81bce6930a7cccbb1779ae96973c98aa9e8170f051dfacc4fc96aadcdc",
+    "e70-0-depth.png": "0d04d0fb98b86d6ff373404b00bc581d936e0d0c922a3a39a5f9c6844a1781b7",
+    "e80-0-paint.png": "72c7708aa2207015b1e3c726fd85de59ebbc76abc839295370f75eb2f07761ea",
+    "e80-0-depth.png": "7c4f893c19097269eb16347f4b9533919a8ab68e82ddc2cd1528194cd61153d2",
+    "e90-0-paint.png": "187847584012d884fca6490ad25f995cc9d9b56a127144e839621a679a6367ec",
+    "e90-0-depth.png": "0861b67e51575025d6ed4ff45a94df251b2449cec22f30f3e40f18a36b87450f"
+  },
+  "directions": 48,
+  "elevations": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+  ],
+  "samples": 12000
+}
