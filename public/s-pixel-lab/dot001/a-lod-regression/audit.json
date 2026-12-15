@@ -1,0 +1,185 @@
+{
+  "baseline": "134a7307dcd13c1f159c050a718193b6da6cbcfa",
+  "conclusion": "HOLD",
+  "freshReplay": false,
+  "sourceHashes": {
+    "run": "9c5abedc0328ed6a8b1fdf83ccb151c1f4c4da4d59160fd420ac9bf874c7f88d",
+    "frames": "eb942a9fd1f7519fce987fc722ebf83ef65e47cae5a3d0a736c970e0f9d17123",
+    "original": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+    "focusImage": "863610bc6a80813fda8e9437b8960973fcd908e3965af01033f289de39b0efbc",
+    "video": "8a22ab0dcf6a680ebf283f5a9f7f59572ef73a9b1d7615a9a79381f5d0cb17a5"
+  },
+  "recordedChecks": {
+    "engineAndCameraHashesEqual": 180,
+    "approachHashesEqual": 90,
+    "webglErrorsInBothPublishedLogs": 0,
+    "recordedLodCounts": {
+      "mid": 91,
+      "race": 11,
+      "fine": 78
+    },
+    "identicalImageAndMaskByLod": {
+      "mid": 0,
+      "race": 0,
+      "fine": 78
+    },
+    "previewCsvMidRaceLargeComponentCounts": [
+      68,
+      0
+    ],
+    "remainingFineLargeComponents": [
+      {
+        "frame": 121,
+        "pixels": 45
+      },
+      {
+        "frame": 122,
+        "pixels": 46
+      },
+      {
+        "frame": 165,
+        "pixels": 45
+      }
+    ],
+    "transitions": [
+      {
+        "frame": -89,
+        "from": "mid",
+        "to": "sprite"
+      },
+      {
+        "frame": -85,
+        "from": "sprite",
+        "to": "mid"
+      },
+      {
+        "frame": -84,
+        "from": "mid",
+        "to": "sprite"
+      },
+      {
+        "frame": -66,
+        "from": "sprite",
+        "to": "transition"
+      },
+      {
+        "frame": -58,
+        "from": "transition",
+        "to": "mid"
+      },
+      {
+        "frame": 91,
+        "from": "mid",
+        "to": "race"
+      },
+      {
+        "frame": 102,
+        "from": "race",
+        "to": "fine"
+      }
+    ],
+    "focus": {
+      "67": {
+        "view": "race",
+        "pose": 18,
+        "lod": "mid",
+        "seconds": "5.266667",
+        "secondComponentsPx": [
+          159,
+          3
+        ],
+        "oldGapPx": 2,
+        "oldRegionNowConnectedPx": 158,
+        "oldRegionStillSeparatePx": 0
+      },
+      "95": {
+        "view": "follow",
+        "pose": 9,
+        "lod": "race",
+        "seconds": "6.2",
+        "secondComponentsPx": [
+          171,
+          12
+        ],
+        "oldGapPx": 11,
+        "oldRegionNowConnectedPx": 165,
+        "oldRegionStillSeparatePx": 0
+      },
+      "96": {
+        "view": "follow",
+        "pose": 9,
+        "lod": "race",
+        "seconds": "6.233333",
+        "secondComponentsPx": [
+          186,
+          11
+        ],
+        "oldGapPx": 11,
+        "oldRegionNowConnectedPx": 179,
+        "oldRegionStillSeparatePx": 0
+      },
+      "97": {
+        "view": "follow",
+        "pose": 10,
+        "lod": "race",
+        "seconds": "6.266667",
+        "secondComponentsPx": [
+          216,
+          8
+        ],
+        "oldGapPx": 2,
+        "oldRegionNowConnectedPx": 216,
+        "oldRegionStillSeparatePx": 0
+      },
+      "98": {
+        "view": "follow",
+        "pose": 10,
+        "lod": "race",
+        "seconds": "6.3",
+        "secondComponentsPx": [
+          245,
+          11
+        ],
+        "oldGapPx": 2,
+        "oldRegionNowConnectedPx": 244,
+        "oldRegionStillSeparatePx": 0
+      }
+    },
+    "windowXorVersusFineOldNew": {
+      "allXor": [
+        35392,
+        30039
+      ],
+      "topXor": [
+        4666,
+        4650
+      ],
+      "leftXor": [
+        15015,
+        13616
+      ],
+      "rightFootXor": [
+        2516,
+        1646
+      ],
+      "hipXor": [
+        1435,
+        1342
+      ]
+    },
+    "assetReceiptHashes": {
+      "public/s-pixel-lab/r4-ik2-ridge-one/ik2/directions.json": "a7256c77728d11481d027aba411330367ff3df39efe1fd7246ef930a5c225129",
+      "public/s-pixel-lab/reference-v4-gait-ik2/assets/manifest.json": "471c3d43101a7bbb19e55032791edbfe9c32e3bc68366d8a0a0a8039dc0880ac",
+      "public/s-pixel-lab/r4-ik2-ridge-one/ik2/angles-1268de3dc67fb56f/index.json": "5c9a4cba3cd195652bf59b0527411b21b2bb6ae8aaec16301eef516e43fe5904",
+      "public/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/index.json": "4b2ea59484183686822852873a4df46691fa77fc0fa295d506cfcf6b22166679",
+      "public/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/geometry.gz": "1e222d0bc5eb3d467284d3948b1cbfbcb358e80fba934e65391bbfa7564b4871",
+      "public/s-pixel-lab/reference-v4-gait-ik2/assets/runtime/paint.gz": "718201ac52f3069d0bcaa7c1c6363f5bea1fbf71c6015913e2e9d4843849829a",
+      "public/s-pixel-lab/r4-ik2-ridge-one/ik2/angles-1268de3dc67fb56f/e10-0-depth.png": "0daac17ed52c11d9d2153f7111e7c4931d634921e94e3ad2923c589080268737",
+      "public/s-pixel-lab/r4-ik2-ridge-one/ik2/angles-1268de3dc67fb56f/e10-0-paint.png": "796526502cc184519782dde6e6c767bb6617994424e202d8947cc9e1edf1b165",
+      "public/s-pixel-lab/r4-ik2-ridge-one/ik2/angles-1268de3dc67fb56f/e20-0-depth.png": "ae158def64a46e89fa4940ad6d1313fc471082760f8d9fcf24ab1567b587544d",
+      "public/s-pixel-lab/r4-ik2-ridge-one/ik2/angles-1268de3dc67fb56f/e20-0-paint.png": "fe9ef6d39cea96648bb3f6976b23e1c4b4701034ee0f42b6b82ce50d1197505c",
+      "public/s-pixel-lab/r4-ik2-lod-hindleg/runtime/index.json": "150a20e4e5bc794359ae7619534ab3e5ebd1dfb223b3e98bcc88f02ab2d906ef",
+      "public/s-pixel-lab/r4-ik2-lod-hindleg/runtime/geometry.gz": "887b1c1beb7a936d433921315c3a141244ea2973ed6dbf862a17c3646bd2dca1"
+    }
+  }
+}
