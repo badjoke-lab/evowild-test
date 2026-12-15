@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IK2 後脚の断面保護 ｜ Ridge Oval</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../reference-v1/review.css">
+<style>
+:root{background:#0a161f;color:#eef4f5;font:16px system-ui,sans-serif}
+main,header{max-width:1460px;margin:auto;padding:22px 5%}
+header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}
+h1{font-size:clamp(24px,3vw,38px);margin:0 0 12px}
+h2{font-size:clamp(20px,2.4vw,26px);margin:10px 0}
+p{line-height:1.8;max-width:74ch;color:#c2d4dc}a{color:#80e0c8;text-underline-offset:4px}
+b{color:#ffbb81}
+img,video{display:block;width:100%;height:auto}
+video{aspect-ratio:1536/720;background:#08131b;border:1px solid #344a59}
+button{background:#192d3a;border-color:#40596a;padding:9px 13px}
+button:hover,button:focus-visible{border-color:#6ae1c3}
+output{font-variant-numeric:tabular-nums;color:#6ae1c3}
+section{margin:28px 0}
+.pair{margin-top:18px;gap:18px;align-items:start}
+@media(max-width:780px){.pair{grid-template-columns:1fr}p{font-size:15px}button{font-size:14px;padding:8px 10px}}
+</style>
+</head>
+<body>
+<header><span>EVOWILD RUN　 /　 RIDGE OVAL　 /　 S × 1</span><a href="README.md">検証記録と再現手順</a></header>
+<main>
+<h1>IK2　後脚の切断を修正</h1>
+<p>左が旧版、右が修正版です。Followの<b>6.200秒と6.233秒</b>で離れていた奥側後脚が、同じカメラと同じ走行姿勢で脛から足先までつながります。</p>
+<video id="run" src="evidence/race-follow.mp4" controls muted loop playsinline preload="auto" aria-label="180コマの同期比較"></video>
+<div class="controls">
+<button data-f="67">Race  F067</button>
+<button data-f="95">Follow  F095</button>
+<button data-f="96">F096</button>
+<button data-f="98">F098</button>
+<button data-f="102">fine 切替</button>
+<button data-step="-1">前のコマ</button><button data-step="1">次のコマ</button>
+<output></output>
+</div>
+<p>Race と Follow を各90コマ収録。全180コマでゲーム状態とカメラが一致。時刻を30 Hzで固定した記録です。実測FPSは示していません。</p>
+<nav><a href="evidence/race-follow.mp4">等速動画</a><a href="evidence/approach.mp4">接近区間</a><a href="evidence/frames.csv">フレーム記録</a><a href="evidence/summary.json">負荷と容量</a></nav>
+<section>
+<h2>姿勢09の接続</h2>
+<video src="evidence/hindleg.mp4" controls muted loop playsinline preload="metadata" aria-label="後脚の拡大、6分の1速"></video>
+<p>拡大動画はF064〜070、F090〜104の順に各コマを6回表示します。画像の橙は胴体と離れた部分、緑は胴体とつながった部分です。</p>
+<div class="pair">
+<a href="evidence/F095-F096.png"><img src="evidence/F095-F096.png" alt="F095、F096の拡大と8近傍連結"></a>
+<a href="evidence/sections.png"><img src="evidence/sections.png" alt="折り畳まれた脛の断面と修正後の比較"></a>
+</div>
+<p>旧版では脛の表裏が同じ3点に潰れ、断面積がゼロでした。元のボクセル外面から脚の断面を支える点を選び、削減時に保護しました。</p>
+<nav><a href="evidence/focus.png">後脚6コマ</a><a href="evidence/race.png">Race全身</a><a href="evidence/follow.png">Follow全身</a><a href="evidence/connectivity.json">断面と接続の検査</a></nav>
+</section>
+<section>
+<h2>カメラ接近時の切替</h2>
+<a href="evidence/switch.png"><img src="evidence/switch.png" loading="lazy" alt="上が旧版、下が修正版。midからrace、fineへ接近"></a>
+<p>上段が旧版、下段が修正版です。走行のロジック、切替距離、近景のfineは共通です。以下の手動走行では起動時刻と乱数は固定されません。</p>
+<nav>
+<a href="../../?raceTrial=1&amp;pixelStudy=1&amp;pixelRevision=r4-ik2&amp;verify=1&amp;field=s&amp;count=1&amp;look=pixel-ik2">旧LODで走る</a>
+<a href="../../?raceTrial=1&amp;pixelStudy=1&amp;pixelRevision=r4-ik2&amp;verify=1&amp;field=s&amp;count=1&amp;look=pixel-ik2&amp;ik2Lod=hindleg">修正LODで走る</a>
+</nav>
+</section>
+</main>
+<script>
+const video=document.querySelector('#run'),out=document.querySelector('output');
+const frame=()=>Math.min(179,Math.floor(video.currentTime*30+1e-5));
+function update(){
+  const n=frame();
+  out.textContent='F'+String(n).padStart(3,'0')+'　'+((n+91)/30).toFixed(3)+' s';
+}
+for(const b of document.querySelectorAll('button')){
+  b.onclick=()=>{
+    video.pause();
+    const n=b.dataset.f===undefined?frame()+Number(b.dataset.step):Number(b.dataset.f);
+    video.currentTime=(Math.min(179,Math.max(0,n))+.5)/30;
+    update();
+  };
+}
+video.addEventListener('timeupdate',update);
+video.addEventListener('seeked',update);
+update();
+</script>
+</body>
+</html>

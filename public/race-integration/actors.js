@@ -61,8 +61,16 @@ export async function loadActors(THREE, renderer, racers, {variant='v4.1'}={}) {
   if(ik && (racers.length!==1 || racers[0].morph!=='S')) throw Error('R4 IK 比較はS型1体限定です');
   if(ik || ['v5','v5.1','reference-v1'].includes(variant)){
     SurfaceType=(await import(new URL(`../s-pixel-lab/${variant}/surface.js`,import.meta.url).href)).Surface;
-    // Only the far banks are new. Surface, pose order and contact bits stay
-    // in their original immutable IK packages.
+    // One-runner IK2 experiment. Keep the original paint, shader, LOD thresholds
+    // and far sprites. The legacy trial URL still loads the original geometry.
+    if(ik==='ik2' && new URLSearchParams(location.search).get('ik2Lod')==='hindleg'){
+      const files=new URL('../s-pixel-lab/r4-ik2-lod-hindleg/runtime/',import.meta.url);
+      SurfaceType=class extends SurfaceType {
+        static index=new URL('index.json',files);
+        static geometry=new URL('geometry.gz',files);
+      };
+    }
+    // Both trials share the same far banks, pose order and contact bits.
     const farRoot=ik?`r4-ik2-ridge-one/${ik}`:`${variant}/assets`;
     const base=new URL(`../s-pixel-lab/${farRoot}/`,import.meta.url);
     const descriptor=await json(`${farRoot}/directions.json`);
