@@ -6,8 +6,12 @@
 - [Follow F095 crop](f095-crop.png): same crop and nearest-neighbor scaling on both halves; old left. F095 is the mixed run frame index, not an equivalence claim about the earlier single-S pose.
 - [Summary and LOD transitions](summary.json), [full frame state/draw/timing trace](run.json.gz), [separate no-PNG timing pass](timing.json).
 - **S5 / P4 / E4 / A5** (S IDs 1, 5, 9, 13, 17), unchanged stock mixed-field preset. Both arms: 180/180 matching hashes of all racer state and camera; all five S records submitted and thirteen non-S meshes visible in the game flags, including overlapping racers. GL and recorded page/network load errors 0.
-- Race used mid/race; Follow used mid/race/fine, with the same LOD changes in both arms. Selected frames show visible limbs, crown and tail in the field; overlapping racers obscure some regions, so not every limb can be independently traced on all frames. Objects crossed the image edge in Follow but the recorded bounding-sphere culling counter remained zero for S; a forced out/in culling case is **not** proven. This capture is not a replacement for Agent A's isolated one-S anatomy audit.
+- Race used mid/race; Follow used mid/race/fine, with the same LOD changes in both arms. Selected frames show visible limbs, crown and tail in the field; overlapping racers obscure some regions, so not every limb can be independently traced on all frames. Objects crossed the image edge in Follow but the recorded bounding-sphere culling counter remained zero for S; natural S out/in is **not** shown. This capture is not a replacement for Agent A's isolated one-S anatomy audit.
 - Timing records full real wall-clock frame execution plus one-pixel synchronous GL readback, excluding PNG encoding. Shared-cloud software renderer; other isolated work can introduce noise. Not physical GPU timing, a 30 fps claim, or an estimate for 50/100 racers.
+
+## Supplemental forced camera diagnostic
+
+In a separate session, [the frozen-frame forced culling check](forced-culling.json) rotated the actual game camera 180° and restored it without advancing game time. S submissions were 5 → 0 → 5, with frustum-out counts 0 → 5 → 0, no GL/load errors, unchanged 18-runner state, and identical restored camera and per-S draw data. This verifies culling/re-entry in the forced camera case only, not spontaneous out/in in the primary 180 frames or occluded limb quality. With the Vite server running as below, use `node scripts/s-pixel/dot001/b-ridge-18/culling.mjs` and the same Chromium settings. The test injects a temporary Playwright response hook; no shared gameplay code or primary artifacts are changed.
 
 ## Reproduce
 
