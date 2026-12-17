@@ -1,3 +1,5 @@
+> **Current verdict:** [One-S regression PASS after the fresh Chromium 158 replay](REPLAY-158.md). The historical HOLD record follows unchanged.
+
 # Agent A — Ridge Oval one-S LOD audit
 
 **HOLD: independent audit of a prior capture passed; fresh replay and independent visual review were not performed.** Do not treat this as a new render, a new set of screenshots, or an adoption decision.
