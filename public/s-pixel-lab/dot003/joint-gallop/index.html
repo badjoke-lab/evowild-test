@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>S型のギャロップ比較・前進デモ</title>
+<link rel="stylesheet" href="style.css"><main>
+<h1>S型のギャロップ比較・前進デモ</h1>
+<p>128層のピクセル表示。走行中はS型が同じ路面を進みます。周期0.72秒はS型の設計値です。</p>
+<nav aria-label="操作"><button type="button" data-view="side">側面</button><button type="button" data-view="front">正面</button><button type="button" data-view="quarter">斜め45°</button><button type="button" id="pace">スロー</button><button type="button" id="pause">一時停止</button><button type="button" id="reset">再スタート</button></nav>
+<p id="status" aria-live="off">読み込み中</p>
+<figure><canvas id="new" width="448" height="320"></canvas><figcaption>第003バッチ：路面上の前進（固定カメラ）</figcaption></figure>
+<div aria-hidden="true" class="capture"><canvas id="old"></canvas><canvas id="second"></canvas></div>
+</main><script type="module" src="viewer.js"></script></html>

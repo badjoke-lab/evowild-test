@@ -1,0 +1,16 @@
+{
+  "source": "https://www.nga.gov/artworks/167044-plate-number-626-annie-g-galloping",
+  "nominalExposureDeltaSeconds": 0.031,
+  "historicalFirstToLastSeconds": 0.465,
+  "sourceRule": "nearest ordinal sample in exposures 1\u201315; off-by-one tie forward; 16 closure not looped; mirrored",
+  "keyframes": {
+    "3": 3,
+    "8": 11,
+    "10": 14,
+    "11": 16
+  },
+  "sNormalCycleSeconds": 0.72,
+  "sSlowCycleSeconds": 1.5,
+  "cyclesPerVideo": 3,
+  "submittedFramesPerVideo": 72
+}

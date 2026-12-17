@@ -1,0 +1,343 @@
+{
+  "phaseTest": "same rounded displayed key in all three builds, geometry measured against requested actual photograph; avoids exact-phase preview-only gate",
+  "tracks": {
+    "nearF": {
+      "minTemplateCornerGroundClearanceRigUnits": 3.418563210288994e-10,
+      "maxSwingClearanceLiftRigUnits": 0.0,
+      "stanceKeys": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "stanceToeWorldXVariation": 2.514792640795349e-08,
+      "stanceToeGroundYVariation": 4.261653430148726e-08,
+      "boneLengthRatio": [
+        0.9999999999999989,
+        1.000000000000001
+      ],
+      "cyclicAdjacentHingeDeltaMaxDeg": 35.0000000000107,
+      "adjacentAngleDeltaMaxDeg": 35.00000000000679,
+      "adjacentToeDisplacementMax": 69.74061216681673
+    },
+    "farF": {
+      "minTemplateCornerGroundClearanceRigUnits": 1.9417711882852018e-10,
+      "maxSwingClearanceLiftRigUnits": 2.6998673532702924,
+      "stanceKeys": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "stanceToeWorldXVariation": 2.5020767679961864e-09,
+      "stanceToeGroundYVariation": 2.7854412110173143e-09,
+      "boneLengthRatio": [
+        0.9999999999999992,
+        1.0000000000000013
+      ],
+      "cyclicAdjacentHingeDeltaMaxDeg": 35.000000000185935,
+      "adjacentAngleDeltaMaxDeg": 35.00000000008248,
+      "adjacentToeDisplacementMax": 53.3700111785207
+    },
+    "nearH": {
+      "minTemplateCornerGroundClearanceRigUnits": 1.0723510968091432e-09,
+      "maxSwingClearanceLiftRigUnits": 0.0,
+      "stanceKeys": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "stanceToeWorldXVariation": 3.557715899660252e-09,
+      "stanceToeGroundYVariation": 1.3066994597465964e-08,
+      "boneLengthRatio": [
+        0.9999999999999986,
+        1.0000000000000013
+      ],
+      "cyclicAdjacentHingeDeltaMaxDeg": 25.34052160597266,
+      "adjacentAngleDeltaMaxDeg": 32.93621924654398,
+      "adjacentToeDisplacementMax": 111.88775153835007
+    },
+    "farH": {
+      "minTemplateCornerGroundClearanceRigUnits": -5.684341886080802e-14,
+      "maxSwingClearanceLiftRigUnits": 0.0,
+      "stanceKeys": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "stanceToeWorldXVariation": 3.971081241616048e-10,
+      "stanceToeGroundYVariation": 5.485958354256582e-10,
+      "boneLengthRatio": [
+        0.999999999999999,
+        1.0000000000000009
+      ],
+      "cyclicAdjacentHingeDeltaMaxDeg": 35.000000000000696,
+      "adjacentAngleDeltaMaxDeg": 35.00000000000055,
+      "adjacentToeDisplacementMax": 121.40362984395718
+    }
+  },
+  "priorityMetrics": [
+    {
+      "sourcePhoto": 3,
+      "displayKey": 3,
+      "track": "nearF",
+      "angleRmsDeg": {
+        "ik2": 81.6189229818821,
+        "batch002": 66.1386361258803,
+        "batch003": 15.099663614897283
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.5217998097674099,
+        "batch002": 0.4283688048667858,
+        "batch003": 0.13718850778603384
+      }
+    },
+    {
+      "sourcePhoto": 8,
+      "displayKey": 11,
+      "track": "nearF",
+      "angleRmsDeg": {
+        "ik2": 10.768278955569619,
+        "batch002": 17.513445482895563,
+        "batch003": 11.96087569118329
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.31191670073439165,
+        "batch002": 0.3953120444384455,
+        "batch003": 0.32802967674740324
+      }
+    },
+    {
+      "sourcePhoto": 10,
+      "displayKey": 14,
+      "track": "nearF",
+      "angleRmsDeg": {
+        "ik2": 46.36554148077219,
+        "batch002": 45.83008854998047,
+        "batch003": 9.440836870844747
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.2099109052203439,
+        "batch002": 0.1744684224990368,
+        "batch003": 0.08083667421648809
+      }
+    },
+    {
+      "sourcePhoto": 11,
+      "displayKey": 16,
+      "track": "nearF",
+      "angleRmsDeg": {
+        "ik2": 42.332591540250554,
+        "batch002": 40.43336227496412,
+        "batch003": 15.87211274404753
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.3093242948998016,
+        "batch002": 0.2571724368244546,
+        "batch003": 0.18237723657118185
+      }
+    },
+    {
+      "sourcePhoto": 3,
+      "displayKey": 3,
+      "track": "farF",
+      "angleRmsDeg": {
+        "ik2": 42.164978789453414,
+        "batch002": 13.041899338577226,
+        "batch003": 9.03298516877303
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.23797505206955605,
+        "batch002": 0.12701576357590305,
+        "batch003": 0.1442109829919743
+      }
+    },
+    {
+      "sourcePhoto": 8,
+      "displayKey": 11,
+      "track": "farF",
+      "angleRmsDeg": {
+        "ik2": 71.4073646956307,
+        "batch002": 77.53584060435105,
+        "batch003": 9.576879600214692
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.4356547576828401,
+        "batch002": 0.39501807908420566,
+        "batch003": 0.08985972386723697
+      }
+    },
+    {
+      "sourcePhoto": 10,
+      "displayKey": 14,
+      "track": "farF",
+      "angleRmsDeg": {
+        "ik2": 85.23295961851021,
+        "batch002": 72.85399167275553,
+        "batch003": 6.461109520072158
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.685210675253748,
+        "batch002": 0.46106609834990725,
+        "batch003": 0.09109452193651703
+      }
+    },
+    {
+      "sourcePhoto": 11,
+      "displayKey": 16,
+      "track": "farF",
+      "angleRmsDeg": {
+        "ik2": 81.31737620886513,
+        "batch002": 54.55689831406083,
+        "batch003": 10.677985372618688
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.7420306793880808,
+        "batch002": 0.3947114571763778,
+        "batch003": 0.11625598522485976
+      }
+    },
+    {
+      "sourcePhoto": 3,
+      "displayKey": 3,
+      "track": "nearH",
+      "angleRmsDeg": {
+        "ik2": 29.850416437498755,
+        "batch002": 46.40746452833861,
+        "batch003": 3.6216137632098713
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.20894705936260471,
+        "batch002": 0.3408393131557523,
+        "batch003": 0.0453032259602766
+      }
+    },
+    {
+      "sourcePhoto": 8,
+      "displayKey": 11,
+      "track": "nearH",
+      "angleRmsDeg": {
+        "ik2": 21.790248676344177,
+        "batch002": 22.177396521098753,
+        "batch003": 8.888246222484684
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.11563633548799113,
+        "batch002": 0.13850323337332657,
+        "batch003": 0.11610670270485375
+      }
+    },
+    {
+      "sourcePhoto": 10,
+      "displayKey": 14,
+      "track": "nearH",
+      "angleRmsDeg": {
+        "ik2": 35.39137393163311,
+        "batch002": 24.025403133728034,
+        "batch003": 3.3417849287042145
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.2402376917636918,
+        "batch002": 0.19462725807662312,
+        "batch003": 0.07949470256107789
+      }
+    },
+    {
+      "sourcePhoto": 11,
+      "displayKey": 16,
+      "track": "nearH",
+      "angleRmsDeg": {
+        "ik2": 40.05851817711709,
+        "batch002": 23.68089474599809,
+        "batch003": 3.3801225799099175
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.3187513432417378,
+        "batch002": 0.21763390271385705,
+        "batch003": 0.08161969370477037
+      }
+    },
+    {
+      "sourcePhoto": 3,
+      "displayKey": 3,
+      "track": "farH",
+      "angleRmsDeg": {
+        "ik2": 60.03058945129064,
+        "batch002": 62.538753357472665,
+        "batch003": 1.6992594113092143
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.5424528052780505,
+        "batch002": 0.5149951303499637,
+        "batch003": 0.06657772786180316
+      }
+    },
+    {
+      "sourcePhoto": 8,
+      "displayKey": 11,
+      "track": "farH",
+      "angleRmsDeg": {
+        "ik2": 59.90970630937165,
+        "batch002": 41.75307009705948,
+        "batch003": 30.71443907933434
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.3836847916007164,
+        "batch002": 0.3482212722633169,
+        "batch003": 0.29787420414347554
+      }
+    },
+    {
+      "sourcePhoto": 10,
+      "displayKey": 14,
+      "track": "farH",
+      "angleRmsDeg": {
+        "ik2": 54.38378164505788,
+        "batch002": 35.18580915185279,
+        "batch003": 6.978764930660673
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.3025962613636031,
+        "batch002": 0.12718208294814676,
+        "batch003": 0.08135272111089087
+      }
+    },
+    {
+      "sourcePhoto": 11,
+      "displayKey": 16,
+      "track": "farH",
+      "angleRmsDeg": {
+        "ik2": 49.189603140093226,
+        "batch002": 10.462093940618857,
+        "batch003": 5.423395254133364
+      },
+      "normalizedJointPositionRMSE": {
+        "ik2": 0.40889531093235904,
+        "batch002": 0.12916638770514105,
+        "batch003": 0.06548568958390515
+      }
+    }
+  ],
+  "candidateFlightKeys": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    23
+  ],
+  "knownReferenceAirbornePhotos": [
+    2,
+    3,
+    4
+  ],
+  "idleIdentical": true,
+  "uniqueRunningPoses": 24,
+  "knownLimits": "Photo terminal points can be hoof-tip proxies for inferred ankle; sagittal fits have no measured far-side depth, left-right lead identity, or exact per-exposure timing."
+}

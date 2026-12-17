@@ -1,0 +1,185 @@
+{
+  "mode": "Source gzip hashes -> manifest -> actual indexed PNG -> reconstructed 128-layer voxel equality.",
+  "groundNote": "Voxel storage and renderer start at y=0; lowest occupied layer is rasterized occupancy, not force/contact or an unclipped IK penetration measurement; for rig toe planting see validation.json.",
+  "sourceReferenceSHA256": "93befcfdbe8863abd3140ec6b92d9f06ca2dcbf70bb551334eb063831b9831f6",
+  "samePalette": true,
+  "idleCompressedByteIdentical": true,
+  "runningPoses": 24,
+  "poses": [
+    {
+      "pose": "idle",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 65058,
+      "largestDetached26": 2,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-00",
+      "lowestOccupiedLayer": 2,
+      "occupiedVoxels": 65914,
+      "largestDetached26": 12,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-01",
+      "lowestOccupiedLayer": 1,
+      "occupiedVoxels": 66005,
+      "largestDetached26": 6,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-02",
+      "lowestOccupiedLayer": 2,
+      "occupiedVoxels": 66253,
+      "largestDetached26": 6,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-03",
+      "lowestOccupiedLayer": 4,
+      "occupiedVoxels": 66161,
+      "largestDetached26": 2,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-04",
+      "lowestOccupiedLayer": 1,
+      "occupiedVoxels": 65914,
+      "largestDetached26": 12,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-05",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 65754,
+      "largestDetached26": 2,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-06",
+      "lowestOccupiedLayer": 1,
+      "occupiedVoxels": 65378,
+      "largestDetached26": 2,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-07",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64926,
+      "largestDetached26": 6,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-08",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64800,
+      "largestDetached26": 4,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-09",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64785,
+      "largestDetached26": 2,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-10",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64742,
+      "largestDetached26": 12,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-11",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64515,
+      "largestDetached26": 6,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-12",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64418,
+      "largestDetached26": 6,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-13",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64630,
+      "largestDetached26": 12,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-14",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64588,
+      "largestDetached26": 2,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-15",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64651,
+      "largestDetached26": 1,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-16",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 64877,
+      "largestDetached26": 2,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-17",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 65190,
+      "largestDetached26": 2,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-18",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 65425,
+      "largestDetached26": 0,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-19",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 65623,
+      "largestDetached26": 6,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-20",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 65759,
+      "largestDetached26": 1,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-21",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 65742,
+      "largestDetached26": 6,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-22",
+      "lowestOccupiedLayer": 0,
+      "occupiedVoxels": 65784,
+      "largestDetached26": 1,
+      "atlasRebuildByteIdentical": true
+    },
+    {
+      "pose": "run-23",
+      "lowestOccupiedLayer": 2,
+      "occupiedVoxels": 65969,
+      "largestDetached26": 0,
+      "atlasRebuildByteIdentical": true
+    }
+  ]
+}

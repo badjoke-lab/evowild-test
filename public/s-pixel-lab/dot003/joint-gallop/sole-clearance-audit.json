@@ -1,0 +1,585 @@
+{
+  "method": "Rigidly transform all occupied rest-sole cell corners before voxel clipping; source raster y positive down, floor y=502; recovered design pitch and root/toe from final pose metadata. 2D rig, not terrain contact/force.",
+  "totalChecks": 96,
+  "minNonContactClearanceRigUnits": 0.12000000000000455,
+  "floorIntrusionCount": 0,
+  "toleranceRigUnits": 0.01,
+  "samples": [
+    {
+      "pose": 0,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 44.82810031045017
+    },
+    {
+      "pose": 0,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 7.53389924435686
+    },
+    {
+      "pose": 0,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 40.47491050547842
+    },
+    {
+      "pose": 0,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 59.91666266094802
+    },
+    {
+      "pose": 1,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 39.34327698762678
+    },
+    {
+      "pose": 1,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 4.411032502471301
+    },
+    {
+      "pose": 1,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 57.463212328601514
+    },
+    {
+      "pose": 1,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 71.14025660798109
+    },
+    {
+      "pose": 2,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 38.60073717638073
+    },
+    {
+      "pose": 2,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 7.1059693866549765
+    },
+    {
+      "pose": 2,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 62.58285121562176
+    },
+    {
+      "pose": 2,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 64.61255510766046
+    },
+    {
+      "pose": 3,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 28.736086764945526
+    },
+    {
+      "pose": 3,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 13.788125298046566
+    },
+    {
+      "pose": 3,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 61.59442197491137
+    },
+    {
+      "pose": 3,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 48.331479944557145
+    },
+    {
+      "pose": 4,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 21.481110991584046
+    },
+    {
+      "pose": 4,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 3.1929717255129617
+    },
+    {
+      "pose": 4,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 57.17960775247417
+    },
+    {
+      "pose": 4,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 50.961260559045
+    },
+    {
+      "pose": 5,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 25.466966902783383
+    },
+    {
+      "pose": 5,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 0.12000000000000455
+    },
+    {
+      "pose": 5,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 39.45404434429662
+    },
+    {
+      "pose": 5,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 62.37515538935679
+    },
+    {
+      "pose": 6,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 11.94171262860624
+    },
+    {
+      "pose": 6,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 10.110925540308358
+    },
+    {
+      "pose": 6,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 1.8798620518328448
+    },
+    {
+      "pose": 6,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 64.12695581017562
+    },
+    {
+      "pose": 7,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 19.707344766042013
+    },
+    {
+      "pose": 7,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 16.227794055217203
+    },
+    {
+      "pose": 7,
+      "limb": "nearH",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 3.0542537388100754e-09
+    },
+    {
+      "pose": 7,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 55.31411194820612
+    },
+    {
+      "pose": 8,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 40.75739837796914
+    },
+    {
+      "pose": 8,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 25.000022054462363
+    },
+    {
+      "pose": 8,
+      "limb": "nearH",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 1.4139345694275107e-08
+    },
+    {
+      "pose": 8,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 37.03947118354381
+    },
+    {
+      "pose": 9,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 50.035136535126014
+    },
+    {
+      "pose": 9,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 28.881981219544457
+    },
+    {
+      "pose": 9,
+      "limb": "nearH",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 1.2783573311025975e-08
+    },
+    {
+      "pose": 9,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 1.9995801495799697
+    },
+    {
+      "pose": 10,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 46.14610558030381
+    },
+    {
+      "pose": 10,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 41.040352883329376
+    },
+    {
+      "pose": 10,
+      "limb": "nearH",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 1.0723510968091432e-09
+    },
+    {
+      "pose": 10,
+      "limb": "farH",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": -5.684341886080802e-14
+    },
+    {
+      "pose": 11,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 29.49853195833822
+    },
+    {
+      "pose": 11,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 58.59706503458267
+    },
+    {
+      "pose": 11,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 18.51061657962134
+    },
+    {
+      "pose": 11,
+      "limb": "farH",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 1.837179297581315e-10
+    },
+    {
+      "pose": 12,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 5.82866236500098
+    },
+    {
+      "pose": 12,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 39.04877740715915
+    },
+    {
+      "pose": 12,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 28.443865006922408
+    },
+    {
+      "pose": 12,
+      "limb": "farH",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 5.485389920067973e-10
+    },
+    {
+      "pose": 13,
+      "limb": "nearF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 2.09754489333136e-08
+    },
+    {
+      "pose": 13,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 26.68086456155919
+    },
+    {
+      "pose": 13,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 34.329653983591356
+    },
+    {
+      "pose": 13,
+      "limb": "farH",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 1.8638957044458948e-10
+    },
+    {
+      "pose": 14,
+      "limb": "nearF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 3.418563210288994e-10
+    },
+    {
+      "pose": 14,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 29.16443096036636
+    },
+    {
+      "pose": 14,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 51.91506809209989
+    },
+    {
+      "pose": 14,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 1.9977610401098218
+    },
+    {
+      "pose": 15,
+      "limb": "nearF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 1.1802228527812986e-08
+    },
+    {
+      "pose": 15,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 27.193810977594296
+    },
+    {
+      "pose": 15,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 67.10455144341341
+    },
+    {
+      "pose": 15,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 1.6025165426227659
+    },
+    {
+      "pose": 16,
+      "limb": "nearF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 3.329859055156703e-08
+    },
+    {
+      "pose": 16,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 11.797614468739653
+    },
+    {
+      "pose": 16,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 73.76763637287758
+    },
+    {
+      "pose": 16,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 18.169690247010635
+    },
+    {
+      "pose": 17,
+      "limb": "nearF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 4.295839062251616e-08
+    },
+    {
+      "pose": 17,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 1.9963426073585993
+    },
+    {
+      "pose": 17,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 76.49067111692324
+    },
+    {
+      "pose": 17,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 32.85870100354401
+    },
+    {
+      "pose": 18,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 26.37438980889067
+    },
+    {
+      "pose": 18,
+      "limb": "farF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 2.5675035431049764e-09
+    },
+    {
+      "pose": 18,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 76.68071003822297
+    },
+    {
+      "pose": 18,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 34.43238744942852
+    },
+    {
+      "pose": 19,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 65.37104439154541
+    },
+    {
+      "pose": 19,
+      "limb": "farF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 1.4717329577251803e-09
+    },
+    {
+      "pose": 19,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 78.45595298347638
+    },
+    {
+      "pose": 19,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 29.973801197120792
+    },
+    {
+      "pose": 20,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 81.96010818528941
+    },
+    {
+      "pose": 20,
+      "limb": "farF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 1.9417711882852018e-10
+    },
+    {
+      "pose": 20,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 77.7881595648085
+    },
+    {
+      "pose": 20,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 20.71042373625727
+    },
+    {
+      "pose": 21,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 80.33152240325347
+    },
+    {
+      "pose": 21,
+      "limb": "farF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 2.3072743715601973e-09
+    },
+    {
+      "pose": 21,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 57.697122537318705
+    },
+    {
+      "pose": 21,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 17.454670970932682
+    },
+    {
+      "pose": 22,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 71.22145042643768
+    },
+    {
+      "pose": 22,
+      "limb": "farF",
+      "contact": true,
+      "minUnclippedSoleClearanceRigUnits": 2.9796183298458345e-09
+    },
+    {
+      "pose": 22,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 23.351874763008595
+    },
+    {
+      "pose": 22,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 15.493845842978374
+    },
+    {
+      "pose": 23,
+      "limb": "nearF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 57.41167191831761
+    },
+    {
+      "pose": 23,
+      "limb": "farF",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 5.532571287938765
+    },
+    {
+      "pose": 23,
+      "limb": "nearH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 18.38244024875081
+    },
+    {
+      "pose": 23,
+      "limb": "farH",
+      "contact": false,
+      "minUnclippedSoleClearanceRigUnits": 31.345000770532067
+    }
+  ]
+}
