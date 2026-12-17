@@ -1,0 +1,146 @@
+{
+  "legs": {
+    "nearF": {
+      "observedContactFrames626": [
+        9,
+        10,
+        11
+      ],
+      "candidateContactSamples0to23": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "rigSpacePlantedToeWorldTravelRange": 0.0,
+      "boneLengthRatioRange": [
+        0.9999999999999988,
+        1.000000000000001
+      ],
+      "maxAttachmentShiftRigUnits": 0.0,
+      "maxAngularInterPoseStepDegrees": 15.87407056091025,
+      "maxJointInterPoseStepRigUnits": 23.250000000000057,
+      "oldIK2ContactSamples0to23": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "farF": {
+      "observedContactFrames626": [
+        12,
+        13,
+        14
+      ],
+      "candidateContactSamples0to23": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "rigSpacePlantedToeWorldTravelRange": 2.842170943040401e-14,
+      "boneLengthRatioRange": [
+        0.9999999999999991,
+        1.000000000000001
+      ],
+      "maxAttachmentShiftRigUnits": 0.0,
+      "maxAngularInterPoseStepDegrees": 15.8551022680055,
+      "maxJointInterPoseStepRigUnits": 23.25000000000017,
+      "oldIK2ContactSamples0to23": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "nearH": {
+      "observedContactFrames626": [
+        6,
+        7
+      ],
+      "candidateContactSamples0to23": [
+        8,
+        9,
+        10
+      ],
+      "rigSpacePlantedToeWorldTravelRange": 0.0,
+      "boneLengthRatioRange": [
+        0.999999999999999,
+        1.0000000000000009
+      ],
+      "maxAttachmentShiftRigUnits": 0.0,
+      "maxAngularInterPoseStepDegrees": 11.049123477293696,
+      "maxJointInterPoseStepRigUnits": 24.12357739185665,
+      "oldIK2ContactSamples0to23": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "farH": {
+      "observedContactFrames626": [
+        7,
+        8,
+        9
+      ],
+      "candidateContactSamples0to23": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "rigSpacePlantedToeWorldTravelRange": 0.0,
+      "boneLengthRatioRange": [
+        0.9999999999999988,
+        1.000000000000001
+      ],
+      "maxAttachmentShiftRigUnits": 0.0,
+      "maxAngularInterPoseStepDegrees": 11.681682887687515,
+      "maxJointInterPoseStepRigUnits": 23.250000000000114,
+      "oldIK2ContactSamples0to23": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        23
+      ]
+    }
+  },
+  "candidateFlightSamples0to23": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    22,
+    23
+  ],
+  "referenceObservedFlightFrames626": [
+    2,
+    3,
+    4
+  ],
+  "voxelDepth": 128,
+  "staticAssetIdentical": true,
+  "clipRate": "same S setup; each path 24 key poses / .72 s in viewer, video slowdown explicitly labeled",
+  "limitations": "2D visual landmarks/near-far correspondence uncertainty; sample contact boundaries approximated; stance lock is rig arithmetic, not pixel-segmented observation; zero slip does not imply loop is visually acceptable"
+}

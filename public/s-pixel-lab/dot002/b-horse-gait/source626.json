@@ -1,0 +1,4238 @@
+{
+  "plate": 626,
+  "sourceCanvasWidthPx": 1200,
+  "timingBasis": "ordered photographs; no per-frame time inferred here",
+  "normalization": "x from hip forward / projected hip-to-shoulder length; y from local estimated ground up / same length; not world coordinates",
+  "frames": [
+    {
+      "frame": 1,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 110.16351483136329,
+        "groundY": 210,
+        "hipX": 105,
+        "hipY": 115,
+        "shoulderX": 211,
+        "shoulderY": 145,
+        "pitchDeg": -15.802513953935529,
+        "hipHeightNorm": 0.8623544750312717,
+        "shoulderHeightNorm": 0.5900320092319228
+      },
+      "landmarksPx": {
+        "hip": [
+          105,
+          115
+        ],
+        "shoulder": [
+          211,
+          145
+        ],
+        "head": [
+          254,
+          89
+        ],
+        "neck": [
+          213,
+          109
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.23601280369276909,
+          "yNorm": 0.045387077633224825,
+          "contact": null,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            131,
+            205
+          ],
+          "chainPx": [
+            [
+              211,
+              145
+            ],
+            [
+              188,
+              152
+            ],
+            [
+              160,
+              179
+            ],
+            [
+              131,
+              205
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9863667458287071,
+              0.6048475328194902
+            ],
+            [
+              0.7723437726771952,
+              0.5397101062081605
+            ],
+            [
+              0.5117940662318764,
+              0.28846574642160305
+            ],
+            [
+              0.2419390131277961,
+              0.04652673329380694
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            153.0,
+            177.9
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 0.789735150818112,
+          "yNorm": 0.2813998813259939,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            192,
+            179
+          ],
+          "chainPx": [
+            [
+              211,
+              145
+            ],
+            [
+              191,
+              149
+            ],
+            [
+              185,
+              167
+            ],
+            [
+              192,
+              179
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9863667458287071,
+              0.6048475328194902
+            ],
+            [
+              0.8002598126534793,
+              0.5676261461844446
+            ],
+            [
+              0.744427732700911,
+              0.40012990632673967
+            ],
+            [
+              0.8095651593122407,
+              0.28846574642160305
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            119.7,
+            131.3
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.01815483105328993,
+          "yNorm": 0.2995547123792838,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            103,
+            177
+          ],
+          "chainPx": [
+            [
+              105,
+              115
+            ],
+            [
+              124,
+              135
+            ],
+            [
+              84,
+              152
+            ],
+            [
+              103,
+              177
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8840079325823319
+            ],
+            [
+              0.17680158651646638,
+              0.6979009994071042
+            ],
+            [
+              -0.19541227983398915,
+              0.5397101062081605
+            ],
+            [
+              -0.018610693317522777,
+              0.3070764397391258
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            69.5,
+            75.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.2904772968526389,
+          "yNorm": 0.22693538816612413,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            137,
+            185
+          ],
+          "chainPx": [
+            [
+              105,
+              115
+            ],
+            [
+              139,
+              133
+            ],
+            [
+              110,
+              154
+            ],
+            [
+              137,
+              185
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8840079325823319
+            ],
+            [
+              0.3163817863978872,
+              0.7165116927246269
+            ],
+            [
+              0.04652673329380694,
+              0.5210994128906378
+            ],
+            [
+              0.2977710930803644,
+              0.2326336664690347
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            63.8,
+            84.9
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": null,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8840079325823319
+        ],
+        "shoulder": [
+          0.9863667458287071,
+          0.6048475328194902
+        ],
+        "head": [
+          1.386496652155447,
+          1.1259469457101279
+        ],
+        "neck": [
+          1.0049774391462298,
+          0.9398400125349002
+        ]
+      },
+      "hipWithinCellNorm": 0.9770613991699457,
+      "nominalTimeFromFirstSeconds": 0.0
+    },
+    {
+      "frame": 2,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 107.96758772891057,
+        "groundY": 209,
+        "hipX": 402,
+        "hipY": 115,
+        "shoulderX": 506,
+        "shoulderY": 144,
+        "pitchDeg": -15.580923848251615,
+        "hipHeightNorm": 0.8706316587902199,
+        "shoulderHeightNorm": 0.6020325300145137
+      },
+      "landmarksPx": {
+        "hip": [
+          402,
+          115
+        ],
+        "shoulder": [
+          506,
+          144
+        ],
+        "head": [
+          552,
+          86
+        ],
+        "neck": [
+          506,
+          110
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.45383990724171036,
+          "yNorm": 0.2222889341592051,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            451,
+            185
+          ],
+          "chainPx": [
+            [
+              506,
+              144
+            ],
+            [
+              486,
+              151
+            ],
+            [
+              461,
+              169
+            ],
+            [
+              451,
+              185
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9677560525111844,
+              0.6048475328194902
+            ],
+            [
+              0.7816491193359566,
+              0.5397101062081605
+            ],
+            [
+              0.5490154528669219,
+              0.3722138663504555
+            ],
+            [
+              0.455961986279308,
+              0.22332831981027332
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            163.5,
+            157.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 0.916941853406721,
+          "yNorm": 0.3982676737019091,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            501,
+            166
+          ],
+          "chainPx": [
+            [
+              506,
+              144
+            ],
+            [
+              492,
+              151
+            ],
+            [
+              501,
+              173
+            ],
+            [
+              501,
+              166
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9677560525111844,
+              0.6048475328194902
+            ],
+            [
+              0.8374811992885249,
+              0.5397101062081605
+            ],
+            [
+              0.9212293192173774,
+              0.33499247971540996
+            ],
+            [
+              0.9212293192173774,
+              0.40012990632673967
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            94.3,
+            22.2
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": 0.20376485631260466,
+          "yNorm": 0.2778611676990063,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            424,
+            179
+          ],
+          "chainPx": [
+            [
+              402,
+              115
+            ],
+            [
+              420,
+              137
+            ],
+            [
+              390,
+              156
+            ],
+            [
+              424,
+              179
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8747025859235705
+            ],
+            [
+              0.16749623985770498,
+              0.6699849594308199
+            ],
+            [
+              -0.11166415990513666,
+              0.49318337291435355
+            ],
+            [
+              0.20471762649275055,
+              0.2791603997628416
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            83.1,
+            66.4
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.46310194616501055,
+          "yNorm": 0.28712320662230656,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            452,
+            178
+          ],
+          "chainPx": [
+            [
+              402,
+              115
+            ],
+            [
+              431,
+              138
+            ],
+            [
+              413,
+              158
+            ],
+            [
+              452,
+              178
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8747025859235705
+            ],
+            [
+              0.26985505310408026,
+              0.6606796127720586
+            ],
+            [
+              0.10235881324637527,
+              0.4745726795968308
+            ],
+            [
+              0.4652673329380694,
+              0.28846574642160305
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            86.4,
+            75.2
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": true,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8747025859235705
+        ],
+        "shoulder": [
+          0.9677560525111844,
+          0.6048475328194902
+        ],
+        "head": [
+          1.3958019988142083,
+          1.1445576390276508
+        ],
+        "neck": [
+          0.9677560525111844,
+          0.9212293192173774
+        ]
+      },
+      "hipWithinCellNorm": 0.9491453591936616,
+      "nominalTimeFromFirstSeconds": 0.031
+    },
+    {
+      "frame": 3,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 108.17116066678771,
+        "groundY": 210,
+        "hipX": 697,
+        "hipY": 116,
+        "shoulderX": 802,
+        "shoulderY": 142,
+        "pitchDeg": -13.907777809854698,
+        "hipHeightNorm": 0.8689931717526744,
+        "shoulderHeightNorm": 0.6286333582891688
+      },
+      "landmarksPx": {
+        "hip": [
+          697,
+          116
+        ],
+        "shoulder": [
+          802,
+          142
+        ],
+        "head": [
+          848,
+          87
+        ],
+        "neck": [
+          806,
+          110
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.5176980597675508,
+          "yNorm": 0.24960442167364053,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            753,
+            183
+          ],
+          "chainPx": [
+            [
+              802,
+              142
+            ],
+            [
+              782,
+              151
+            ],
+            [
+              765,
+              173
+            ],
+            [
+              753,
+              183
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9770613991699457,
+              0.6327635727957744
+            ],
+            [
+              0.790954465994718,
+              0.5490154528669219
+            ],
+            [
+              0.6327635727957744,
+              0.34429782637417133
+            ],
+            [
+              0.5210994128906378,
+              0.25124435978655746
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            151.9,
+            167.5
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 0.8874823881729441,
+          "yNorm": 0.2403598134635057,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            793,
+            184
+          ],
+          "chainPx": [
+            [
+              802,
+              142
+            ],
+            [
+              791,
+              150
+            ],
+            [
+              810,
+              166
+            ],
+            [
+              793,
+              184
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9770613991699457,
+              0.6327635727957744
+            ],
+            [
+              0.8747025859235705,
+              0.5583207995256833
+            ],
+            [
+              1.051504172440037,
+              0.4094352529855011
+            ],
+            [
+              0.8933132792410933,
+              0.2419390131277961
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            76.1,
+            86.7
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": 0.28658285451417986,
+          "yNorm": 0.3790289366155282,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            728,
+            169
+          ],
+          "chainPx": [
+            [
+              697,
+              116
+            ],
+            [
+              711,
+              137
+            ],
+            [
+              697,
+              153
+            ],
+            [
+              728,
+              169
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8747025859235705
+            ],
+            [
+              0.13027485322265944,
+              0.6792903060895813
+            ],
+            [
+              0.0,
+              0.5304047595493991
+            ],
+            [
+              0.28846574642160305,
+              0.38151921300921693
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            105.1,
+            76.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.5824103172384946,
+          "yNorm": 0.277338246304045,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            760,
+            180
+          ],
+          "chainPx": [
+            [
+              697,
+              116
+            ],
+            [
+              723,
+              139
+            ],
+            [
+              720,
+              157
+            ],
+            [
+              760,
+              180
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8747025859235705
+            ],
+            [
+              0.2419390131277961,
+              0.6606796127720586
+            ],
+            [
+              0.21402297315151192,
+              0.49318337291435355
+            ],
+            [
+              0.5862368395019675,
+              0.2791603997628416
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            122.0,
+            110.4
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": true,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8747025859235705
+        ],
+        "shoulder": [
+          0.9770613991699457,
+          0.6327635727957744
+        ],
+        "head": [
+          1.4051073454729697,
+          1.1445576390276508
+        ],
+        "neck": [
+          1.0142827858049912,
+          0.9305346658761388
+        ]
+      },
+      "hipWithinCellNorm": 0.9026186258998546,
+      "nominalTimeFromFirstSeconds": 0.062
+    },
+    {
+      "frame": 4,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 100.42410069301094,
+        "groundY": 211,
+        "hipX": 1000,
+        "hipY": 120,
+        "shoulderX": 1097,
+        "shoulderY": 146,
+        "pitchDeg": -15.004920382860224,
+        "hipHeightNorm": 0.9061569819597417,
+        "shoulderHeightNorm": 0.6472549871141012
+      },
+      "landmarksPx": {
+        "hip": [
+          1000,
+          120
+        ],
+        "shoulder": [
+          1097,
+          146
+        ],
+        "head": [
+          1141,
+          94
+        ],
+        "neck": [
+          1101,
+          115
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.6173816800165273,
+          "yNorm": 0.11949322839029561,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1062,
+            199
+          ],
+          "chainPx": [
+            [
+              1097,
+              146
+            ],
+            [
+              1070,
+              152
+            ],
+            [
+              1024,
+              164
+            ],
+            [
+              1062,
+              199
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9026186258998546,
+              0.6048475328194902
+            ],
+            [
+              0.6513742661132972,
+              0.5490154528669219
+            ],
+            [
+              0.22332831981027332,
+              0.43735129296178527
+            ],
+            [
+              0.5769314928432061,
+              0.11166415990513666
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            177.9,
+            57.3
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.0256502103500373,
+          "yNorm": 0.17923984258544343,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1103,
+            193
+          ],
+          "chainPx": [
+            [
+              1097,
+              146
+            ],
+            [
+              1098,
+              151
+            ],
+            [
+              1116,
+              170
+            ],
+            [
+              1103,
+              193
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9026186258998546,
+              0.6048475328194902
+            ],
+            [
+              0.911923972558616,
+              0.5583207995256833
+            ],
+            [
+              1.079420212416321,
+              0.38151921300921693
+            ],
+            [
+              0.958450705852423,
+              0.16749623985770498
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            147.9,
+            107.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": 0.3783952232359361,
+          "yNorm": 0.39831076130098536,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1038,
+            171
+          ],
+          "chainPx": [
+            [
+              1000,
+              120
+            ],
+            [
+              1013,
+              141
+            ],
+            [
+              1014,
+              167
+            ],
+            [
+              1038,
+              171
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8467865459472863
+            ],
+            [
+              0.12096950656389804,
+              0.6513742661132972
+            ],
+            [
+              0.13027485322265944,
+              0.4094352529855011
+            ],
+            [
+              0.35360317303293276,
+              0.3722138663504555
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            150.4,
+            101.7
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.6970438322767244,
+          "yNorm": 0.32860637807331294,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1070,
+            178
+          ],
+          "chainPx": [
+            [
+              1000,
+              120
+            ],
+            null,
+            [
+              1061,
+              171
+            ],
+            [
+              1070,
+              178
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8467865459472863
+            ],
+            null,
+            [
+              0.5676261461844446,
+              0.3722138663504555
+            ],
+            [
+              0.6513742661132972,
+              0.3070764397391258
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            null,
+            null
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": true,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8467865459472863
+        ],
+        "shoulder": [
+          0.9026186258998546,
+          0.6048475328194902
+        ],
+        "head": [
+          1.3120538788853557,
+          1.0887255590750824
+        ],
+        "neck": [
+          0.9398400125349002,
+          0.8933132792410933
+        ]
+      },
+      "hipWithinCellNorm": 0.9305346658761388,
+      "nominalTimeFromFirstSeconds": 0.093
+    },
+    {
+      "frame": 5,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 105.3612832116238,
+        "groundY": 435,
+        "hipX": 112,
+        "hipY": 343,
+        "shoulderX": 213,
+        "shoulderY": 373,
+        "pitchDeg": -16.542983404562538,
+        "hipHeightNorm": 0.8731860242743348,
+        "shoulderHeightNorm": 0.5884514511413995
+      },
+      "landmarksPx": {
+        "hip": [
+          112,
+          343
+        ],
+        "shoulder": [
+          213,
+          373
+        ],
+        "head": [
+          255,
+          313
+        ],
+        "neck": [
+          211,
+          340
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.9586063962142154,
+          "yNorm": 0.3132080304462288,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            213,
+            402
+          ],
+          "chainPx": [
+            [
+              213,
+              373
+            ],
+            [
+              189,
+              377
+            ],
+            [
+              211,
+              396
+            ],
+            [
+              213,
+              402
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9398400125349002,
+              0.5769314928432061
+            ],
+            [
+              0.7165116927246269,
+              0.5397101062081605
+            ],
+            [
+              0.9212293192173774,
+              0.36290851969169413
+            ],
+            [
+              0.9398400125349002,
+              0.3070764397391258
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            50.3,
+            149.3
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.271814426660444,
+          "yNorm": 0.16134959144199665,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            246,
+            418
+          ],
+          "chainPx": [
+            [
+              213,
+              373
+            ],
+            [
+              214,
+              369
+            ],
+            [
+              242,
+              381
+            ],
+            [
+              246,
+              418
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9398400125349002,
+              0.5769314928432061
+            ],
+            [
+              0.9491453591936616,
+              0.6141528794782516
+            ],
+            [
+              1.2096950656389804,
+              0.5024887195731149
+            ],
+            [
+              1.246916452274026,
+              0.1581908931989436
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            80.8,
+            119.4
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": 0.3796460975105803,
+          "yNorm": 0.028473457313293524,
+          "contact": null,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            152,
+            432
+          ],
+          "chainPx": [
+            [
+              112,
+              343
+            ],
+            [
+              129,
+              370
+            ],
+            [
+              134,
+              405
+            ],
+            [
+              152,
+              432
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8560918926060477
+            ],
+            [
+              0.1581908931989436,
+              0.6048475328194902
+            ],
+            [
+              0.20471762649275055,
+              0.2791603997628416
+            ],
+            [
+              0.3722138663504555,
+              0.027916039976284165
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            155.9,
+            154.4
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.7023452803945737,
+          "yNorm": 0.30371687800846425,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            186,
+            403
+          ],
+          "chainPx": [
+            [
+              112,
+              343
+            ],
+            [
+              143,
+              379
+            ],
+            [
+              150,
+              392
+            ],
+            [
+              186,
+              403
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8560918926060477
+            ],
+            [
+              0.28846574642160305,
+              0.5210994128906378
+            ],
+            [
+              0.35360317303293276,
+              0.40012990632673967
+            ],
+            [
+              0.6885956527483427,
+              0.2977710930803644
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            167.6,
+            135.3
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": null,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8560918926060477
+        ],
+        "shoulder": [
+          0.9398400125349002,
+          0.5769314928432061
+        ],
+        "head": [
+          1.3306645722028785,
+          1.1352522923688892
+        ],
+        "neck": [
+          0.9212293192173774,
+          0.8840079325823319
+        ]
+      },
+      "hipWithinCellNorm": 1.0421988257812755,
+      "nominalTimeFromFirstSeconds": 0.124
+    },
+    {
+      "frame": 6,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 106.96261028976434,
+        "groundY": 436,
+        "hipX": 407,
+        "hipY": 344,
+        "shoulderX": 511,
+        "shoulderY": 369,
+        "pitchDeg": -13.516568108791322,
+        "hipHeightNorm": 0.8601136392499186,
+        "shoulderHeightNorm": 0.6263871068450494
+      },
+      "landmarksPx": {
+        "hip": [
+          407,
+          344
+        ],
+        "shoulder": [
+          511,
+          369
+        ],
+        "head": [
+          554,
+          321
+        ],
+        "neck": [
+          507,
+          341
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 1.4210573170216048,
+          "yNorm": 0.1963302872200901,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            559,
+            415
+          ],
+          "chainPx": [
+            [
+              511,
+              369
+            ],
+            [
+              490,
+              376
+            ],
+            [
+              544,
+              393
+            ],
+            [
+              559,
+              415
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9677560525111844,
+              0.623458226137013
+            ],
+            [
+              0.7723437726771952,
+              0.5583207995256833
+            ],
+            [
+              1.2748324922503103,
+              0.40012990632673967
+            ],
+            [
+              1.414412692131731,
+              0.19541227983398915
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            35.9,
+            141.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 0.8227173940651396,
+          "yNorm": 0.30851902277442733,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            495,
+            403
+          ],
+          "chainPx": [
+            [
+              511,
+              369
+            ],
+            [
+              541,
+              383
+            ],
+            [
+              526,
+              390
+            ],
+            [
+              495,
+              403
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9677560525111844,
+              0.623458226137013
+            ],
+            [
+              1.246916452274026,
+              0.49318337291435355
+            ],
+            [
+              1.1073362523926051,
+              0.42804594630302384
+            ],
+            [
+              0.8188705059710022,
+              0.3070764397391258
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            50.0,
+            177.7
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": 0.07479249036955814,
+          "yNorm": 0.018698122592389534,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            415,
+            434
+          ],
+          "chainPx": [
+            [
+              407,
+              344
+            ],
+            [
+              418,
+              377
+            ],
+            [
+              394,
+              414
+            ],
+            [
+              415,
+              434
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8560918926060477
+            ],
+            [
+              0.10235881324637527,
+              0.5490154528669219
+            ],
+            [
+              -0.12096950656389804,
+              0.20471762649275055
+            ],
+            [
+              0.0744427732700911,
+              0.018610693317522777
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            128.6,
+            100.6
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.6544342907336337,
+          "yNorm": 0.1963302872200901,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            477,
+            415
+          ],
+          "chainPx": [
+            [
+              407,
+              344
+            ],
+            [
+              431,
+              385
+            ],
+            [
+              443,
+              398
+            ],
+            [
+              477,
+              415
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8560918926060477
+            ],
+            [
+              0.22332831981027332,
+              0.4745726795968308
+            ],
+            [
+              0.33499247971540996,
+              0.35360317303293276
+            ],
+            [
+              0.6513742661132972,
+              0.19541227983398915
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            167.6,
+            159.3
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": false,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8560918926060477
+        ],
+        "shoulder": [
+          0.9677560525111844,
+          0.623458226137013
+        ],
+        "head": [
+          1.367885958837924,
+          1.0701148657575597
+        ],
+        "neck": [
+          0.9305346658761388,
+          0.8840079325823319
+        ]
+      },
+      "hipWithinCellNorm": 0.9956720924874686,
+      "nominalTimeFromFirstSeconds": 0.155
+    },
+    {
+      "frame": 7,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 105.90561835898981,
+        "groundY": 436,
+        "hipX": 702,
+        "hipY": 352,
+        "shoulderX": 806,
+        "shoulderY": 372,
+        "pitchDeg": -10.885527054658738,
+        "hipHeightNorm": 0.7931590533305228,
+        "shoulderHeightNorm": 0.6043116596803983
+      },
+      "landmarksPx": {
+        "hip": [
+          702,
+          352
+        ],
+        "shoulder": [
+          806,
+          372
+        ],
+        "head": [
+          847,
+          324
+        ],
+        "neck": [
+          803,
+          343
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 1.5485486279310208,
+          "yNorm": 0.1605202846026058,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            866,
+            419
+          ],
+          "chainPx": [
+            [
+              806,
+              372
+            ],
+            [
+              788,
+              377
+            ],
+            [
+              840,
+              398
+            ],
+            [
+              866,
+              419
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9677560525111844,
+              0.5955421861607288
+            ],
+            [
+              0.8002598126534793,
+              0.5490154528669219
+            ],
+            [
+              1.2841378389090716,
+              0.35360317303293276
+            ],
+            [
+              1.5260768520368677,
+              0.1581908931989436
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            37.5,
+            163.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.0197759257106722,
+          "yNorm": 0.21717450269764316,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            810,
+            413
+          ],
+          "chainPx": [
+            [
+              806,
+              372
+            ],
+            [
+              808,
+              382
+            ],
+            [
+              833,
+              388
+            ],
+            [
+              810,
+              413
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9677560525111844,
+              0.5955421861607288
+            ],
+            [
+              0.9863667458287071,
+              0.5024887195731149
+            ],
+            [
+              1.2190004122977418,
+              0.44665663962054664
+            ],
+            [
+              1.0049774391462298,
+              0.21402297315151192
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            114.8,
+            60.9
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.17940502396761826,
+          "yNorm": 0.009442369682506224,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            683,
+            435
+          ],
+          "chainPx": [
+            [
+              702,
+              352
+            ],
+            [
+              704,
+              380
+            ],
+            [
+              668,
+              405
+            ],
+            [
+              683,
+              435
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7816491193359566
+            ],
+            [
+              0.018610693317522777,
+              0.5210994128906378
+            ],
+            [
+              -0.3163817863978872,
+              0.28846574642160305
+            ],
+            [
+              -0.17680158651646638,
+              0.009305346658761388
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            120.7,
+            98.2
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.4721184841253112,
+          "yNorm": 0.01888473936501245,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            752,
+            434
+          ],
+          "chainPx": [
+            [
+              702,
+              352
+            ],
+            [
+              715,
+              383
+            ],
+            [
+              728,
+              410
+            ],
+            [
+              752,
+              434
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7816491193359566
+            ],
+            [
+              0.12096950656389804,
+              0.49318337291435355
+            ],
+            [
+              0.2419390131277961,
+              0.2419390131277961
+            ],
+            [
+              0.4652673329380694,
+              0.018610693317522777
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            177.0,
+            160.7
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": false,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.7816491193359566
+        ],
+        "shoulder": [
+          0.9677560525111844,
+          0.5955421861607288
+        ],
+        "head": [
+          1.3492752655204012,
+          1.0421988257812755
+        ],
+        "neck": [
+          0.9398400125349002,
+          0.865397239264809
+        ]
+      },
+      "hipWithinCellNorm": 0.9491453591936616,
+      "nominalTimeFromFirstSeconds": 0.186
+    },
+    {
+      "frame": 8,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 91.21951545584969,
+        "groundY": 437,
+        "hipX": 994,
+        "hipY": 351,
+        "shoulderX": 1083,
+        "shoulderY": 371,
+        "pitchDeg": -12.665063765042362,
+        "hipHeightNorm": 0.9427807149625133,
+        "shoulderHeightNorm": 0.7235293859014637
+      },
+      "landmarksPx": {
+        "hip": [
+          994,
+          351
+        ],
+        "shoulder": [
+          1083,
+          371
+        ],
+        "head": [
+          1155,
+          326
+        ],
+        "neck": [
+          1092,
+          345
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 1.7649731989414492,
+          "yNorm": 0.12058823098357728,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1155,
+            426
+          ],
+          "chainPx": [
+            [
+              1083,
+              371
+            ],
+            [
+              1082,
+              376
+            ],
+            [
+              1135,
+              400
+            ],
+            [
+              1155,
+              426
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.8281758526297636,
+              0.6141528794782516
+            ],
+            [
+              0.8188705059710022,
+              0.5676261461844446
+            ],
+            [
+              1.3120538788853557,
+              0.34429782637417133
+            ],
+            [
+              1.4981608120605834,
+              0.10235881324637527
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            103.1,
+            151.9
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.1072192117583004,
+          "yNorm": 0.3617646929507318,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1095,
+            404
+          ],
+          "chainPx": [
+            [
+              1083,
+              371
+            ],
+            [
+              1103,
+              375
+            ],
+            [
+              1131,
+              383
+            ],
+            [
+              1095,
+              404
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.8281758526297636,
+              0.6141528794782516
+            ],
+            [
+              1.0142827858049912,
+              0.5769314928432061
+            ],
+            [
+              1.2748324922503103,
+              0.5024887195731149
+            ],
+            [
+              0.9398400125349002,
+              0.3070764397391258
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            175.4,
+            46.2
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.591978588464834,
+          "yNorm": 0.06577539871831488,
+          "contact": null,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            940,
+            431
+          ],
+          "chainPx": [
+            [
+              994,
+              351
+            ],
+            [
+              1000,
+              376
+            ],
+            [
+              953,
+              401
+            ],
+            [
+              940,
+              431
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8002598126534793
+            ],
+            [
+              0.05583207995256833,
+              0.5676261461844446
+            ],
+            [
+              -0.38151921300921693,
+              0.33499247971540996
+            ],
+            [
+              -0.5024887195731149,
+              0.05583207995256833
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            104.5,
+            141.4
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.23021389551410207,
+          "yNorm": 0.0,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1015,
+            437
+          ],
+          "chainPx": [
+            [
+              994,
+              351
+            ],
+            [
+              1005,
+              379
+            ],
+            [
+              995,
+              412
+            ],
+            [
+              1015,
+              437
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8002598126534793
+            ],
+            [
+              0.10235881324637527,
+              0.5397101062081605
+            ],
+            [
+              0.009305346658761388,
+              0.2326336664690347
+            ],
+            [
+              0.19541227983398915,
+              0.0
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            141.7,
+            124.5
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": null,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8002598126534793
+        ],
+        "shoulder": [
+          0.8281758526297636,
+          0.6141528794782516
+        ],
+        "head": [
+          1.4981608120605834,
+          1.0328934791225142
+        ],
+        "neck": [
+          0.911923972558616,
+          0.8560918926060477
+        ]
+      },
+      "hipWithinCellNorm": 0.8747025859235705,
+      "nominalTimeFromFirstSeconds": 0.217
+    },
+    {
+      "frame": 9,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 120.3536455617361,
+        "groundY": 663,
+        "hipX": 104,
+        "hipY": 583,
+        "shoulderX": 223,
+        "shoulderY": 601,
+        "pitchDeg": -8.601384858714896,
+        "hipHeightNorm": 0.6647077421428297,
+        "shoulderHeightNorm": 0.515148500160693
+      },
+      "landmarksPx": {
+        "hip": [
+          104,
+          583
+        ],
+        "shoulder": [
+          223,
+          601
+        ],
+        "head": [
+          268,
+          554
+        ],
+        "neck": [
+          227,
+          573
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 1.2130916294106642,
+          "yNorm": 0.0,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            250,
+            663
+          ],
+          "chainPx": [
+            [
+              223,
+              601
+            ],
+            [
+              218,
+              602
+            ],
+            [
+              234,
+              635
+            ],
+            [
+              250,
+              663
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.1073362523926051,
+              0.5769314928432061
+            ],
+            [
+              1.0608095190987983,
+              0.5676261461844446
+            ],
+            [
+              1.2096950656389804,
+              0.2605497064453189
+            ],
+            [
+              1.3585806121791626,
+              0.0
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            75.4,
+            176.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.2878712504017324,
+          "yNorm": 0.15786808875892205,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            259,
+            644
+          ],
+          "chainPx": [
+            [
+              223,
+              601
+            ],
+            [
+              226,
+              601
+            ],
+            [
+              250,
+              615
+            ],
+            [
+              259,
+              644
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.1073362523926051,
+              0.5769314928432061
+            ],
+            [
+              1.1352522923688892,
+              0.5769314928432061
+            ],
+            [
+              1.3585806121791626,
+              0.44665663962054664
+            ],
+            [
+              1.4423287321080152,
+              0.17680158651646638
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            149.7,
+            137.5
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.6148546614821174,
+          "yNorm": 0.09970616132142446,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            30,
+            651
+          ],
+          "chainPx": [
+            [
+              104,
+              583
+            ],
+            [
+              103,
+              612
+            ],
+            [
+              58,
+              627
+            ],
+            [
+              30,
+              651
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.744427732700911
+            ],
+            [
+              -0.009305346658761388,
+              0.4745726795968308
+            ],
+            [
+              -0.42804594630302384,
+              0.33499247971540996
+            ],
+            [
+              -0.6885956527483427,
+              0.11166415990513666
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            110.4,
+            157.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": -0.08308846776785371,
+          "yNorm": 0.00830884677678537,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            94,
+            662
+          ],
+          "chainPx": [
+            [
+              104,
+              583
+            ],
+            [
+              94,
+              611
+            ],
+            [
+              80,
+              644
+            ],
+            [
+              94,
+              662
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.744427732700911
+            ],
+            [
+              -0.09305346658761388,
+              0.4838780262555922
+            ],
+            [
+              -0.22332831981027332,
+              0.17680158651646638
+            ],
+            [
+              -0.09305346658761388,
+              0.009305346658761388
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            176.7,
+            119.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": false,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.744427732700911
+        ],
+        "shoulder": [
+          1.1073362523926051,
+          0.5769314928432061
+        ],
+        "head": [
+          1.5260768520368677,
+          1.0142827858049912
+        ],
+        "neck": [
+          1.1445576390276508,
+          0.8374811992885249
+        ]
+      },
+      "hipWithinCellNorm": 0.9677560525111844,
+      "nominalTimeFromFirstSeconds": 0.248
+    },
+    {
+      "frame": 10,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 121.82364302548172,
+        "groundY": 663,
+        "hipX": 399,
+        "hipY": 580,
+        "shoulderX": 519,
+        "shoulderY": 601,
+        "pitchDeg": -9.926245506651705,
+        "hipHeightNorm": 0.6813127397826954,
+        "shoulderHeightNorm": 0.5089324080304471
+      },
+      "landmarksPx": {
+        "hip": [
+          399,
+          580
+        ],
+        "shoulder": [
+          519,
+          601
+        ],
+        "head": [
+          563,
+          553
+        ],
+        "neck": [
+          518,
+          573
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.9111531821190264,
+          "yNorm": 0.008208587226297534,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            510,
+            662
+          ],
+          "chainPx": [
+            [
+              519,
+              601
+            ],
+            [
+              499,
+              605
+            ],
+            [
+              500,
+              636
+            ],
+            [
+              510,
+              662
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.1166415990513665,
+              0.5769314928432061
+            ],
+            [
+              0.9305346658761388,
+              0.5397101062081605
+            ],
+            [
+              0.9398400125349002,
+              0.25124435978655746
+            ],
+            [
+              1.0328934791225142,
+              0.009305346658761388
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            99.5,
+            160.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.4365027646020687,
+          "yNorm": 0.15596315729965315,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            574,
+            644
+          ],
+          "chainPx": [
+            [
+              519,
+              601
+            ],
+            [
+              531,
+              603
+            ],
+            [
+              555,
+              623
+            ],
+            [
+              574,
+              644
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.1166415990513665,
+              0.5769314928432061
+            ],
+            [
+              1.2283057589565032,
+              0.5583207995256833
+            ],
+            [
+              1.4516340787667765,
+              0.3722138663504555
+            ],
+            [
+              1.628435665283243,
+              0.17680158651646638
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            149.7,
+            171.9
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.6566869781038028,
+          "yNorm": 0.21342326788373592,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            319,
+            637
+          ],
+          "chainPx": [
+            [
+              399,
+              580
+            ],
+            [
+              386,
+              610
+            ],
+            [
+              347,
+              620
+            ],
+            [
+              319,
+              637
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7723437726771952
+            ],
+            [
+              -0.12096950656389804,
+              0.49318337291435355
+            ],
+            [
+              -0.4838780262555922,
+              0.40012990632673967
+            ],
+            [
+              -0.744427732700911,
+              0.2419390131277961
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            127.8,
+            163.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": -0.3283434890519014,
+          "yNorm": 0.008208587226297534,
+          "contact": null,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            359,
+            662
+          ],
+          "chainPx": [
+            [
+              399,
+              580
+            ],
+            [
+              372,
+              609
+            ],
+            [
+              349,
+              642
+            ],
+            [
+              359,
+              662
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7723437726771952
+            ],
+            [
+              -0.25124435978655746,
+              0.5024887195731149
+            ],
+            [
+              -0.4652673329380694,
+              0.19541227983398915
+            ],
+            [
+              -0.3722138663504555,
+              0.009305346658761388
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            171.9,
+            118.6
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": null,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.7723437726771952
+        ],
+        "shoulder": [
+          1.1166415990513665,
+          0.5769314928432061
+        ],
+        "head": [
+          1.5260768520368677,
+          1.0235881324637528
+        ],
+        "neck": [
+          1.1073362523926051,
+          0.8374811992885249
+        ]
+      },
+      "hipWithinCellNorm": 0.9212293192173774,
+      "nominalTimeFromFirstSeconds": 0.279
+    },
+    {
+      "frame": 11,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 123.96773773849388,
+        "groundY": 665,
+        "hipX": 695,
+        "hipY": 579,
+        "shoulderX": 817,
+        "shoulderY": 601,
+        "pitchDeg": -10.222168633636125,
+        "hipHeightNorm": 0.6937288811498226,
+        "shoulderHeightNorm": 0.5162633534138215
+      },
+      "landmarksPx": {
+        "hip": [
+          695,
+          579
+        ],
+        "shoulder": [
+          817,
+          601
+        ],
+        "head": [
+          861,
+          555
+        ],
+        "neck": [
+          818,
+          574
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.5807962725905491,
+          "yNorm": 0.0,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            767,
+            665
+          ],
+          "chainPx": [
+            [
+              817,
+              601
+            ],
+            [
+              788,
+              607
+            ],
+            [
+              773,
+              640
+            ],
+            [
+              767,
+              665
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.1352522923688892,
+              0.5955421861607288
+            ],
+            [
+              0.865397239264809,
+              0.5397101062081605
+            ],
+            [
+              0.7258170393833883,
+              0.2326336664690347
+            ],
+            [
+              0.6699849594308199,
+              0.0
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            126.1,
+            169.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.435857451682191,
+          "yNorm": 0.12906583835345536,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            873,
+            649
+          ],
+          "chainPx": [
+            [
+              817,
+              601
+            ],
+            [
+              824,
+              607
+            ],
+            [
+              849,
+              630
+            ],
+            [
+              873,
+              649
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.1352522923688892,
+              0.5955421861607288
+            ],
+            [
+              1.200389718980219,
+              0.5397101062081605
+            ],
+            [
+              1.4330233854492538,
+              0.3256871330566486
+            ],
+            [
+              1.6563517052595271,
+              0.1488855465401822
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            178.0,
+            175.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.7098621109440045,
+          "yNorm": 0.27426490650109264,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            607,
+            631
+          ],
+          "chainPx": [
+            [
+              695,
+              579
+            ],
+            [
+              684,
+              607
+            ],
+            [
+              638,
+              613
+            ],
+            [
+              607,
+              631
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8002598126534793
+            ],
+            [
+              -0.10235881324637527,
+              0.5397101062081605
+            ],
+            [
+              -0.5304047595493991,
+              0.4838780262555922
+            ],
+            [
+              -0.8188705059710022,
+              0.3163817863978872
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            118.9,
+            157.3
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": -0.6614624215614587,
+          "yNorm": 0.06453291917672768,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            613,
+            657
+          ],
+          "chainPx": [
+            [
+              695,
+              579
+            ],
+            [
+              672,
+              607
+            ],
+            [
+              633,
+              634
+            ],
+            [
+              613,
+              657
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8002598126534793
+            ],
+            [
+              -0.21402297315151192,
+              0.5397101062081605
+            ],
+            [
+              -0.5769314928432061,
+              0.28846574642160305
+            ],
+            [
+              -0.7630384260184339,
+              0.0744427732700911
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            164.1,
+            165.7
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": false,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8002598126534793
+        ],
+        "shoulder": [
+          1.1352522923688892,
+          0.5955421861607288
+        ],
+        "head": [
+          1.5446875453543905,
+          1.0235881324637528
+        ],
+        "neck": [
+          1.1445576390276508,
+          0.8467865459472863
+        ]
+      },
+      "hipWithinCellNorm": 0.8840079325823319,
+      "nominalTimeFromFirstSeconds": 0.31
+    },
+    {
+      "frame": 12,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 123.35720489699821,
+        "groundY": 666,
+        "hipX": 990,
+        "hipY": 580,
+        "shoulderX": 1111,
+        "shoulderY": 604,
+        "pitchDeg": -11.218842281268826,
+        "hipHeightNorm": 0.69716235927856,
+        "shoulderHeightNorm": 0.5026054218054734
+      },
+      "landmarksPx": {
+        "hip": [
+          990,
+          580
+        ],
+        "shoulder": [
+          1111,
+          604
+        ],
+        "head": [
+          1155,
+          555
+        ],
+        "neck": [
+          1119,
+          575
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.33236810151652274,
+          "yNorm": 0.016213078122757206,
+          "contact": null,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1031,
+            664
+          ],
+          "chainPx": [
+            [
+              1111,
+              604
+            ],
+            [
+              1090,
+              608
+            ],
+            [
+              1063,
+              637
+            ],
+            [
+              1031,
+              664
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.1259469457101279,
+              0.5769314928432061
+            ],
+            [
+              0.9305346658761388,
+              0.5397101062081605
+            ],
+            [
+              0.6792903060895813,
+              0.26985505310408026
+            ],
+            [
+              0.38151921300921693,
+              0.018610693317522777
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            143.7,
+            173.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.248407015452305,
+          "yNorm": 0.008106539061378603,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1144,
+            665
+          ],
+          "chainPx": [
+            [
+              1111,
+              604
+            ],
+            [
+              1109,
+              610
+            ],
+            [
+              1128,
+              642
+            ],
+            [
+              1144,
+              665
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.1259469457101279,
+              0.5769314928432061
+            ],
+            [
+              1.1073362523926051,
+              0.5210994128906378
+            ],
+            [
+              1.2841378389090716,
+              0.22332831981027332
+            ],
+            [
+              1.4330233854492538,
+              0.009305346658761388
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            130.9,
+            175.9
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.6160969686647739,
+          "yNorm": 0.30804848433238696,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            914,
+            628
+          ],
+          "chainPx": [
+            [
+              990,
+              580
+            ],
+            [
+              973,
+              607
+            ],
+            [
+              944,
+              618
+            ],
+            [
+              914,
+              628
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8002598126534793
+            ],
+            [
+              -0.1581908931989436,
+              0.5490154528669219
+            ],
+            [
+              -0.42804594630302384,
+              0.44665663962054664
+            ],
+            [
+              -0.7072063460658655,
+              0.35360317303293276
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            143.0,
+            177.7
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": -0.4863923436827162,
+          "yNorm": 0.29994194527100837,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            930,
+            629
+          ],
+          "chainPx": [
+            [
+              990,
+              580
+            ],
+            [
+              980,
+              606
+            ],
+            [
+              940,
+              619
+            ],
+            [
+              930,
+              629
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8002598126534793
+            ],
+            [
+              -0.09305346658761388,
+              0.5583207995256833
+            ],
+            [
+              -0.4652673329380694,
+              0.43735129296178527
+            ],
+            [
+              -0.5583207995256833,
+              0.34429782637417133
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            129.0,
+            153.0
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": null,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8002598126534793
+        ],
+        "shoulder": [
+          1.1259469457101279,
+          0.5769314928432061
+        ],
+        "head": [
+          1.535382198695629,
+          1.0328934791225142
+        ],
+        "neck": [
+          1.200389718980219,
+          0.8467865459472863
+        ]
+      },
+      "hipWithinCellNorm": 0.8374811992885249,
+      "nominalTimeFromFirstSeconds": 0.341
+    },
+    {
+      "frame": 13,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 121.0495766204905,
+        "groundY": 889,
+        "hipX": 104,
+        "hipY": 798,
+        "shoulderX": 222,
+        "shoulderY": 825,
+        "pitchDeg": -12.888185125765702,
+        "hipHeightNorm": 0.7517581022633342,
+        "shoulderHeightNorm": 0.5287089949983889
+      },
+      "landmarksPx": {
+        "hip": [
+          104,
+          798
+        ],
+        "shoulder": [
+          222,
+          825
+        ],
+        "head": [
+          267,
+          772
+        ],
+        "neck": [
+          222,
+          795
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.21478802921809548,
+          "yNorm": 0.14043832679644705,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            130,
+            872
+          ],
+          "chainPx": [
+            [
+              222,
+              825
+            ],
+            [
+              196,
+              823
+            ],
+            [
+              164,
+              862
+            ],
+            [
+              130,
+              872
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.0980309057338438,
+              0.5955421861607288
+            ],
+            [
+              0.8560918926060477,
+              0.6141528794782516
+            ],
+            [
+              0.5583207995256833,
+              0.25124435978655746
+            ],
+            [
+              0.2419390131277961,
+              0.1581908931989436
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            125.0,
+            145.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 1.0078515217156787,
+          "yNorm": 0.008261078046849826,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            226,
+            888
+          ],
+          "chainPx": [
+            [
+              222,
+              825
+            ],
+            [
+              209,
+              827
+            ],
+            [
+              219,
+              865
+            ],
+            [
+              226,
+              888
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              1.0980309057338438,
+              0.5955421861607288
+            ],
+            [
+              0.9770613991699457,
+              0.5769314928432061
+            ],
+            [
+              1.0701148657575597,
+              0.22332831981027332
+            ],
+            [
+              1.1352522923688892,
+              0.009305346658761388
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            84.0,
+            177.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.6113197754668871,
+          "yNorm": 0.36348743406139233,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            30,
+            845
+          ],
+          "chainPx": [
+            [
+              104,
+              798
+            ],
+            [
+              102,
+              824
+            ],
+            [
+              60,
+              829
+            ],
+            [
+              30,
+              845
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8467865459472863
+            ],
+            [
+              -0.018610693317522777,
+              0.6048475328194902
+            ],
+            [
+              -0.4094352529855011,
+              0.5583207995256833
+            ],
+            [
+              -0.6885956527483427,
+              0.4094352529855011
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            101.2,
+            158.7
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": -0.37174851210824217,
+          "yNorm": 0.21478802921809548,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            59,
+            863
+          ],
+          "chainPx": [
+            [
+              104,
+              798
+            ],
+            [
+              115,
+              827
+            ],
+            [
+              79,
+              839
+            ],
+            [
+              59,
+              863
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.8467865459472863
+            ],
+            [
+              0.10235881324637527,
+              0.5769314928432061
+            ],
+            [
+              -0.2326336664690347,
+              0.4652673329380694
+            ],
+            [
+              -0.41874059964426247,
+              0.2419390131277961
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            87.7,
+            148.2
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": false,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.8467865459472863
+        ],
+        "shoulder": [
+          1.0980309057338438,
+          0.5955421861607288
+        ],
+        "head": [
+          1.5167715053781063,
+          1.0887255590750824
+        ],
+        "neck": [
+          1.0980309057338438,
+          0.8747025859235705
+        ]
+      },
+      "hipWithinCellNorm": 0.9677560525111844,
+      "nominalTimeFromFirstSeconds": 0.372
+    },
+    {
+      "frame": 14,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 106.96261028976434,
+        "groundY": 889,
+        "hipX": 400,
+        "hipY": 805,
+        "shoulderX": 504,
+        "shoulderY": 830,
+        "pitchDeg": -13.516568108791322,
+        "hipHeightNorm": 0.7853211488803604,
+        "shoulderHeightNorm": 0.5515946164754912
+      },
+      "landmarksPx": {
+        "hip": [
+          400,
+          805
+        ],
+        "shoulder": [
+          504,
+          830
+        ],
+        "head": [
+          557,
+          777
+        ],
+        "neck": [
+          513,
+          800
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.29916996147823255,
+          "yNorm": 0.25242465499725875,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            432,
+            862
+          ],
+          "chainPx": [
+            [
+              504,
+              830
+            ],
+            [
+              482,
+              829
+            ],
+            [
+              460,
+              849
+            ],
+            [
+              432,
+              862
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9677560525111844,
+              0.5490154528669219
+            ],
+            [
+              0.7630384260184339,
+              0.5583207995256833
+            ],
+            [
+              0.5583207995256833,
+              0.3722138663504555
+            ],
+            [
+              0.2977710930803644,
+              0.25124435978655746
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            135.1,
+            162.6
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 0.80401927147275,
+          "yNorm": 0.018698122592389534,
+          "contact": true,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            486,
+            887
+          ],
+          "chainPx": [
+            [
+              504,
+              830
+            ],
+            [
+              489,
+              829
+            ],
+            [
+              482,
+              861
+            ],
+            [
+              486,
+              887
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9677560525111844,
+              0.5490154528669219
+            ],
+            [
+              0.8281758526297636,
+              0.5583207995256833
+            ],
+            [
+              0.7630384260184339,
+              0.2605497064453189
+            ],
+            [
+              0.8002598126534793,
+              0.018610693317522777
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            98.5,
+            158.9
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.7105286585108024,
+          "yNorm": 0.3552643292554012,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            324,
+            851
+          ],
+          "chainPx": [
+            [
+              400,
+              805
+            ],
+            [
+              395,
+              828
+            ],
+            [
+              354,
+              833
+            ],
+            [
+              324,
+              851
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7816491193359566
+            ],
+            [
+              -0.04652673329380694,
+              0.5676261461844446
+            ],
+            [
+              -0.42804594630302384,
+              0.5210994128906378
+            ],
+            [
+              -0.7072063460658655,
+              0.35360317303293276
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            109.2,
+            156.0
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": -0.1682831033315058,
+          "yNorm": 0.22437747110867443,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            382,
+            865
+          ],
+          "chainPx": [
+            [
+              400,
+              805
+            ],
+            [
+              414,
+              831
+            ],
+            [
+              373,
+              847
+            ],
+            [
+              382,
+              865
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7816491193359566
+            ],
+            [
+              0.13027485322265944,
+              0.5397101062081605
+            ],
+            [
+              -0.25124435978655746,
+              0.3908245596679783
+            ],
+            [
+              -0.16749623985770498,
+              0.22332831981027332
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            83.0,
+            84.8
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": false,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.7816491193359566
+        ],
+        "shoulder": [
+          0.9677560525111844,
+          0.5490154528669219
+        ],
+        "head": [
+          1.460939425425538,
+          1.0421988257812755
+        ],
+        "neck": [
+          1.051504172440037,
+          0.8281758526297636
+        ]
+      },
+      "hipWithinCellNorm": 0.9305346658761388,
+      "nominalTimeFromFirstSeconds": 0.403
+    },
+    {
+      "frame": 15,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 105.75916035975324,
+        "groundY": 890,
+        "hipX": 695,
+        "hipY": 807,
+        "shoulderX": 798,
+        "shoulderY": 831,
+        "pitchDeg": -13.116436125391473,
+        "hipHeightNorm": 0.784801994623113,
+        "shoulderHeightNorm": 0.5578712973826947
+      },
+      "landmarksPx": {
+        "hip": [
+          695,
+          807
+        ],
+        "shoulder": [
+          798,
+          831
+        ],
+        "head": [
+          852,
+          775
+        ],
+        "neck": [
+          806,
+          800
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.39712872017073186,
+          "yNorm": 0.24584158867711972,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            737,
+            864
+          ],
+          "chainPx": [
+            [
+              798,
+              831
+            ],
+            [
+              772,
+              829
+            ],
+            [
+              762,
+              849
+            ],
+            [
+              737,
+              864
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.958450705852423,
+              0.5490154528669219
+            ],
+            [
+              0.7165116927246269,
+              0.5676261461844446
+            ],
+            [
+              0.623458226137013,
+              0.38151921300921693
+            ],
+            [
+              0.3908245596679783,
+              0.2419390131277961
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            112.2,
+            147.5
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 0.48222773163588867,
+          "yNorm": 0.037821782873403036,
+          "contact": null,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            746,
+            886
+          ],
+          "chainPx": [
+            [
+              798,
+              831
+            ],
+            [
+              784,
+              833
+            ],
+            [
+              761,
+              859
+            ],
+            [
+              746,
+              886
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.958450705852423,
+              0.5490154528669219
+            ],
+            [
+              0.8281758526297636,
+              0.5304047595493991
+            ],
+            [
+              0.6141528794782516,
+              0.28846574642160305
+            ],
+            [
+              0.4745726795968308,
+              0.03722138663504555
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            139.6,
+            167.6
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.3214851544239258,
+          "yNorm": 0.20801980580371668,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            661,
+            868
+          ],
+          "chainPx": [
+            [
+              695,
+              807
+            ],
+            [
+              699,
+              827
+            ],
+            [
+              665,
+              838
+            ],
+            [
+              661,
+              868
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7723437726771952
+            ],
+            [
+              0.03722138663504555,
+              0.5862368395019675
+            ],
+            [
+              -0.2791603997628416,
+              0.4838780262555922
+            ],
+            [
+              -0.3163817863978872,
+              0.20471762649275055
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            96.6,
+            115.5
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.07564356574680607,
+          "yNorm": 0.19856436008536593,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            703,
+            869
+          ],
+          "chainPx": [
+            [
+              695,
+              807
+            ],
+            [
+              713,
+              831
+            ],
+            [
+              697,
+              859
+            ],
+            [
+              703,
+              869
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7723437726771952
+            ],
+            [
+              0.16749623985770498,
+              0.5490154528669219
+            ],
+            [
+              0.018610693317522777,
+              0.28846574642160305
+            ],
+            [
+              0.0744427732700911,
+              0.19541227983398915
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            113.4,
+            119.3
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": null,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.7723437726771952
+        ],
+        "shoulder": [
+          0.958450705852423,
+          0.5490154528669219
+        ],
+        "head": [
+          1.460939425425538,
+          1.0701148657575597
+        ],
+        "neck": [
+          1.0328934791225142,
+          0.8374811992885249
+        ]
+      },
+      "hipWithinCellNorm": 0.8840079325823319,
+      "nominalTimeFromFirstSeconds": 0.434
+    },
+    {
+      "frame": 16,
+      "timeSeconds": null,
+      "trunk": {
+        "lengthPx": 103.16006979447037,
+        "groundY": 890,
+        "hipX": 994,
+        "hipY": 808,
+        "shoulderX": 1095,
+        "shoulderY": 829,
+        "pitchDeg": -11.745633425287949,
+        "hipHeightNorm": 0.7948811993184149,
+        "shoulderHeightNorm": 0.5913140629076014
+      },
+      "landmarksPx": {
+        "hip": [
+          994,
+          808
+        ],
+        "shoulder": [
+          1095,
+          829
+        ],
+        "head": [
+          1149,
+          775
+        ],
+        "neck": [
+          1100,
+          799
+        ]
+      },
+      "paws": {
+        "nearF": {
+          "xNorm": 0.2908101948725908,
+          "yNorm": 0.029081019487259083,
+          "contact": null,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1024,
+            887
+          ],
+          "chainPx": [
+            [
+              1095,
+              829
+            ],
+            [
+              1076,
+              835
+            ],
+            [
+              1057,
+              853
+            ],
+            [
+              1024,
+              887
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9398400125349002,
+              0.5676261461844446
+            ],
+            [
+              0.7630384260184339,
+              0.5117940662318764
+            ],
+            [
+              0.5862368395019675,
+              0.34429782637417133
+            ],
+            [
+              0.2791603997628416,
+              0.027916039976284165
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            154.1,
+            177.6
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farF": {
+          "xNorm": 0.7561065066687361,
+          "yNorm": 0.24234182906049234,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1072,
+            865
+          ],
+          "chainPx": [
+            [
+              1095,
+              829
+            ],
+            [
+              1070,
+              834
+            ],
+            [
+              1066,
+              854
+            ],
+            [
+              1072,
+              865
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.9398400125349002,
+              0.5676261461844446
+            ],
+            [
+              0.7072063460658655,
+              0.5210994128906378
+            ],
+            [
+              0.6699849594308199,
+              0.33499247971540996
+            ],
+            [
+              0.7258170393833883,
+              0.2326336664690347
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            112.6,
+            140.1
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "nearH": {
+          "xNorm": -0.019387346324839388,
+          "yNorm": 0.3198912143598499,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            992,
+            857
+          ],
+          "chainPx": [
+            [
+              994,
+              808
+            ],
+            [
+              1006,
+              828
+            ],
+            [
+              967,
+              839
+            ],
+            [
+              992,
+              857
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7630384260184339
+            ],
+            [
+              0.11166415990513666,
+              0.5769314928432061
+            ],
+            [
+              -0.25124435978655746,
+              0.4745726795968308
+            ],
+            [
+              -0.018610693317522777,
+              0.3070764397391258
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            74.8,
+            51.5
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        },
+        "farH": {
+          "xNorm": 0.19387346324839388,
+          "yNorm": 0.19387346324839388,
+          "contact": false,
+          "status": "visual-identity-hypothesis",
+          "imagePx": [
+            1014,
+            870
+          ],
+          "chainPx": [
+            [
+              994,
+              808
+            ],
+            [
+              1023,
+              832
+            ],
+            [
+              987,
+              846
+            ],
+            [
+              1014,
+              870
+            ]
+          ],
+          "chainFixedScale": [
+            [
+              0.0,
+              0.7630384260184339
+            ],
+            [
+              0.26985505310408026,
+              0.5397101062081605
+            ],
+            [
+              -0.06513742661132972,
+              0.4094352529855011
+            ],
+            [
+              0.18610693317522775,
+              0.18610693317522775
+            ]
+          ],
+          "jointAnglesImageDeg": [
+            60.9,
+            62.9
+          ],
+          "trackingCaveat": "projected centers/track assignment visually estimated; hidden side not anatomically verified"
+        }
+      },
+      "flight": null,
+      "bodyFixedScale": {
+        "hip": [
+          0.0,
+          0.7630384260184339
+        ],
+        "shoulder": [
+          0.9398400125349002,
+          0.5676261461844446
+        ],
+        "head": [
+          1.4423287321080152,
+          1.0701148657575597
+        ],
+        "neck": [
+          0.9863667458287071,
+          0.8467865459472863
+        ]
+      },
+      "hipWithinCellNorm": 0.8747025859235705,
+      "nominalTimeFromFirstSeconds": 0.465
+    }
+  ],
+  "sourceSha256": "28adf154c0ff9eeb7adf94fae69e2f47ca420b2366a9cafc9e0031fb81a96d66",
+  "nominalTiming": {
+    "photoIntervalSeconds": 0.031,
+    "strideSeconds": 0.46,
+    "type": "Amon Carter catalogue inscription for Plate 626; not an independent measurement or exact timestamp"
+  },
+  "projections": "Manual landmarks from the NGA scan; proximal centers inferred through the body/rider, crossing or obscured limbs uncertain. No accuracy claim below a few image pixels.",
+  "fixedNormalization": "Length is plate median projected hip-to-shoulder; camera/framing prevent world travel measurement",
+  "medianTorsoPx": 107.46509900933745,
+  "contactObservations": {
+    "nearF": {
+      "contactFrames": [
+        9,
+        10,
+        11
+      ],
+      "uncertainFrames": [
+        1,
+        12,
+        16
+      ],
+      "positiveSampleCount": 3,
+      "firstToLastPositiveSampleSpanNominalSeconds": 0.062
+    },
+    "farF": {
+      "contactFrames": [
+        12,
+        13,
+        14
+      ],
+      "uncertainFrames": [
+        15
+      ],
+      "positiveSampleCount": 3,
+      "firstToLastPositiveSampleSpanNominalSeconds": 0.062
+    },
+    "nearH": {
+      "contactFrames": [
+        6,
+        7
+      ],
+      "uncertainFrames": [
+        5,
+        8
+      ],
+      "positiveSampleCount": 2,
+      "firstToLastPositiveSampleSpanNominalSeconds": 0.031
+    },
+    "farH": {
+      "contactFrames": [
+        7,
+        8,
+        9
+      ],
+      "uncertainFrames": [
+        10
+      ],
+      "positiveSampleCount": 3,
+      "firstToLastPositiveSampleSpanNominalSeconds": 0.062
+    }
+  },
+  "clearFlightFrames": [
+    2,
+    3,
+    4
+  ],
+  "stanceDurationSeconds": null,
+  "catalogue": {
+    "url": "https://archives.upenn.edu/wp-content/uploads/2018/01/muybridge-animal-locomotion-catalogue.pdf#page=47",
+    "lateralFrames": 16,
+    "photographedStrideFraction": 1,
+    "timeUnit": "seconds",
+    "nominalFrameInterval": 0.031,
+    "note": null
+  },
+  "flightFirstToLastPositiveSampleSpanNominalSeconds": 0.062
+}
