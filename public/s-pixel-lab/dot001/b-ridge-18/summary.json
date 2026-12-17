@@ -1,0 +1,417 @@
+{
+  "browser": "158.0.8127.0",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "seed": 20261214,
+  "raster": {
+    "width": 736,
+    "height": 500,
+    "error": 0,
+    "lost": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+  },
+  "stateMatches": 180,
+  "initialSeedAlignment": true,
+  "simulationHz": 30,
+  "framesPerVariant": 180,
+  "note": "whole frame tick plus one-pixel synchronous readback; excludes PNG encoding; fixed 30 Hz simulation is not FPS, shared cloud, no real GPU performance inference",
+  "evidence": {
+    "old": {
+      "histogram": {
+        "S": 5,
+        "P": 4,
+        "E": 4,
+        "A": 5
+      },
+      "metrics": {
+        "race": {
+          "samples": 90,
+          "median": 143.10000000003492,
+          "p95": 496.79999999998836
+        },
+        "follow": {
+          "samples": 90,
+          "median": 121.19999999995343,
+          "p95": 332.5
+        }
+      },
+      "errors": [],
+      "render": {
+        "race": {
+          "frames": 90,
+          "LOD": [
+            "mid",
+            "race"
+          ],
+          "maxSOutside": 0,
+          "maxVisibleS": 5,
+          "maxNonSVisibleMesh": 13
+        },
+        "follow": {
+          "frames": 90,
+          "LOD": [
+            "fine",
+            "mid",
+            "race"
+          ],
+          "maxSOutside": 0,
+          "maxVisibleS": 5,
+          "maxNonSVisibleMesh": 13
+        }
+      },
+      "changes": {
+        "1": [
+          {
+            "frame": 0,
+            "lod": "mid"
+          },
+          {
+            "frame": 93,
+            "lod": "race"
+          }
+        ],
+        "5": [
+          {
+            "frame": 0,
+            "lod": "mid"
+          },
+          {
+            "frame": 91,
+            "lod": "race"
+          },
+          {
+            "frame": 103,
+            "lod": "fine"
+          }
+        ],
+        "9": [
+          {
+            "frame": 0,
+            "lod": "mid"
+          },
+          {
+            "frame": 90,
+            "lod": "race"
+          },
+          {
+            "frame": 100,
+            "lod": "fine"
+          }
+        ],
+        "13": [
+          {
+            "frame": 0,
+            "lod": "mid"
+          },
+          {
+            "frame": 67,
+            "lod": "race"
+          },
+          {
+            "frame": 76,
+            "lod": "mid"
+          },
+          {
+            "frame": 90,
+            "lod": "race"
+          },
+          {
+            "frame": 100,
+            "lod": "fine"
+          }
+        ],
+        "17": [
+          {
+            "frame": 0,
+            "lod": "race"
+          },
+          {
+            "frame": 51,
+            "lod": "mid"
+          },
+          {
+            "frame": 90,
+            "lod": "race"
+          },
+          {
+            "frame": 98,
+            "lod": "fine"
+          }
+        ]
+      },
+      "initial": [
+        {
+          "id": 1,
+          "morph": "S"
+        },
+        {
+          "id": 2,
+          "morph": "P"
+        },
+        {
+          "id": 3,
+          "morph": "E"
+        },
+        {
+          "id": 4,
+          "morph": "A"
+        },
+        {
+          "id": 5,
+          "morph": "S"
+        },
+        {
+          "id": 6,
+          "morph": "A"
+        },
+        {
+          "id": 7,
+          "morph": "E"
+        },
+        {
+          "id": 8,
+          "morph": "A"
+        },
+        {
+          "id": 9,
+          "morph": "S"
+        },
+        {
+          "id": 10,
+          "morph": "P"
+        },
+        {
+          "id": 11,
+          "morph": "E"
+        },
+        {
+          "id": 12,
+          "morph": "A"
+        },
+        {
+          "id": 13,
+          "morph": "S"
+        },
+        {
+          "id": 14,
+          "morph": "P"
+        },
+        {
+          "id": 15,
+          "morph": "E"
+        },
+        {
+          "id": 16,
+          "morph": "A"
+        },
+        {
+          "id": 17,
+          "morph": "S"
+        },
+        {
+          "id": 18,
+          "morph": "P"
+        }
+      ],
+      "atlasPendingFrames": 0
+    },
+    "fixed": {
+      "histogram": {
+        "S": 5,
+        "P": 4,
+        "E": 4,
+        "A": 5
+      },
+      "metrics": {
+        "race": {
+          "samples": 90,
+          "median": 117.5,
+          "p95": 189.30000000004657
+        },
+        "follow": {
+          "samples": 90,
+          "median": 121.69999999995343,
+          "p95": 201
+        }
+      },
+      "errors": [],
+      "render": {
+        "race": {
+          "frames": 90,
+          "LOD": [
+            "mid",
+            "race"
+          ],
+          "maxSOutside": 0,
+          "maxVisibleS": 5,
+          "maxNonSVisibleMesh": 13
+        },
+        "follow": {
+          "frames": 90,
+          "LOD": [
+            "fine",
+            "mid",
+            "race"
+          ],
+          "maxSOutside": 0,
+          "maxVisibleS": 5,
+          "maxNonSVisibleMesh": 13
+        }
+      },
+      "changes": {
+        "1": [
+          {
+            "frame": 0,
+            "lod": "mid"
+          },
+          {
+            "frame": 93,
+            "lod": "race"
+          }
+        ],
+        "5": [
+          {
+            "frame": 0,
+            "lod": "mid"
+          },
+          {
+            "frame": 91,
+            "lod": "race"
+          },
+          {
+            "frame": 103,
+            "lod": "fine"
+          }
+        ],
+        "9": [
+          {
+            "frame": 0,
+            "lod": "mid"
+          },
+          {
+            "frame": 90,
+            "lod": "race"
+          },
+          {
+            "frame": 100,
+            "lod": "fine"
+          }
+        ],
+        "13": [
+          {
+            "frame": 0,
+            "lod": "mid"
+          },
+          {
+            "frame": 67,
+            "lod": "race"
+          },
+          {
+            "frame": 76,
+            "lod": "mid"
+          },
+          {
+            "frame": 90,
+            "lod": "race"
+          },
+          {
+            "frame": 100,
+            "lod": "fine"
+          }
+        ],
+        "17": [
+          {
+            "frame": 0,
+            "lod": "race"
+          },
+          {
+            "frame": 51,
+            "lod": "mid"
+          },
+          {
+            "frame": 90,
+            "lod": "race"
+          },
+          {
+            "frame": 98,
+            "lod": "fine"
+          }
+        ]
+      },
+      "initial": [
+        {
+          "id": 1,
+          "morph": "S"
+        },
+        {
+          "id": 2,
+          "morph": "P"
+        },
+        {
+          "id": 3,
+          "morph": "E"
+        },
+        {
+          "id": 4,
+          "morph": "A"
+        },
+        {
+          "id": 5,
+          "morph": "S"
+        },
+        {
+          "id": 6,
+          "morph": "A"
+        },
+        {
+          "id": 7,
+          "morph": "E"
+        },
+        {
+          "id": 8,
+          "morph": "A"
+        },
+        {
+          "id": 9,
+          "morph": "S"
+        },
+        {
+          "id": 10,
+          "morph": "P"
+        },
+        {
+          "id": 11,
+          "morph": "E"
+        },
+        {
+          "id": 12,
+          "morph": "A"
+        },
+        {
+          "id": 13,
+          "morph": "S"
+        },
+        {
+          "id": 14,
+          "morph": "P"
+        },
+        {
+          "id": 15,
+          "morph": "E"
+        },
+        {
+          "id": 16,
+          "morph": "A"
+        },
+        {
+          "id": 17,
+          "morph": "S"
+        },
+        {
+          "id": 18,
+          "morph": "P"
+        }
+      ],
+      "atlasPendingFrames": 0
+    }
+  }
+}

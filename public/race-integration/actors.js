@@ -55,10 +55,12 @@ async function json(relative) {
   return response.json();
 }
 
-export async function loadActors(THREE, renderer, racers, {variant='v4.1'}={}) {
+export async function loadActors(THREE, renderer, racers, {variant='v4.1',ridge18=false}={}) {
   let SurfaceType=Surface, meta, atlas;
   const ik=variant==='reference-v4-gait-ik'?'ik1':variant==='reference-v4-gait-ik2'?'ik2':null;
-  if(ik && (racers.length!==1 || racers[0].morph!=='S')) throw Error('R4 IK 比較はS型1体限定です');
+  const permittedMixed = ridge18 && ik==='ik2' && racers.length===18 &&
+    racers.some(r=>r.morph==='S') && racers.some(r=>r.morph!=='S');
+  if(ik && !permittedMixed && (racers.length!==1 || racers[0].morph!=='S')) throw Error('R4 IK 比較はS型1体限定です');
   if(ik || ['v5','v5.1','reference-v1'].includes(variant)){
     SurfaceType=(await import(new URL(`../s-pixel-lab/${variant}/surface.js`,import.meta.url).href)).Surface;
     // One-runner IK2 experiment. Keep the original paint, shader, LOD thresholds
@@ -95,7 +97,7 @@ export async function loadActors(THREE, renderer, racers, {variant='v4.1'}={}) {
     renderer.resetState();
   }
 
-  const unit = actorScale(racers[0].obj);
+  const unit = actorScale((permittedMixed ? racers.find(r=>r.morph==='S') : racers[0]).obj);
   const feet = meta.poses.map(p => ['nearF','farF','nearH','farH'].reduce(
     (bits, side, i) => bits | (Number(p.feet[side].contact) << i), 0));
   const vp = new THREE.Matrix4(), frustum = new THREE.Frustum(), bounds = new THREE.Sphere();

@@ -4,9 +4,12 @@ export const trialEnabled = query.get('raceTrial') === '1';
 // The IK comparison is deliberately scoped to one S on an opt-in trial URL.
 const ikStudy = trialEnabled && query.get('pixelStudy') === '1' && query.get('pixelRevision') === 'r4-ik2';
 const ikVariants = new Map([['pixel-ik1','reference-v4-gait-ik'],['pixel-ik2','reference-v4-gait-ik2']]);
+// Batch001 is a separate 18-racer mixed experiment, not an expanded regular IK study.
+const ridge18 = ikStudy && query.get('dot001Ridge18') === '1' && query.get('count') === '18'
+  && query.get('field') === 'mixed' && query.get('look') === 'pixel-ik2';
 const counts = [1, 10, 18, 50, 100];
-export const fieldSize = ikStudy ? 1 : trialEnabled && counts.includes(Number(query.get('count'))) ? Number(query.get('count')) : 18;
-export const sprintField = ikStudy || (trialEnabled && query.get('field') === 's');
+export const fieldSize = ridge18 ? 18 : ikStudy ? 1 : trialEnabled && counts.includes(Number(query.get('count'))) ? Number(query.get('count')) : 18;
+export const sprintField = !ridge18 && (ikStudy || (trialEnabled && query.get('field') === 's'));
 const byId = id => document.getElementById(id);
 const root = new URL(import.meta.env.BASE_URL, document.baseURI);
 const verify = query.get('verify') === '1';
@@ -23,9 +26,16 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
   const formStudy=!pixelStudy&&query.get('sForm')==='1';
   if(ikStudy){
     mode.replaceChildren(new Option('R4 IK1　旧候補','pixel-ik1'),new Option('R4 IK2　前脚・足裏修正','pixel-ik2'));
-    count.replaceChildren(new Option('1','1'));
-    field.replaceChildren(new Option('S のみ','s'));
-    panel.querySelector('h2').textContent='R4 走行比較　S型1体';
+    if(ridge18){
+      mode.replaceChildren(new Option('R4 IK2','pixel-ik2'));
+      count.replaceChildren(new Option('18','18'));
+      field.replaceChildren(new Option('混走','mixed'));
+      panel.querySelector('h2').textContent='R4 IK2　18体混走（実験）';
+    }else{
+      count.replaceChildren(new Option('1','1'));
+      field.replaceChildren(new Option('S のみ','s'));
+      panel.querySelector('h2').textContent='R4 走行比較　S型1体';
+    }
   }else if(pixelStudy){
     mode.replaceChildren(new Option('旧ピクセル v4.1','pixel'),new Option('候補ピクセル v5','pixel-v5'));
     if(pixelRevision51){mode.options[1].textContent='現行ピクセル v5';mode.add(new Option('改修ピクセル v5.1','pixel-v5.1'));}
@@ -79,7 +89,7 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
     try {
       const {loadActors} = wanted==='form'?await import('./s-form/race.js'):
         await import(/* @vite-ignore */ new URL('race-integration/actors.js',root).href);
-      const draw = await loadActors(THREE,renderer,racers,{variant:pixelVersion(wanted)});
+      const draw = await loadActors(THREE,renderer,racers,{variant:pixelVersion(wanted),ridge18});
       if(token===generation) {
         actorCache.set(wanted,draw);actors=draw;actorMode=wanted;
         byId('trial-note').textContent='走行中も表示を切り替えられます。';
@@ -117,7 +127,7 @@ export function createTrial({THREE, renderer, racers, mobile, restart, status}) 
     const c=renderer.domElement;
     saved=null;
     run={schema:'evowild-ridge-race/1',protocol:'ridge-oval-30hz-24warm-96raf-v1',
-      integrated_build:ikStudy?'ridge-r4-ik2-one':pixelStudy?(referenceStudy?'ridge-reference-voxel-r1':pixelRevision51?'ridge-pixel-sculpt-v5.1':'ridge-pixel-sculpt-v5'):formStudy?'ridge-s-form-20261128':'ridge-surface-ground-1',started_at:new Date().toISOString(),device_label:byId('trial-device').value,renderer:gpu(),
+      integrated_build:ridge18?'ridge-r4-ik2-batch001-mixed18':ikStudy?'ridge-r4-ik2-one':pixelStudy?(referenceStudy?'ridge-reference-voxel-r1':pixelRevision51?'ridge-pixel-sculpt-v5.1':'ridge-pixel-sculpt-v5'):formStudy?'ridge-s-form-20261128':'ridge-surface-ground-1',started_at:new Date().toISOString(),device_label:byId('trial-device').value,renderer:gpu(),
       user_agent:navigator.userAgent,dpr:devicePixelRatio,raster:[c.width,c.height],mobile,
       version:mode.value==='classic'?'classic':mode.value==='form'?'s-form-20261128':pixelVersion(mode.value),camera:view,count:racers.length,s_count:sCount,
       field:sprintField?'s':'mixed',antialias:renderer.getContext().getContextAttributes().antialias,
